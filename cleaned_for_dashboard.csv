@@ -1,0 +1,1820 @@
+date,product_id,qty,unit_price,discount_pct,sales_amount,profit,category,city,segment,month
+2025-02-27,Slim Fit Jeans,0.0,842.0,0.6,0.0,2137.45,Jeans,Delhi,B2C,2025-02-01
+2025-07-15,Slim Fit Jeans,1.0,,,0.0,1588.15,Jeans,Ahmedabad,nan,2025-07-01
+2025-01-02,Puffer Coat,1.0,637.82,,0.0,-158.03,Jackets,Mumbai,B2B,2025-01-01
+2025-06-18,Loafers,2.0,2962.27,,0.0,2296.5,Shoes,bengaluru,B2B,2025-06-01
+2023-12-05,Crop Top,0.0,,,0.0,1477.73,T-Shirts,Mumbai,B2B,2023-12-01
+2024-04-02,Boyfriend Jeans,1.0,2060.85,,0.0,198.36,Jeans,Ahmedabad,B2B,2024-04-01
+2025-07-20,Oversized T-shirt,5.0,,,0.0,-972.73,T-Shirts,Bangalore,B2B,2025-07-01
+2025-05-27,Belts,0.0,,,0.0,1370.67,Accessories,Delhi,B2C,2025-05-01
+2024-08-22,Straight Cut,4.0,,0.21,0.0,843.61,Jeans,Ahmedabad,nan,2024-08-01
+2024-09-21,Loafers,4.0,,,0.0,-889.25,Shoes,Hyd,nan,2024-09-01
+2024-10-26,Crop Top,0.0,,,0.0,1881.89,T-Shirts,Hyderabad,B2B,2024-10-01
+2024-04-13,Maxi Dress,4.0,,,0.0,2102.56,Dresses,bengaluru,B2C,2024-04-01
+2024-10-22,Casual Midi,0.0,4064.4,0.7,0.0,877.21,Dresses,Ahmedabad,B2C,2024-10-01
+2025-03-19,Boyfriend Jeans,1.0,,,0.0,669.75,Jeans,Pune,B2B,2025-03-01
+2024-05-05,Wrap Dress,0.0,,,0.0,-705.72,Dresses,bengaluru,B2B,2024-05-01
+2025-05-27,Wrap Dress,0.0,1872.05,0.15,0.0,-863.9,Dresses,Pune,B2C,2025-05-01
+2025-02-19,Puffer Coat,0.0,,1.19,0.0,491.1,Jackets,Delhi,B2B,2025-02-01
+2025-07-18,Straight Cut,4.0,4595.08,,0.0,330.82,Jeans,Bangalore,nan,2025-07-01
+2024-12-21,Sunglasses,0.0,,,0.0,-194.77,Accessories,Ahmedabad,B2B,2024-12-01
+2023-09-03,Maxi Dress,3.0,1069.77,,0.0,1155.38,Dresses,Hyd,B2C,2023-09-01
+2025-01-31,Wrap Dress,4.0,,,0.0,-960.24,Dresses,Bangalore,B2B,2025-01-01
+2025-01-25,Boyfriend Jeans,0.0,2182.01,,0.0,1377.61,Jeans,Delhi,nan,2025-01-01
+2024-11-13,Straight Cut,0.0,,,0.0,903.69,Jeans,Hyd,B2B,2024-11-01
+2025-07-13,Puffer Coat,0.0,4449.36,0.94,0.0,-282.68,Jackets,Delhi,B2B,2025-07-01
+2024-04-06,Graphic Tee,0.0,2721.83,,0.0,1213.95,T-Shirts,Ahmedabad,B2B,2024-04-01
+2024-01-20,Crop Top,3.0,1692.38,,0.0,1704.49,T-Shirts,bengaluru,B2C,2024-01-01
+2025-05-20,Boots,0.0,1372.16,0.56,0.0,1626.51,Shoes,Hyd,B2C,2025-05-01
+2024-11-15,Denim Jacket,0.0,,,0.0,693.6,Jackets,Ahmedabad,B2C,2024-11-01
+2025-03-07,Puffer Coat,0.0,,,0.0,-983.06,Jackets,Ahmedabad,B2C,2025-03-01
+2025-04-12,Bodycon,0.0,,,0.0,283.39,Dresses,Pune,nan,2025-04-01
+2025-04-05,Graphic Tee,0.0,4575.93,0.56,0.0,442.14,T-Shirts,Ahmedabad,nan,2025-04-01
+2024-09-12,Classic Tee,0.0,,,0.0,-80.23,T-Shirts,bengaluru,B2B,2024-09-01
+2025-02-10,Sunglasses,0.0,3477.16,,0.0,1323.75,Accessories,Hyd,B2B,2025-02-01
+2025-06-12,Straight Cut,3.0,,,0.0,-395.76,Jeans,Hyd,B2C,2025-06-01
+2024-10-16,Straight Cut,5.0,,0.41,0.0,2409.26,Jeans,Delhi,nan,2024-10-01
+2025-07-08,Slim Fit Jeans,0.0,1083.16,,0.0,2904.29,Jeans,Pune,B2C,2025-07-01
+2025-04-26,Boyfriend Jeans,0.0,,0.57,0.0,2857.9,Jeans,Delhi,B2C,2025-04-01
+2023-12-08,Ripped Denim,0.0,3252.49,0.56,0.0,-11.15,Jeans,Bangalore,nan,2023-12-01
+2025-07-21,Maxi Dress,0.0,714.23,1.29,0.0,1057.24,Dresses,Delhi,nan,2025-07-01
+2025-02-12,Classic Tee,0.0,,,0.0,1002.96,T-Shirts,Pune,nan,2025-02-01
+2024-03-02,Boyfriend Jeans,0.0,,,0.0,1374.9,Jeans,Pune,B2B,2024-03-01
+2025-07-11,Sunglasses,6.0,,,0.0,-343.36,Accessories,Mumbai,B2C,2025-07-01
+2024-12-23,Puffer Coat,4.0,,0.04,0.0,1725.76,Jackets,Pune,nan,2024-12-01
+2024-08-14,Oversized T-shirt,0.0,3982.53,1.08,0.0,1912.49,T-Shirts,Pune,B2C,2024-08-01
+2025-07-14,Ripped Denim,0.0,2813.51,,0.0,94.96,Jeans,Pune,nan,2025-07-01
+2024-11-05,Belts,0.0,2291.15,0.33,0.0,2536.3,Accessories,Mumbai,B2B,2024-11-01
+2025-06-28,Graphic Tee,1.0,,,0.0,2147.75,T-Shirts,bengaluru,B2C,2025-06-01
+2024-05-28,Boyfriend Jeans,5.0,,,0.0,2316.97,Jeans,bengaluru,nan,2024-05-01
+2025-01-15,Slip-ons,0.0,3479.44,,0.0,-252.78,Shoes,Delhi,nan,2025-01-01
+2025-06-30,Casual Midi,0.0,3945.25,,0.0,305.55,Dresses,bengaluru,B2B,2025-06-01
+2024-03-11,Watches,2.0,2102.02,1.13,4156.534348,-992.61,Accessories,Delhi,B2B,2024-03-01
+2025-04-06,Leather Jacket,5.0,,,0.0,1383.48,Jackets,Hyd,B2B,2025-04-01
+2025-01-25,Casual Midi,0.0,,1.06,0.0,192.91,Dresses,Hyderabad,nan,2025-01-01
+2025-01-07,Oversized T-shirt,2.0,,,0.0,1408.61,T-Shirts,Bangalore,nan,2025-01-01
+2024-09-20,Oversized T-shirt,2.0,,,0.0,902.52,T-Shirts,Hyderabad,B2B,2024-09-01
+2025-02-13,Leather Jacket,0.0,4059.56,,0.0,-819.94,Jackets,Pune,B2C,2025-02-01
+2024-12-24,Loafers,0.0,,0.53,0.0,2458.07,Shoes,Pune,B2B,2024-12-01
+2023-10-18,Slip-ons,0.0,,0.02,0.0,264.73,Shoes,Pune,B2B,2023-10-01
+2025-03-16,Sunglasses,0.0,948.33,0.46,0.0,-865.22,Accessories,Bangalore,B2C,2025-03-01
+2025-07-08,Ripped Denim,0.0,1976.75,0.81,0.0,2790.95,Jeans,Mumbai,B2C,2025-07-01
+2025-05-08,Caps,0.0,3891.14,,0.0,1374.27,Accessories,Pune,B2C,2025-05-01
+2025-02-22,Slip-ons,0.0,1412.17,0.88,0.0,-355.26,Shoes,Mumbai,nan,2025-02-01
+2024-11-09,Slip-ons,5.0,2477.82,,0.0,-888.86,Shoes,Ahmedabad,B2C,2024-11-01
+2023-07-28,Belts,1.0,,,0.0,156.43,Accessories,Delhi,nan,2023-07-01
+2024-12-03,Bodycon,0.0,,,0.0,2966.76,Dresses,bengaluru,B2B,2024-12-01
+2025-01-04,Belts,0.0,,,0.0,1539.59,Accessories,Mumbai,B2C,2025-01-01
+2025-01-18,Sunglasses,0.0,,,0.0,1141.15,Accessories,Mumbai,nan,2025-01-01
+2024-09-08,Caps,0.0,4752.04,,0.0,129.37,Accessories,Ahmedabad,B2C,2024-09-01
+2024-02-22,Loafers,0.0,,,0.0,300.02,Shoes,Pune,B2B,2024-02-01
+2024-12-30,Boots,2.0,2011.73,,0.0,2493.5,Shoes,Hyd,B2C,2024-12-01
+2025-03-04,Boyfriend Jeans,0.0,,0.22,0.0,2962.73,Jeans,Pune,B2C,2025-03-01
+2025-04-15,Boyfriend Jeans,5.0,,,0.0,2776.7,Jeans,Hyd,nan,2025-04-01
+2025-06-11,Bodycon,5.0,1521.46,,0.0,1713.47,Dresses,bengaluru,B2B,2025-06-01
+2024-06-11,Maxi Dress,3.0,2752.71,,0.0,1660.01,Dresses,Ahmedabad,B2B,2024-06-01
+2025-04-01,Boyfriend Jeans,3.0,,,0.0,53.28,Jeans,Pune,B2C,2025-04-01
+2024-12-16,Straight Cut,1.0,4601.44,,0.0,2145.66,Jeans,Mumbai,B2C,2024-12-01
+2025-05-02,Ripped Denim,0.0,,,0.0,2133.58,Jeans,hyderbad,B2C,2025-05-01
+2025-06-26,Slim Fit Jeans,4.0,,,0.0,2155.68,Jeans,Mumbai,B2C,2025-06-01
+2025-02-18,Bodycon,6.0,568.61,0.2,2729.33,-689.16,Dresses,Delhi,B2C,2025-02-01
+2025-06-18,Belts,0.0,,,0.0,-624.26,Accessories,Ahmedabad,nan,2025-06-01
+2025-03-02,Bomber Jacket,1.0,,,0.0,1733.04,Jackets,Delhi,B2C,2025-03-01
+2025-05-01,Belts,0.0,,,0.0,1039.53,Accessories,Bangalore,B2C,2025-05-01
+2025-05-14,Ripped Denim,0.0,,,0.0,142.69,Jeans,Mumbai,B2C,2025-05-01
+2025-05-05,Puffer Coat,0.0,4709.0,,0.0,828.98,Jackets,Ahmedabad,nan,2025-05-01
+2024-04-11,Caps,5.0,3978.76,,0.0,1494.78,Accessories,Ahmedabad,nan,2024-04-01
+2024-12-31,Puffer Coat,1.0,,,0.0,2513.75,Jackets,Ahmedabad,B2B,2024-12-01
+2024-08-07,Bodycon,3.0,4843.44,0.07,13513.2,2881.91,Dresses,Ahmedabad,B2B,2024-08-01
+2025-06-27,Boyfriend Jeans,0.0,2412.36,0.23,0.0,-668.36,Jeans,Mumbai,B2C,2025-06-01
+2025-01-18,Classic Tee,5.0,,0.99,0.0,-941.56,T-Shirts,Delhi,nan,2025-01-01
+2025-05-14,Wrap Dress,3.0,,,0.0,1101.19,Dresses,Delhi,B2C,2025-05-01
+2024-10-23,Sneakers,4.0,1556.96,0.84,996.45,1432.84,Shoes,Mumbai,B2B,2024-10-01
+2024-01-27,Straight Cut,0.0,3658.42,0.47,0.0,1897.33,Jeans,Mumbai,nan,2024-01-01
+2025-04-23,Sneakers,0.0,4206.06,,0.0,1161.76,Shoes,Delhi,B2B,2025-04-01
+2024-10-28,Graphic Tee,0.0,,0.21,0.0,-832.45,T-Shirts,Bangalore,nan,2024-10-01
+2024-08-13,Belts,4.0,,,0.0,-127.91,Accessories,Hyderabad,B2B,2024-08-01
+2024-04-19,Graphic Tee,0.0,,1.15,0.0,429.67,T-Shirts,Delhi,B2C,2024-04-01
+2024-02-22,Bodycon,6.0,3004.58,,0.0,-509.67,Dresses,Hyderabad,B2C,2024-02-01
+2025-05-05,Denim Jacket,0.0,,,0.0,816.49,Jackets,Bangalore,nan,2025-05-01
+2024-11-06,Graphic Tee,0.0,3607.9,0.94,0.0,-171.58,T-Shirts,hyderbad,B2B,2024-11-01
+2025-03-03,Belts,0.0,,1.09,0.0,-431.7,Accessories,Pune,B2C,2025-03-01
+2024-12-06,Casual Midi,0.0,2875.46,,0.0,-794.99,Dresses,Delhi,B2B,2024-12-01
+2025-01-23,Belts,0.0,2471.48,1.11,0.0,2247.9,Accessories,Mumbai,B2C,2025-01-01
+2024-10-05,Bodycon,2.0,,,0.0,562.69,Dresses,Hyderabad,B2B,2024-10-01
+2024-10-17,Sunglasses,0.0,1554.9,,0.0,457.65,Accessories,Ahmedabad,B2C,2024-10-01
+2025-07-17,Straight Cut,4.0,2266.44,0.33,6074.06,-655.45,Jeans,Pune,B2C,2025-07-01
+2024-11-03,Slip-ons,1.0,,1.26,0.0,454.45,Shoes,Pune,nan,2024-11-01
+2024-12-15,Belts,1.0,478.59,,0.0,-681.2,Accessories,Delhi,B2B,2024-12-01
+2024-10-10,Watches,0.0,,,0.0,52.85,Accessories,Bangalore,B2C,2024-10-01
+2024-11-08,Slip-ons,0.0,,0.64,0.0,2493.12,Shoes,Mumbai,nan,2024-11-01
+2025-06-25,Ripped Denim,6.0,645.03,,0.0,2724.92,Jeans,Ahmedabad,B2C,2025-06-01
+2025-07-06,Wrap Dress,0.0,4516.08,,0.0,2164.95,Dresses,Delhi,B2B,2025-07-01
+2024-11-11,Casual Midi,0.0,,0.77,0.0,-711.19,Dresses,Hyderabad,nan,2024-11-01
+2024-03-01,Classic Tee,0.0,1801.91,,0.0,502.86,T-Shirts,Mumbai,nan,2024-03-01
+2024-11-25,Boots,4.0,,0.14,0.0,2566.05,Shoes,Mumbai,B2C,2024-11-01
+2025-01-09,Sunglasses,0.0,1033.58,0.68,0.0,-441.46,Accessories,bengaluru,B2C,2025-01-01
+2024-10-04,Classic Tee,2.0,,0.08,0.0,-102.32,T-Shirts,bengaluru,B2B,2024-10-01
+2023-08-27,Bomber Jacket,0.0,,0.91,0.0,285.44,Jackets,Ahmedabad,nan,2023-08-01
+2025-05-14,Oversized T-shirt,0.0,4595.9,0.09,0.0,-653.8,T-Shirts,Bangalore,nan,2025-05-01
+2024-11-13,Sunglasses,0.0,3655.71,0.48,0.0,2024.15,Accessories,hyderbad,nan,2024-11-01
+2025-06-16,Straight Cut,1.0,,,0.0,2475.83,Jeans,Pune,B2B,2025-06-01
+2025-05-02,Puffer Coat,0.0,2719.32,,0.0,655.1,Jackets,Hyd,B2C,2025-05-01
+2024-12-23,Leather Jacket,6.0,4984.65,0.42,17346.58,2931.32,Jackets,Bangalore,nan,2024-12-01
+2024-10-01,Casual Midi,3.0,,,0.0,728.61,Dresses,Ahmedabad,B2C,2024-10-01
+2025-03-30,Straight Cut,0.0,2426.13,,0.0,353.91,Jeans,Ahmedabad,B2C,2025-03-01
+2025-04-04,Bomber Jacket,0.0,,,0.0,510.53,Jackets,Mumbai,B2C,2025-04-01
+2025-03-16,Bomber Jacket,0.0,,,0.0,2564.06,Jackets,Mumbai,B2B,2025-03-01
+2024-08-06,Slim Fit Jeans,0.0,,,0.0,-747.25,Jeans,Pune,nan,2024-08-01
+2024-03-27,Watches,6.0,2372.3,,0.0,1888.87,Accessories,Delhi,nan,2024-03-01
+2025-06-21,Ripped Denim,0.0,2697.1,,0.0,1518.99,Jeans,Delhi,B2B,2025-06-01
+2025-05-14,Belts,0.0,,,0.0,-445.19,Accessories,Delhi,B2C,2025-05-01
+2025-06-12,Boyfriend Jeans,6.0,,0.71,0.0,-40.48,Jeans,Bangalore,B2B,2025-06-01
+2024-08-27,Belts,6.0,4910.28,0.12,25926.28,2089.25,Accessories,Bangalore,nan,2024-08-01
+2025-01-28,Oversized T-shirt,0.0,4808.1,,0.0,392.87,T-Shirts,Ahmedabad,nan,2025-01-01
+2025-05-27,Puffer Coat,0.0,,0.63,0.0,75.04,Jackets,Pune,B2B,2025-05-01
+2024-08-08,Casual Midi,0.0,3031.06,,0.0,-682.74,Dresses,Pune,B2B,2024-08-01
+2025-07-09,Sunglasses,0.0,,,0.0,1941.65,Accessories,Ahmedabad,B2C,2025-07-01
+2025-05-14,Slim Fit Jeans,0.0,3959.06,0.37,0.0,1539.5,Jeans,Hyd,B2B,2025-05-01
+2025-04-17,Sunglasses,3.0,3594.97,,0.0,2422.27,Accessories,Delhi,B2C,2025-04-01
+2025-02-02,Boots,0.0,2317.1,,0.0,2637.77,Shoes,Bangalore,nan,2025-02-01
+2025-01-10,Bomber Jacket,2.0,3507.85,,0.0,1023.04,Jackets,Pune,B2B,2025-01-01
+2025-03-23,Sunglasses,0.0,,,0.0,-207.53,Accessories,bengaluru,B2C,2025-03-01
+2025-01-14,Crop Top,5.0,,,0.0,657.59,T-Shirts,Hyd,B2C,2025-01-01
+2024-11-12,Slip-ons,0.0,4213.4,,0.0,1867.53,Shoes,Pune,B2B,2024-11-01
+2025-06-11,Slim Fit Jeans,0.0,696.49,,0.0,-24.51,Jeans,Delhi,B2C,2025-06-01
+2025-03-31,Classic Tee,0.0,,,0.0,2472.24,T-Shirts,hyderbad,nan,2025-03-01
+2024-05-21,Straight Cut,0.0,563.14,0.33,0.0,945.7,Jeans,Ahmedabad,B2B,2024-05-01
+2025-01-10,Denim Jacket,1.0,,,0.0,648.73,Jackets,Mumbai,nan,2025-01-01
+2025-01-09,Watches,0.0,4029.87,,0.0,1447.79,Accessories,Ahmedabad,nan,2025-01-01
+2025-05-26,Watches,4.0,,1.16,0.0,2179.54,Accessories,Delhi,nan,2025-05-01
+2024-12-04,Ripped Denim,0.0,1560.37,,0.0,2783.91,Jeans,Ahmedabad,B2C,2024-12-01
+2024-10-17,Slip-ons,0.0,4098.12,,0.0,-656.35,Shoes,Hyd,nan,2024-10-01
+2025-01-27,Classic Tee,0.0,,,0.0,1093.98,T-Shirts,Ahmedabad,nan,2025-01-01
+2025-06-18,Leather Jacket,4.0,1273.6,,0.0,1851.89,Jackets,Hyd,B2C,2025-06-01
+2024-07-22,Classic Tee,6.0,,1.17,0.0,2986.8,T-Shirts,Delhi,B2B,2024-07-01
+2025-03-31,Wrap Dress,3.0,1544.45,0.33,3104.34,707.56,Dresses,Hyd,B2B,2025-03-01
+2024-11-28,Straight Cut,0.0,,,0.0,2206.0,Jeans,bengaluru,nan,2024-11-01
+2024-07-22,Oversized T-shirt,0.0,,,0.0,1598.22,T-Shirts,bengaluru,nan,2024-07-01
+2024-09-28,Belts,3.0,,,0.0,898.67,Accessories,Mumbai,B2B,2024-09-01
+2024-10-30,Classic Tee,0.0,683.85,,0.0,1489.45,T-Shirts,Pune,B2C,2024-10-01
+2025-03-21,Wrap Dress,0.0,,,0.0,2219.56,Dresses,Ahmedabad,B2C,2025-03-01
+2025-07-13,Loafers,0.0,1406.32,1.05,70.32,1937.71,Shoes,Bangalore,nan,2025-07-01
+2024-10-26,Bodycon,1.0,,1.15,0.0,2806.56,Dresses,Ahmedabad,B2B,2024-10-01
+2024-03-05,Sunglasses,2.0,,0.25,0.0,2096.68,Accessories,hyderbad,B2C,2024-03-01
+2025-03-27,Caps,0.0,2298.27,0.59,0.0,2994.93,Accessories,Pune,B2B,2025-03-01
+2023-09-14,Sneakers,2.0,2526.77,,0.0,1494.67,Shoes,Mumbai,B2C,2023-09-01
+2025-04-25,Puffer Coat,0.0,,0.07,0.0,2237.24,Jackets,Bangalore,nan,2025-04-01
+2025-06-24,Straight Cut,0.0,1069.88,0.05,0.0,110.58,Jeans,Pune,B2B,2025-06-01
+2025-04-18,Oversized T-shirt,2.0,4802.42,1.18,9491.502887999999,605.03,T-Shirts,hyderbad,nan,2025-04-01
+2025-06-09,Classic Tee,0.0,,0.29,0.0,-465.98,T-Shirts,Pune,B2C,2025-06-01
+2024-10-20,Graphic Tee,4.0,644.58,,0.0,1097.88,T-Shirts,Delhi,B2B,2024-10-01
+2023-07-29,Casual Midi,0.0,4634.13,,0.0,2625.44,Dresses,Bangalore,nan,2023-07-01
+2024-06-22,Slim Fit Jeans,6.0,3111.95,,0.0,2814.82,Jeans,bengaluru,nan,2024-06-01
+2025-02-18,Ripped Denim,0.0,,,0.0,1576.74,Jeans,Pune,B2B,2025-02-01
+2024-12-02,Caps,3.0,,0.69,0.0,779.51,Accessories,Ahmedabad,nan,2024-12-01
+2024-06-29,Maxi Dress,6.0,,,0.0,2574.76,Dresses,Ahmedabad,B2C,2024-06-01
+2024-12-13,Classic Tee,0.0,1822.9,,0.0,1076.34,T-Shirts,Delhi,nan,2024-12-01
+2023-07-23,Watches,0.0,,1.24,0.0,397.41,Accessories,Mumbai,B2B,2023-07-01
+2024-09-10,Caps,0.0,,0.23,0.0,809.89,Accessories,Pune,nan,2024-09-01
+2025-02-04,Casual Midi,2.0,4841.4,0.6,3873.12,578.37,Dresses,Pune,nan,2025-02-01
+2025-04-02,Classic Tee,6.0,1638.51,0.88,1179.73,1484.7,T-Shirts,Mumbai,B2C,2025-04-01
+2025-02-04,Wrap Dress,0.0,,,0.0,2512.63,Dresses,bengaluru,B2B,2025-02-01
+2025-02-14,Slip-ons,6.0,,,0.0,2418.99,Shoes,Mumbai,B2B,2025-02-01
+2024-12-06,Classic Tee,4.0,1849.68,,0.0,-706.09,T-Shirts,Hyd,B2C,2024-12-01
+2024-11-18,Bomber Jacket,0.0,1801.38,,0.0,2071.1,Jackets,bengaluru,B2C,2024-11-01
+2025-03-12,Bodycon,0.0,4313.38,,0.0,2636.96,Dresses,Delhi,B2C,2025-03-01
+2025-05-05,Boots,0.0,3396.92,,0.0,-830.5,Shoes,Ahmedabad,nan,2025-05-01
+2025-03-25,Maxi Dress,2.0,,,0.0,-817.8,Dresses,Delhi,B2B,2025-03-01
+2025-07-20,Boyfriend Jeans,0.0,4129.37,,0.0,2328.1,Jeans,Delhi,B2B,2025-07-01
+2024-11-02,Watches,2.0,,0.52,0.0,786.25,Accessories,bengaluru,B2B,2024-11-01
+2024-10-27,Graphic Tee,0.0,3382.08,,0.0,1647.48,T-Shirts,Delhi,nan,2024-10-01
+2025-03-24,Graphic Tee,0.0,721.41,1.16,0.0,1718.95,T-Shirts,Hyd,B2C,2025-03-01
+2023-10-25,Slip-ons,0.0,,1.12,0.0,1024.86,Shoes,Delhi,B2C,2023-10-01
+2023-11-16,Bomber Jacket,3.0,3255.23,,0.0,650.8,Jackets,Delhi,B2B,2023-11-01
+2025-06-29,Graphic Tee,0.0,4446.82,,0.0,-293.05,T-Shirts,Hyd,B2B,2025-06-01
+2024-05-13,Oversized T-shirt,0.0,,,0.0,1295.93,T-Shirts,Bangalore,B2B,2024-05-01
+2023-12-12,Belts,0.0,1429.94,,0.0,484.51,Accessories,Hyd,B2B,2023-12-01
+2025-01-02,Oversized T-shirt,0.0,,,0.0,-431.92,T-Shirts,Hyd,B2C,2025-01-01
+2024-02-26,Casual Midi,3.0,4132.0,,0.0,2732.47,Dresses,bengaluru,B2B,2024-02-01
+2024-09-05,Sunglasses,2.0,4720.52,0.57,4059.65,1255.66,Accessories,Delhi,B2C,2024-09-01
+2024-09-23,Sunglasses,0.0,3550.91,,0.0,466.53,Accessories,Delhi,B2C,2024-09-01
+2024-08-21,Boots,0.0,2600.33,,0.0,1430.67,Shoes,Ahmedabad,B2C,2024-08-01
+2024-10-13,Crop Top,3.0,,,0.0,263.41,T-Shirts,Ahmedabad,B2B,2024-10-01
+2024-11-07,Puffer Coat,0.0,548.19,,0.0,259.03,Jackets,Mumbai,nan,2024-11-01
+2025-01-19,Loafers,0.0,,0.14,0.0,-909.75,Shoes,Mumbai,B2B,2025-01-01
+2024-05-18,Puffer Coat,0.0,1500.19,,0.0,-348.48,Jackets,Hyd,nan,2024-05-01
+2024-12-25,Graphic Tee,0.0,2972.45,,0.0,2562.54,T-Shirts,Mumbai,B2C,2024-12-01
+2025-02-06,Slim Fit Jeans,0.0,,,0.0,802.66,Jeans,bengaluru,B2B,2025-02-01
+2024-07-26,Leather Jacket,0.0,,,0.0,2967.72,Jackets,Bangalore,B2C,2024-07-01
+2025-03-26,Slim Fit Jeans,0.0,2795.79,,0.0,1438.47,Jeans,bengaluru,B2B,2025-03-01
+2024-08-02,Puffer Coat,0.0,4524.2,,0.0,1637.33,Jackets,Delhi,B2C,2024-08-01
+2024-12-31,Graphic Tee,0.0,,,0.0,2490.23,T-Shirts,Ahmedabad,B2C,2024-12-01
+2024-10-26,Denim Jacket,1.0,1026.58,,0.0,1178.37,Jackets,hyderbad,B2C,2024-10-01
+2025-04-25,Slim Fit Jeans,0.0,4611.9,,0.0,703.48,Jeans,Delhi,B2B,2025-04-01
+2025-07-05,Straight Cut,5.0,,1.15,0.0,1368.68,Jeans,Hyd,nan,2025-07-01
+2025-02-14,Ripped Denim,5.0,,0.09,0.0,339.17,Jeans,Ahmedabad,B2C,2025-02-01
+2025-06-02,Maxi Dress,0.0,3218.39,,0.0,-442.98,Dresses,Mumbai,B2B,2025-06-01
+2023-08-19,Bomber Jacket,3.0,,,0.0,2861.3,Jackets,Delhi,nan,2023-08-01
+2024-08-08,Maxi Dress,2.0,2648.43,,0.0,642.0,Dresses,Ahmedabad,B2B,2024-08-01
+2025-04-08,Bodycon,2.0,4203.62,,0.0,464.65,Dresses,Mumbai,B2B,2025-04-01
+2025-03-03,Caps,0.0,,,0.0,481.45,Accessories,Pune,B2B,2025-03-01
+2025-03-04,Maxi Dress,0.0,,,0.0,1516.35,Dresses,Pune,B2B,2025-03-01
+2023-12-12,Bomber Jacket,3.0,,0.13,0.0,-109.19,Jackets,Mumbai,B2B,2023-12-01
+2025-05-29,Sunglasses,0.0,,,0.0,-646.16,Accessories,Pune,B2B,2025-05-01
+2023-12-24,Watches,0.0,4763.45,0.96,0.0,-581.35,Accessories,Pune,B2C,2023-12-01
+2024-11-30,Slip-ons,0.0,,,0.0,1148.06,Shoes,Hyderabad,B2C,2024-11-01
+2024-06-30,Boyfriend Jeans,0.0,515.04,,0.0,-279.01,Jeans,bengaluru,nan,2024-06-01
+2025-04-22,Crop Top,0.0,1345.98,,0.0,-177.6,T-Shirts,Pune,nan,2025-04-01
+2024-08-04,Watches,0.0,,,0.0,-476.45,Accessories,Mumbai,B2B,2024-08-01
+2024-03-07,Bodycon,0.0,,,0.0,-66.17,Dresses,Ahmedabad,nan,2024-03-01
+2024-09-26,Leather Jacket,3.0,,1.02,0.0,632.23,Jackets,Delhi,nan,2024-09-01
+2024-12-02,Classic Tee,0.0,2387.61,,0.0,822.46,T-Shirts,Delhi,B2C,2024-12-01
+2024-04-30,Puffer Coat,0.0,,1.12,0.0,-96.6,Jackets,Pune,nan,2024-04-01
+2024-12-12,Bomber Jacket,0.0,,,0.0,-610.52,Jackets,Mumbai,B2C,2024-12-01
+2025-07-06,Ripped Denim,0.0,1315.93,,0.0,1435.03,Jeans,Bangalore,nan,2025-07-01
+2024-12-22,Casual Midi,0.0,4104.36,1.11,0.0,1404.45,Dresses,Mumbai,nan,2024-12-01
+2023-08-06,Slip-ons,0.0,2964.44,,0.0,2021.54,Shoes,Mumbai,nan,2023-08-01
+2025-05-27,Boots,4.0,3250.24,0.56,5720.42,2269.54,Shoes,Pune,B2B,2025-05-01
+2023-12-25,Graphic Tee,1.0,2587.78,,0.0,1667.02,T-Shirts,Hyderabad,B2C,2023-12-01
+2024-12-30,Maxi Dress,0.0,,,0.0,-587.38,Dresses,Ahmedabad,B2C,2024-12-01
+2025-01-25,Belts,6.0,,,0.0,1301.18,Accessories,bengaluru,nan,2025-01-01
+2025-05-11,Graphic Tee,0.0,,0.0,0.0,2301.09,T-Shirts,Mumbai,B2C,2025-05-01
+2023-11-10,Watches,0.0,,,0.0,2502.73,Accessories,Ahmedabad,B2B,2023-11-01
+2025-06-06,Maxi Dress,6.0,1454.69,,0.0,652.87,Dresses,Delhi,nan,2025-06-01
+2025-04-25,Slip-ons,5.0,,,0.0,-815.88,Shoes,Hyderabad,B2C,2025-04-01
+2024-10-30,Denim Jacket,6.0,2286.68,1.27,13545.834983999997,716.16,Jackets,hyderbad,B2C,2024-10-01
+2024-11-21,Graphic Tee,0.0,,,0.0,415.06,T-Shirts,Ahmedabad,B2B,2024-11-01
+2025-07-01,Maxi Dress,0.0,4507.5,,0.0,2552.65,Dresses,bengaluru,nan,2025-07-01
+2025-06-18,Straight Cut,0.0,,0.06,0.0,1282.27,Jeans,Mumbai,nan,2025-06-01
+2025-04-24,Slip-ons,0.0,3074.06,1.24,737.77,2634.42,Shoes,Ahmedabad,nan,2025-04-01
+2025-07-21,Ripped Denim,0.0,4012.48,,0.0,730.98,Jeans,Mumbai,B2C,2025-07-01
+2025-02-06,Straight Cut,6.0,2228.45,1.2,13210.2516,2728.03,Jeans,Bangalore,B2C,2025-02-01
+2024-11-08,Classic Tee,2.0,1219.2,1.17,2409.87072,2694.39,T-Shirts,Hyderabad,B2B,2024-11-01
+2025-02-17,Leather Jacket,0.0,,0.82,0.0,2085.75,Jackets,Pune,B2B,2025-02-01
+2024-09-11,Slip-ons,0.0,,,0.0,2621.66,Shoes,hyderbad,B2C,2024-09-01
+2025-02-05,Graphic Tee,0.0,3991.4,,0.0,-555.4,T-Shirts,Pune,nan,2025-02-01
+2025-06-08,Straight Cut,0.0,,0.84,0.0,1558.99,Jeans,Bangalore,nan,2025-06-01
+2025-05-12,Straight Cut,1.0,,,0.0,-678.38,Jeans,Ahmedabad,nan,2025-05-01
+2024-10-20,Bodycon,1.0,1054.69,0.18,864.85,698.05,Dresses,Mumbai,B2B,2024-10-01
+2025-04-11,Denim Jacket,0.0,2418.55,0.88,0.0,428.96,Jackets,Ahmedabad,B2C,2025-04-01
+2025-01-21,Puffer Coat,0.0,1128.57,0.39,0.0,684.88,Jackets,Hyd,nan,2025-01-01
+2025-02-16,Sunglasses,0.0,,1.23,0.0,1347.26,Accessories,Bangalore,B2C,2025-02-01
+2025-02-04,Boyfriend Jeans,0.0,,1.13,0.0,1316.73,Jeans,Delhi,nan,2025-02-01
+2025-01-03,Classic Tee,0.0,,,0.0,528.8,T-Shirts,Mumbai,B2C,2025-01-01
+2024-12-07,Classic Tee,0.0,4953.02,,0.0,-499.33,T-Shirts,Ahmedabad,B2C,2024-12-01
+2024-08-13,Bodycon,0.0,1927.12,0.44,0.0,928.57,Dresses,bengaluru,B2C,2024-08-01
+2025-01-23,Caps,0.0,573.8,,0.0,2546.35,Accessories,Ahmedabad,B2B,2025-01-01
+2025-06-10,Caps,0.0,,1.1,0.0,-844.78,Accessories,hyderbad,nan,2025-06-01
+2024-11-24,Bodycon,0.0,2345.49,1.18,844.38,212.66,Dresses,Hyderabad,B2B,2024-11-01
+2024-12-26,Sunglasses,1.0,,0.19,0.0,418.89,Accessories,Delhi,nan,2024-12-01
+2024-02-13,Classic Tee,1.0,,,0.0,2519.16,T-Shirts,Bangalore,nan,2024-02-01
+2024-07-27,Caps,4.0,1447.28,,0.0,175.33,Accessories,Hyderabad,B2B,2024-07-01
+2025-01-22,Puffer Coat,5.0,4581.26,1.18,22636.005660000003,-345.1,Jackets,Bangalore,nan,2025-01-01
+2024-10-09,Puffer Coat,2.0,,,0.0,1647.38,Jackets,Delhi,nan,2024-10-01
+2024-07-13,Ripped Denim,1.0,,1.07,0.0,-136.3,Jeans,Bangalore,B2C,2024-07-01
+2024-09-14,Boyfriend Jeans,0.0,,,0.0,-165.59,Jeans,Bangalore,B2B,2024-09-01
+2025-07-03,Maxi Dress,5.0,2409.13,,0.0,127.63,Dresses,Pune,B2C,2025-07-01
+2024-12-31,Slip-ons,2.0,,,0.0,2393.99,Shoes,Ahmedabad,nan,2024-12-01
+2024-11-12,Boots,5.0,4439.81,1.1,21954.860450000004,1669.09,Shoes,Delhi,B2B,2024-11-01
+2024-08-03,Puffer Coat,3.0,,,0.0,-505.47,Jackets,Pune,nan,2024-08-01
+2024-05-21,Casual Midi,4.0,,,0.0,475.79,Dresses,Delhi,B2C,2024-05-01
+2023-07-25,Wrap Dress,2.0,2742.38,,0.0,1987.46,Dresses,Ahmedabad,nan,2023-07-01
+2025-03-22,Slip-ons,0.0,2213.79,0.01,0.0,418.24,Shoes,hyderbad,nan,2025-03-01
+2025-02-05,Ripped Denim,0.0,784.1,,0.0,401.24,Jeans,Delhi,nan,2025-02-01
+2025-05-29,Bomber Jacket,0.0,1218.65,,0.0,2538.59,Jackets,Hyd,B2C,2025-05-01
+2024-04-11,Wrap Dress,0.0,,,0.0,-357.08,Dresses,Mumbai,B2B,2024-04-01
+2025-03-07,Leather Jacket,0.0,,,0.0,1239.62,Jackets,Bangalore,B2C,2025-03-01
+2025-03-28,Casual Midi,0.0,,,0.0,-43.7,Dresses,Hyderabad,nan,2025-03-01
+2024-10-31,Denim Jacket,4.0,,0.35,0.0,-444.08,Jackets,Delhi,B2C,2024-10-01
+2025-02-27,Classic Tee,0.0,,,0.0,1385.55,T-Shirts,Delhi,nan,2025-02-01
+2024-10-05,Classic Tee,0.0,,,0.0,-751.05,T-Shirts,Hyderabad,nan,2024-10-01
+2025-01-16,Watches,0.0,603.51,1.23,0.0,982.01,Accessories,hyderbad,B2C,2025-01-01
+2025-06-20,Crop Top,0.0,,,0.0,2210.07,T-Shirts,Hyd,nan,2025-06-01
+2024-05-05,Maxi Dress,0.0,,0.56,0.0,2345.68,Dresses,Mumbai,B2C,2024-05-01
+2025-01-18,Maxi Dress,0.0,,,0.0,-863.17,Dresses,Bangalore,nan,2025-01-01
+2025-06-15,Graphic Tee,0.0,4977.81,,0.0,2041.12,T-Shirts,Ahmedabad,B2B,2025-06-01
+2024-09-04,Boots,0.0,,,0.0,2305.32,Shoes,Mumbai,B2B,2024-09-01
+2024-08-29,Slip-ons,0.0,,,0.0,2314.93,Shoes,Hyderabad,B2C,2024-08-01
+2025-06-04,Maxi Dress,1.0,,0.17,0.0,1539.28,Dresses,Ahmedabad,B2C,2025-06-01
+2025-07-08,Oversized T-shirt,0.0,,,0.0,2843.55,T-Shirts,Ahmedabad,nan,2025-07-01
+2023-11-23,Watches,0.0,3527.15,,0.0,2286.48,Accessories,Hyd,nan,2023-11-01
+2024-08-11,Wrap Dress,0.0,,,0.0,888.59,Dresses,Bangalore,B2B,2024-08-01
+2024-08-03,Bodycon,0.0,,0.13,0.0,1403.76,Dresses,Bangalore,B2B,2024-08-01
+2024-10-15,Bomber Jacket,2.0,,,0.0,-565.17,Jackets,Hyd,B2B,2024-10-01
+2025-06-06,Loafers,0.0,,0.96,0.0,2790.42,Shoes,Ahmedabad,B2B,2025-06-01
+2025-07-15,Classic Tee,0.0,,,0.0,575.19,T-Shirts,Ahmedabad,nan,2025-07-01
+2025-03-10,Boyfriend Jeans,0.0,4466.49,,0.0,2168.78,Jeans,Ahmedabad,B2B,2025-03-01
+2025-02-22,Leather Jacket,0.0,,,0.0,1302.05,Jackets,Hyd,nan,2025-02-01
+2025-01-04,Classic Tee,0.0,538.6,1.18,96.95,752.81,T-Shirts,hyderbad,nan,2025-01-01
+2024-12-30,Caps,0.0,1133.73,,0.0,2604.14,Accessories,Pune,B2B,2024-12-01
+2025-06-18,Boots,0.0,,,0.0,2795.17,Shoes,Mumbai,B2C,2025-06-01
+2024-10-03,Bodycon,0.0,3292.01,,0.0,-358.22,Dresses,Delhi,B2B,2024-10-01
+2025-05-12,Straight Cut,0.0,,0.67,0.0,2045.56,Jeans,Pune,B2C,2025-05-01
+2025-04-29,Watches,0.0,,,0.0,2191.02,Accessories,Delhi,B2B,2025-04-01
+2024-06-02,Sneakers,0.0,,,0.0,-849.15,Shoes,Ahmedabad,B2B,2024-06-01
+2025-01-04,Oversized T-shirt,2.0,,0.7,0.0,-878.85,T-Shirts,Mumbai,B2B,2025-01-01
+2024-08-08,Boyfriend Jeans,0.0,476.2,1.03,0.0,-310.8,Jeans,Hyderabad,B2C,2024-08-01
+2025-04-16,Classic Tee,3.0,,,0.0,904.65,T-Shirts,Hyd,B2B,2025-04-01
+2024-08-13,Classic Tee,0.0,,1.26,0.0,1445.93,T-Shirts,Ahmedabad,B2C,2024-08-01
+2025-02-15,Boyfriend Jeans,0.0,3886.3,0.34,0.0,131.48,Jeans,Delhi,B2C,2025-02-01
+2023-09-17,Wrap Dress,0.0,2663.97,0.84,0.0,1014.29,Dresses,Pune,nan,2023-09-01
+2025-07-22,Bodycon,0.0,635.12,0.32,0.0,-476.72,Dresses,hyderbad,B2C,2025-07-01
+2024-07-06,Slip-ons,0.0,3001.28,,0.0,1218.28,Shoes,Delhi,B2C,2024-07-01
+2024-07-11,Crop Top,0.0,,,0.0,2962.6,T-Shirts,Bangalore,nan,2024-07-01
+2025-06-19,Bomber Jacket,0.0,1370.36,0.54,0.0,2846.13,Jackets,Mumbai,B2C,2025-06-01
+2024-08-15,Loafers,0.0,2827.68,0.86,0.0,-602.57,Shoes,Delhi,nan,2024-08-01
+2023-12-03,Classic Tee,6.0,3792.09,,0.0,194.31,T-Shirts,Bangalore,B2C,2023-12-01
+2023-12-09,Slim Fit Jeans,0.0,1657.95,,0.0,1948.49,Jeans,Pune,B2B,2023-12-01
+2025-02-19,Straight Cut,0.0,2855.53,0.55,0.0,2598.74,Jeans,Ahmedabad,B2C,2025-02-01
+2024-06-13,Graphic Tee,4.0,,,0.0,-401.44,T-Shirts,Delhi,B2C,2024-06-01
+2025-05-24,Slip-ons,0.0,620.64,,0.0,1553.39,Shoes,hyderbad,nan,2025-05-01
+2024-12-07,Straight Cut,0.0,,0.18,0.0,1465.97,Jeans,Bangalore,B2B,2024-12-01
+2024-07-22,Sunglasses,0.0,4523.58,,0.0,2424.44,Accessories,Pune,nan,2024-07-01
+2024-12-03,Classic Tee,0.0,,,0.0,743.47,T-Shirts,Delhi,nan,2024-12-01
+2025-02-14,Graphic Tee,2.0,,,0.0,1350.12,T-Shirts,Bangalore,B2C,2025-02-01
+2024-01-17,Sunglasses,0.0,2494.99,0.98,0.0,2959.95,Accessories,Pune,nan,2024-01-01
+2024-10-12,Leather Jacket,0.0,4264.16,,0.0,921.96,Jackets,Delhi,B2B,2024-10-01
+2025-03-09,Puffer Coat,0.0,,,0.0,372.63,Jackets,Delhi,B2C,2025-03-01
+2025-06-17,Wrap Dress,1.0,4606.09,1.12,4554.501792,-877.13,Dresses,Delhi,B2B,2025-06-01
+2025-05-06,Wrap Dress,0.0,,,0.0,837.3,Dresses,bengaluru,B2C,2025-05-01
+2025-02-20,Belts,0.0,2215.4,0.96,0.0,-85.73,Accessories,Hyd,nan,2025-02-01
+2023-09-07,Wrap Dress,0.0,3172.11,,0.0,673.33,Dresses,Mumbai,B2C,2023-09-01
+2024-12-02,Sneakers,0.0,3389.44,0.09,0.0,1663.45,Shoes,Delhi,B2B,2024-12-01
+2023-08-15,Graphic Tee,0.0,3332.84,0.27,0.0,733.66,T-Shirts,Ahmedabad,nan,2023-08-01
+2025-01-25,Wrap Dress,0.0,2665.7,0.49,0.0,1644.72,Dresses,Bangalore,B2B,2025-01-01
+2023-08-21,Belts,0.0,4882.03,0.23,0.0,-605.67,Accessories,Hyderabad,B2C,2023-08-01
+2024-10-26,Belts,0.0,,1.01,0.0,-69.28,Accessories,Mumbai,B2C,2024-10-01
+2025-01-24,Denim Jacket,4.0,,,0.0,1791.38,Jackets,Bangalore,B2C,2025-01-01
+2024-11-11,Oversized T-shirt,0.0,3692.25,,0.0,433.87,T-Shirts,Mumbai,B2C,2024-11-01
+2025-07-21,Ripped Denim,5.0,,0.57,0.0,1476.41,Jeans,Bangalore,B2C,2025-07-01
+2025-04-02,Bodycon,0.0,2277.2,,0.0,1295.82,Dresses,Hyd,nan,2025-04-01
+2024-07-18,Denim Jacket,0.0,2277.41,,0.0,-584.69,Jackets,Ahmedabad,nan,2024-07-01
+2024-05-08,Denim Jacket,0.0,755.42,,0.0,2956.26,Jackets,Pune,nan,2024-05-01
+2025-03-26,Slip-ons,0.0,1269.51,,0.0,480.43,Shoes,Ahmedabad,B2C,2025-03-01
+2024-10-12,Oversized T-shirt,0.0,2347.19,,0.0,2870.3,T-Shirts,Bangalore,nan,2024-10-01
+2023-12-29,Bomber Jacket,2.0,818.68,,0.0,2357.74,Jackets,Mumbai,nan,2023-12-01
+2024-08-06,Sneakers,0.0,,,0.0,672.88,Shoes,Hyderabad,B2B,2024-08-01
+2024-03-15,Sunglasses,6.0,1234.08,0.71,2147.3,-849.81,Accessories,Delhi,B2C,2024-03-01
+2025-04-27,Caps,0.0,4925.93,,0.0,2121.2,Accessories,bengaluru,B2C,2025-04-01
+2025-05-08,Sneakers,0.0,,,0.0,2102.2,Shoes,Pune,B2B,2025-05-01
+2024-09-12,Classic Tee,1.0,,,0.0,230.97,T-Shirts,Delhi,nan,2024-09-01
+2025-03-18,Straight Cut,0.0,4338.06,0.24,0.0,386.01,Jeans,Mumbai,nan,2025-03-01
+2024-11-05,Watches,0.0,2261.49,,0.0,2044.15,Accessories,bengaluru,B2C,2024-11-01
+2024-12-29,Denim Jacket,0.0,4874.76,,0.0,2438.13,Jackets,Ahmedabad,B2B,2024-12-01
+2024-08-22,Belts,0.0,1461.5,,0.0,1561.06,Accessories,Pune,B2C,2024-08-01
+2024-10-01,Straight Cut,6.0,3771.67,,0.0,2442.42,Jeans,Mumbai,B2C,2024-10-01
+2024-10-23,Straight Cut,0.0,2128.74,,0.0,-648.94,Jeans,Ahmedabad,B2B,2024-10-01
+2024-09-16,Bodycon,0.0,4260.95,,0.0,-86.64,Dresses,Delhi,nan,2024-09-01
+2025-05-18,Oversized T-shirt,2.0,4621.79,0.32,6285.63,1350.48,T-Shirts,Delhi,B2C,2025-05-01
+2024-11-08,Loafers,2.0,2558.43,,0.0,-360.49,Shoes,bengaluru,B2B,2024-11-01
+2023-08-13,Watches,0.0,1316.64,,0.0,1390.52,Accessories,Bangalore,B2C,2023-08-01
+2025-06-13,Crop Top,0.0,,,0.0,1406.62,T-Shirts,Bangalore,B2C,2025-06-01
+2024-09-25,Puffer Coat,0.0,3597.73,,0.0,-857.53,Jackets,Delhi,nan,2024-09-01
+2024-08-26,Bodycon,0.0,,,0.0,1796.35,Dresses,Ahmedabad,nan,2024-08-01
+2024-10-19,Bodycon,0.0,,0.28,0.0,1333.87,Dresses,bengaluru,nan,2024-10-01
+2025-05-04,Graphic Tee,0.0,1897.11,,0.0,-345.3,T-Shirts,Delhi,B2C,2025-05-01
+2024-11-10,Puffer Coat,0.0,,0.93,0.0,-521.84,Jackets,Hyderabad,B2B,2024-11-01
+2024-06-15,Sunglasses,0.0,,,0.0,352.91,Accessories,Delhi,B2C,2024-06-01
+2024-04-20,Leather Jacket,6.0,,,0.0,156.52,Jackets,Delhi,B2C,2024-04-01
+2025-06-02,Oversized T-shirt,0.0,2343.72,,0.0,-760.9,T-Shirts,Mumbai,nan,2025-06-01
+2025-07-01,Sunglasses,3.0,4596.03,,0.0,-866.29,Accessories,Delhi,nan,2025-07-01
+2024-10-05,Slim Fit Jeans,0.0,4944.25,,0.0,-157.21,Jeans,Ahmedabad,B2B,2024-10-01
+2025-06-23,Slim Fit Jeans,0.0,706.71,,0.0,-285.44,Jeans,Delhi,nan,2025-06-01
+2024-10-17,Belts,1.0,3762.86,,0.0,2567.73,Accessories,Mumbai,B2B,2024-10-01
+2025-04-30,Crop Top,4.0,,0.71,0.0,-822.18,T-Shirts,Mumbai,nan,2025-04-01
+2025-05-11,Straight Cut,0.0,2362.03,1.27,0.0,-943.46,Jeans,hyderbad,nan,2025-05-01
+2024-07-30,Sunglasses,6.0,,0.44,0.0,547.09,Accessories,bengaluru,B2B,2024-07-01
+2023-12-16,Oversized T-shirt,0.0,,0.13,0.0,1475.12,T-Shirts,Ahmedabad,B2B,2023-12-01
+2025-07-15,Wrap Dress,0.0,,0.47,0.0,2668.06,Dresses,Hyd,B2C,2025-07-01
+2025-01-03,Watches,5.0,4591.26,,0.0,-602.8,Accessories,Hyderabad,B2B,2025-01-01
+2024-10-11,Sneakers,2.0,1884.25,,0.0,1177.57,Shoes,Bangalore,nan,2024-10-01
+2023-08-15,Slim Fit Jeans,0.0,3431.26,,0.0,1931.28,Jeans,Bangalore,B2C,2023-08-01
+2023-10-31,Crop Top,0.0,,,0.0,2916.18,T-Shirts,Delhi,nan,2023-10-01
+2025-03-18,Classic Tee,0.0,3381.7,,0.0,2953.76,T-Shirts,Delhi,nan,2025-03-01
+2024-09-30,Denim Jacket,6.0,,,0.0,1451.55,Jackets,Hyd,B2C,2024-09-01
+2025-06-11,Ripped Denim,0.0,,0.37,0.0,-173.83,Jeans,Ahmedabad,B2B,2025-06-01
+2023-08-29,Oversized T-shirt,0.0,,0.33,0.0,2512.66,T-Shirts,Mumbai,B2B,2023-08-01
+2024-12-11,Bodycon,0.0,3965.94,,0.0,-759.07,Dresses,Mumbai,nan,2024-12-01
+2025-04-25,Graphic Tee,0.0,,,0.0,-836.06,T-Shirts,Delhi,B2B,2025-04-01
+2023-12-22,Caps,0.0,720.35,,0.0,1359.17,Accessories,Bangalore,nan,2023-12-01
+2025-05-13,Bodycon,1.0,,,0.0,1966.62,Dresses,Delhi,B2B,2025-05-01
+2025-01-06,Puffer Coat,0.0,,,0.0,815.28,Jackets,Ahmedabad,nan,2025-01-01
+2025-03-29,Caps,0.0,2989.4,,0.0,-530.72,Accessories,Mumbai,B2C,2025-03-01
+2025-06-19,Casual Midi,1.0,,,0.0,2526.29,Dresses,Hyd,B2B,2025-06-01
+2024-09-03,Oversized T-shirt,0.0,,,0.0,1978.16,T-Shirts,Ahmedabad,nan,2024-09-01
+2025-05-15,Maxi Dress,6.0,,0.95,0.0,1018.03,Dresses,Pune,B2B,2025-05-01
+2024-10-01,Leather Jacket,1.0,,0.1,0.0,2195.27,Jackets,Pune,B2C,2024-10-01
+2025-04-22,Loafers,0.0,2345.71,,0.0,2041.71,Shoes,Pune,nan,2025-04-01
+2024-12-02,Boyfriend Jeans,0.0,453.92,,0.0,2308.01,Jeans,Bangalore,B2B,2024-12-01
+2025-01-12,Puffer Coat,0.0,4402.4,,0.0,-594.21,Jackets,Hyderabad,B2C,2025-01-01
+2023-12-13,Graphic Tee,0.0,,,0.0,300.17,T-Shirts,Pune,nan,2023-12-01
+2025-01-14,Caps,0.0,,0.71,0.0,574.85,Accessories,Hyd,B2B,2025-01-01
+2025-01-11,Sneakers,4.0,,,0.0,2513.24,Shoes,Delhi,nan,2025-01-01
+2025-05-04,Caps,0.0,1867.24,0.19,0.0,784.96,Accessories,Pune,B2B,2025-05-01
+2024-08-12,Puffer Coat,0.0,1696.72,,0.0,953.07,Jackets,Ahmedabad,B2B,2024-08-01
+2025-04-26,Maxi Dress,1.0,,0.02,0.0,576.66,Dresses,Ahmedabad,nan,2025-04-01
+2025-04-08,Leather Jacket,1.0,4774.77,0.96,190.99,-146.17,Jackets,Mumbai,B2C,2025-04-01
+2025-02-19,Leather Jacket,4.0,,0.82,0.0,534.6,Jackets,Delhi,nan,2025-02-01
+2024-12-01,Ripped Denim,0.0,3972.78,,0.0,-902.58,Jeans,hyderbad,nan,2024-12-01
+2025-03-13,Belts,0.0,,,0.0,-803.35,Accessories,Ahmedabad,B2B,2025-03-01
+2024-10-01,Graphic Tee,0.0,615.07,,0.0,638.16,T-Shirts,Ahmedabad,nan,2024-10-01
+2025-01-05,Denim Jacket,1.0,1882.14,0.6,752.86,2554.79,Jackets,Ahmedabad,B2B,2025-01-01
+2024-07-26,Maxi Dress,0.0,,,0.0,2604.12,Dresses,bengaluru,B2C,2024-07-01
+2025-02-18,Boots,3.0,,,0.0,-155.77,Shoes,Hyd,B2B,2025-02-01
+2025-06-22,Wrap Dress,0.0,,,0.0,-364.57,Dresses,Hyd,B2B,2025-06-01
+2025-06-26,Straight Cut,0.0,,,0.0,1109.06,Jeans,Delhi,nan,2025-06-01
+2024-09-28,Slim Fit Jeans,1.0,4809.9,0.92,384.79,-356.01,Jeans,Mumbai,nan,2024-09-01
+2024-03-29,Casual Midi,0.0,,,0.0,829.03,Dresses,Pune,B2B,2024-03-01
+2024-08-27,Bodycon,5.0,,0.15,0.0,2853.8,Dresses,Ahmedabad,B2B,2024-08-01
+2024-11-11,Sneakers,0.0,2738.72,0.89,0.0,-709.13,Shoes,Delhi,nan,2024-11-01
+2024-08-04,Loafers,0.0,,0.78,0.0,1765.79,Shoes,Pune,B2B,2024-08-01
+2025-05-03,Sunglasses,1.0,,,0.0,526.32,Accessories,Delhi,B2B,2025-05-01
+2025-05-31,Graphic Tee,0.0,,,0.0,158.05,T-Shirts,Mumbai,nan,2025-05-01
+2024-12-31,Sneakers,5.0,,0.52,0.0,619.25,Shoes,Mumbai,nan,2024-12-01
+2025-03-05,Graphic Tee,0.0,,,0.0,2598.93,T-Shirts,Mumbai,nan,2025-03-01
+2025-07-20,Bodycon,0.0,,,0.0,1483.7,Dresses,Mumbai,B2C,2025-07-01
+2024-09-23,Puffer Coat,3.0,738.29,,0.0,-871.38,Jackets,Ahmedabad,B2B,2024-09-01
+2024-08-04,Crop Top,1.0,657.51,0.77,151.23,2744.32,T-Shirts,Delhi,B2C,2024-08-01
+2025-04-03,Bomber Jacket,0.0,,,0.0,790.51,Jackets,Mumbai,nan,2025-04-01
+2023-08-18,Watches,0.0,,,0.0,-605.06,Accessories,Ahmedabad,B2B,2023-08-01
+2024-08-07,Belts,0.0,,,0.0,1282.26,Accessories,Mumbai,B2B,2024-08-01
+2024-09-17,Graphic Tee,0.0,,,0.0,2976.74,T-Shirts,Bangalore,B2B,2024-09-01
+2025-01-04,Watches,0.0,,0.47,0.0,-339.59,Accessories,hyderbad,B2C,2025-01-01
+2025-02-06,Graphic Tee,6.0,,,0.0,-527.18,T-Shirts,Delhi,nan,2025-02-01
+2023-10-08,Loafers,0.0,4941.27,,0.0,515.06,Shoes,Delhi,B2C,2023-10-01
+2025-02-20,Slip-ons,3.0,3536.61,0.79,2228.06,-55.01,Shoes,Mumbai,B2C,2025-02-01
+2025-07-17,Loafers,4.0,,,0.0,-939.39,Shoes,Hyd,B2C,2025-07-01
+2025-05-29,Straight Cut,5.0,,,0.0,-361.65,Jeans,hyderbad,B2B,2025-05-01
+2024-11-08,Graphic Tee,0.0,,1.07,0.0,-351.41,T-Shirts,Delhi,nan,2024-11-01
+2025-02-26,Puffer Coat,5.0,1010.24,,0.0,2174.98,Jackets,Pune,nan,2025-02-01
+2025-01-08,Watches,1.0,1575.26,,0.0,-641.72,Accessories,Delhi,B2C,2025-01-01
+2025-04-17,Sunglasses,0.0,,,0.0,319.85,Accessories,Mumbai,nan,2025-04-01
+2023-08-04,Casual Midi,6.0,4962.7,0.02,29180.68,61.6,Dresses,Hyd,B2C,2023-08-01
+2023-10-13,Loafers,0.0,4443.82,,0.0,1611.45,Shoes,bengaluru,B2C,2023-10-01
+2024-03-10,Boyfriend Jeans,0.0,1144.47,,0.0,-863.76,Jeans,Pune,B2C,2024-03-01
+2023-08-24,Wrap Dress,0.0,,0.85,0.0,2113.08,Dresses,Mumbai,B2B,2023-08-01
+2024-12-14,Straight Cut,0.0,1470.99,0.7,0.0,-668.13,Jeans,Bangalore,B2B,2024-12-01
+2024-09-16,Maxi Dress,6.0,,1.17,0.0,1796.21,Dresses,Delhi,nan,2024-09-01
+2024-09-28,Classic Tee,6.0,639.67,,0.0,1599.1,T-Shirts,Hyd,B2B,2024-09-01
+2025-01-07,Classic Tee,0.0,3369.55,,0.0,1927.24,T-Shirts,Pune,B2C,2025-01-01
+2024-12-25,Watches,0.0,735.97,0.26,0.0,1690.22,Accessories,Delhi,nan,2024-12-01
+2025-02-04,Ripped Denim,6.0,987.35,,0.0,-108.36,Jeans,Mumbai,B2B,2025-02-01
+2024-04-15,Bodycon,1.0,3345.58,0.26,2475.73,2274.54,Dresses,Hyd,nan,2024-04-01
+2023-09-09,Ripped Denim,0.0,2393.14,1.0,0.0,715.08,Jeans,bengaluru,nan,2023-09-01
+2025-06-13,Casual Midi,0.0,,,0.0,186.7,Dresses,Hyd,B2C,2025-06-01
+2024-11-25,Bomber Jacket,0.0,2618.69,0.11,0.0,130.89,Jackets,Pune,B2C,2024-11-01
+2024-12-25,Bomber Jacket,0.0,4599.41,,0.0,182.46,Jackets,Delhi,B2B,2024-12-01
+2025-04-01,Puffer Coat,0.0,,,0.0,108.15,Jackets,Ahmedabad,B2B,2025-04-01
+2024-08-16,Caps,0.0,,,0.0,857.97,Accessories,Delhi,B2C,2024-08-01
+2025-06-09,Denim Jacket,0.0,,,0.0,2569.59,Jackets,Pune,B2C,2025-06-01
+2025-04-11,Boyfriend Jeans,0.0,,0.54,0.0,2346.22,Jeans,Mumbai,nan,2025-04-01
+2025-07-02,Boyfriend Jeans,0.0,4183.22,,0.0,532.81,Jeans,Bangalore,nan,2025-07-01
+2024-12-03,Belts,0.0,,,0.0,1823.75,Accessories,Pune,B2C,2024-12-01
+2025-06-22,Caps,0.0,1278.98,0.54,0.0,34.99,Accessories,Ahmedabad,B2C,2025-06-01
+2024-09-10,Denim Jacket,3.0,,,0.0,2906.72,Jackets,hyderbad,B2C,2024-09-01
+2024-09-24,Boots,0.0,,0.35,0.0,2589.43,Shoes,Bangalore,B2B,2024-09-01
+2023-10-08,Classic Tee,0.0,2660.45,0.22,0.0,-825.82,T-Shirts,bengaluru,B2B,2023-10-01
+2025-02-07,Ripped Denim,0.0,3393.47,0.38,0.0,925.07,Jeans,Ahmedabad,nan,2025-02-01
+2025-06-29,Boots,0.0,498.95,1.19,0.0,-433.87,Shoes,Mumbai,B2C,2025-06-01
+2025-03-30,Bomber Jacket,0.0,,,0.0,-952.5,Jackets,Mumbai,B2B,2025-03-01
+2025-01-09,Boots,0.0,,0.06,0.0,-640.58,Shoes,hyderbad,B2B,2025-01-01
+2024-11-21,Wrap Dress,2.0,,0.96,0.0,1943.2,Dresses,Mumbai,nan,2024-11-01
+2025-06-14,Denim Jacket,0.0,2563.6,0.88,0.0,516.95,Jackets,Mumbai,B2B,2025-06-01
+2024-08-19,Caps,1.0,,,0.0,1433.43,Accessories,Ahmedabad,B2B,2024-08-01
+2025-06-01,Boyfriend Jeans,5.0,1385.86,0.71,2009.5,1839.94,Jeans,Mumbai,B2C,2025-06-01
+2024-12-21,Slip-ons,0.0,,,0.0,1872.27,Shoes,Delhi,nan,2024-12-01
+2024-08-16,Ripped Denim,0.0,,,0.0,2507.93,Jeans,Bangalore,B2B,2024-08-01
+2025-04-03,Puffer Coat,0.0,,,0.0,2996.16,Jackets,bengaluru,nan,2025-04-01
+2025-03-21,Slim Fit Jeans,0.0,,1.1,0.0,2345.37,Jeans,Mumbai,B2B,2025-03-01
+2024-12-07,Boots,0.0,,,0.0,49.2,Shoes,Bangalore,nan,2024-12-01
+2024-08-10,Loafers,3.0,,,0.0,2091.53,Shoes,Bangalore,nan,2024-08-01
+2025-03-23,Crop Top,0.0,4504.03,,0.0,1488.95,T-Shirts,Delhi,B2C,2025-03-01
+2024-11-02,Sneakers,0.0,4021.0,,0.0,2323.66,Shoes,Mumbai,B2B,2024-11-01
+2024-10-22,Boyfriend Jeans,0.0,2534.08,,0.0,941.2,Jeans,hyderbad,nan,2024-10-01
+2024-08-14,Classic Tee,0.0,,0.69,0.0,462.22,T-Shirts,hyderbad,B2B,2024-08-01
+2024-11-30,Slim Fit Jeans,0.0,4417.34,,0.0,-72.28,Jeans,Ahmedabad,B2B,2024-11-01
+2025-05-04,Straight Cut,0.0,,0.19,0.0,-680.26,Jeans,Bangalore,nan,2025-05-01
+2025-05-01,Casual Midi,0.0,,,0.0,340.43,Dresses,Mumbai,B2C,2025-05-01
+2023-10-10,Bomber Jacket,0.0,4639.86,0.69,0.0,1323.79,Jackets,Hyderabad,nan,2023-10-01
+2024-11-14,Watches,4.0,1429.93,,0.0,1844.84,Accessories,Ahmedabad,B2B,2024-11-01
+2024-07-21,Classic Tee,1.0,4198.5,,0.0,2518.86,T-Shirts,Pune,nan,2024-07-01
+2024-09-26,Straight Cut,0.0,,,0.0,2873.92,Jeans,Ahmedabad,B2B,2024-09-01
+2024-02-15,Maxi Dress,0.0,,0.26,0.0,-579.16,Dresses,Ahmedabad,B2B,2024-02-01
+2024-12-28,Sunglasses,5.0,4307.08,1.26,21264.05396,961.46,Accessories,Delhi,B2C,2024-12-01
+2024-08-05,Maxi Dress,0.0,3537.97,0.26,0.0,1385.75,Dresses,bengaluru,nan,2024-08-01
+2025-07-12,Denim Jacket,0.0,,,0.0,1132.23,Jackets,hyderbad,nan,2025-07-01
+2025-03-04,Puffer Coat,5.0,1941.39,0.54,4465.2,206.95,Jackets,Delhi,B2C,2025-03-01
+2025-04-18,Boots,6.0,2878.51,,0.0,2503.51,Shoes,Mumbai,nan,2025-04-01
+2024-10-02,Oversized T-shirt,0.0,2509.38,0.67,0.0,39.25,T-Shirts,Ahmedabad,B2C,2024-10-01
+2024-09-27,Leather Jacket,1.0,,,0.0,2028.4,Jackets,bengaluru,B2C,2024-09-01
+2025-02-05,Boyfriend Jeans,0.0,,,0.0,264.6,Jeans,hyderbad,B2B,2025-02-01
+2025-02-12,Belts,2.0,1758.97,,0.0,2026.97,Accessories,Delhi,nan,2025-02-01
+2024-07-29,Loafers,0.0,2111.87,,0.0,-621.0,Shoes,hyderbad,B2C,2024-07-01
+2025-02-09,Sneakers,6.0,701.16,,0.0,2632.17,Shoes,Delhi,B2C,2025-02-01
+2024-10-28,Oversized T-shirt,0.0,3332.06,0.47,0.0,1969.67,T-Shirts,Mumbai,nan,2024-10-01
+2025-03-29,Sneakers,0.0,792.36,,0.0,990.35,Shoes,Ahmedabad,nan,2025-03-01
+2025-01-30,Slim Fit Jeans,0.0,,0.92,0.0,-96.41,Jeans,Pune,B2B,2025-01-01
+2024-09-21,Classic Tee,0.0,,0.47,0.0,2611.36,T-Shirts,bengaluru,B2B,2024-09-01
+2025-05-12,Sneakers,0.0,4170.76,,0.0,826.76,Shoes,bengaluru,nan,2025-05-01
+2025-06-05,Sunglasses,0.0,,0.55,0.0,1400.39,Accessories,Delhi,nan,2025-06-01
+2024-09-28,Denim Jacket,5.0,1717.79,,0.0,2264.16,Jackets,Ahmedabad,B2B,2024-09-01
+2024-10-11,Watches,0.0,,0.45,0.0,-333.46,Accessories,Ahmedabad,B2C,2024-10-01
+2024-10-20,Watches,0.0,2685.92,,0.0,2804.29,Accessories,Pune,B2B,2024-10-01
+2024-08-14,Belts,0.0,2386.58,,0.0,1879.59,Accessories,Pune,B2B,2024-08-01
+2024-11-01,Graphic Tee,0.0,,,0.0,832.34,T-Shirts,Pune,B2C,2024-11-01
+2025-05-19,Watches,0.0,3863.51,,0.0,-830.55,Accessories,Mumbai,B2C,2025-05-01
+2024-07-23,Casual Midi,0.0,980.17,,0.0,275.05,Dresses,Mumbai,B2B,2024-07-01
+2024-11-15,Crop Top,4.0,1279.2,0.27,3735.26,453.7,T-Shirts,Delhi,B2C,2024-11-01
+2025-05-25,Denim Jacket,5.0,3988.99,,0.0,1430.08,Jackets,hyderbad,B2C,2025-05-01
+2025-03-15,Boyfriend Jeans,3.0,4407.79,0.64,4760.41,1150.06,Jeans,Delhi,B2B,2025-03-01
+2023-07-31,Leather Jacket,3.0,3667.54,0.57,4731.13,459.43,Jackets,Ahmedabad,B2B,2023-07-01
+2024-10-10,Wrap Dress,0.0,,,0.0,788.55,Dresses,Delhi,B2C,2024-10-01
+2025-06-19,Bodycon,4.0,,0.2,0.0,351.59,Dresses,Ahmedabad,B2B,2025-06-01
+2024-09-21,Ripped Denim,0.0,2047.6,0.92,0.0,123.78,Jeans,Bangalore,B2B,2024-09-01
+2024-08-13,Maxi Dress,3.0,671.5,,0.0,1938.72,Dresses,Hyderabad,B2B,2024-08-01
+2025-02-03,Bodycon,5.0,1363.51,1.26,6731.648870000001,2854.74,Dresses,Bangalore,B2C,2025-02-01
+2025-01-25,Loafers,1.0,733.15,0.27,535.2,273.12,Shoes,Ahmedabad,B2B,2025-01-01
+2025-01-09,Wrap Dress,0.0,3933.55,,0.0,2728.66,Dresses,bengaluru,B2C,2025-01-01
+2024-08-28,Leather Jacket,0.0,,1.0,0.0,2108.61,Jackets,Mumbai,nan,2024-08-01
+2023-11-06,Wrap Dress,5.0,4982.68,,0.0,2239.42,Dresses,Mumbai,B2B,2023-11-01
+2025-01-29,Bomber Jacket,0.0,721.25,,0.0,-936.38,Jackets,Delhi,nan,2025-01-01
+2025-01-30,Leather Jacket,0.0,,,0.0,-461.7,Jackets,Hyderabad,nan,2025-01-01
+2024-12-28,Puffer Coat,4.0,,1.06,0.0,2607.43,Jackets,Mumbai,nan,2024-12-01
+2024-08-07,Puffer Coat,0.0,1144.47,0.09,0.0,1236.62,Jackets,bengaluru,B2B,2024-08-01
+2025-02-10,Classic Tee,0.0,1171.19,,0.0,2205.44,T-Shirts,Ahmedabad,B2C,2025-02-01
+2025-01-01,Denim Jacket,3.0,963.18,,0.0,-114.6,Jackets,Mumbai,B2B,2025-01-01
+2025-06-24,Slim Fit Jeans,2.0,,,0.0,796.49,Jeans,Ahmedabad,B2B,2025-06-01
+2024-01-13,Graphic Tee,1.0,1762.56,0.98,35.25,1217.93,T-Shirts,Ahmedabad,B2B,2024-01-01
+2025-05-05,Crop Top,0.0,,,0.0,1490.6,T-Shirts,Pune,B2C,2025-05-01
+2024-04-07,Boots,0.0,,,0.0,1939.6,Shoes,Mumbai,B2C,2024-04-01
+2024-07-17,Graphic Tee,4.0,,0.43,0.0,723.22,T-Shirts,Bangalore,nan,2024-07-01
+2023-09-07,Slim Fit Jeans,0.0,,0.37,0.0,2037.45,Jeans,bengaluru,nan,2023-09-01
+2024-09-12,Wrap Dress,0.0,,,0.0,1687.82,Dresses,Ahmedabad,B2B,2024-09-01
+2025-03-27,Loafers,0.0,4499.39,,0.0,17.49,Shoes,Delhi,B2C,2025-03-01
+2025-07-15,Maxi Dress,0.0,2653.9,0.56,0.0,2394.02,Dresses,Bangalore,B2B,2025-07-01
+2023-07-30,Puffer Coat,0.0,,,0.0,1848.5,Jackets,Ahmedabad,nan,2023-07-01
+2025-03-11,Caps,0.0,,0.57,0.0,1945.55,Accessories,Delhi,nan,2025-03-01
+2025-01-15,Loafers,5.0,,,0.0,1627.12,Shoes,Mumbai,B2C,2025-01-01
+2025-03-06,Sneakers,0.0,1307.64,0.18,0.0,-122.33,Shoes,Mumbai,B2B,2025-03-01
+2024-12-28,Crop Top,0.0,,,0.0,-278.65,T-Shirts,Ahmedabad,nan,2024-12-01
+2025-01-06,Watches,3.0,4326.6,,0.0,1495.82,Accessories,Ahmedabad,B2B,2025-01-01
+2024-09-05,Leather Jacket,3.0,,0.37,0.0,2989.57,Jackets,Mumbai,B2B,2024-09-01
+2024-11-08,Puffer Coat,0.0,1364.9,0.17,0.0,1591.99,Jackets,Delhi,nan,2024-11-01
+2025-06-17,Bomber Jacket,3.0,4343.12,,0.0,2997.11,Jackets,Hyderabad,B2C,2025-06-01
+2025-02-21,Straight Cut,6.0,1016.5,,0.0,-420.11,Jeans,Mumbai,B2C,2025-02-01
+2025-06-30,Denim Jacket,0.0,3589.19,,0.0,1880.22,Jackets,Mumbai,nan,2025-06-01
+2025-07-12,Maxi Dress,0.0,2151.92,,0.0,2383.83,Dresses,Mumbai,B2B,2025-07-01
+2023-07-26,Slip-ons,5.0,3548.22,,0.0,2960.22,Shoes,Mumbai,B2B,2023-07-01
+2024-11-30,Leather Jacket,0.0,,1.0,0.0,989.57,Jackets,Delhi,B2C,2024-11-01
+2023-09-28,Maxi Dress,0.0,,,0.0,2366.97,Dresses,Pune,nan,2023-09-01
+2025-01-07,Slip-ons,0.0,730.48,,0.0,-162.02,Shoes,hyderbad,B2C,2025-01-01
+2025-06-08,Boyfriend Jeans,0.0,,0.38,0.0,545.03,Jeans,Ahmedabad,B2C,2025-06-01
+2025-04-30,Sunglasses,3.0,4137.43,,0.0,895.53,Accessories,Ahmedabad,B2C,2025-04-01
+2024-04-19,Wrap Dress,0.0,,,0.0,1292.09,Dresses,Delhi,B2B,2024-04-01
+2024-10-04,Crop Top,5.0,2716.57,,0.0,2059.98,T-Shirts,Mumbai,B2C,2024-10-01
+2024-10-03,Boyfriend Jeans,0.0,,,0.0,1861.39,Jeans,Hyderabad,nan,2024-10-01
+2025-06-21,Leather Jacket,0.0,,,0.0,2756.02,Jackets,Delhi,B2B,2025-06-01
+2025-02-22,Casual Midi,0.0,,,0.0,213.46,Dresses,Mumbai,nan,2025-02-01
+2024-02-28,Denim Jacket,6.0,,,0.0,1802.32,Jackets,Mumbai,B2B,2024-02-01
+2024-08-01,Denim Jacket,0.0,,0.93,0.0,34.35,Jackets,hyderbad,nan,2024-08-01
+2024-10-08,Crop Top,4.0,2068.05,,0.0,-379.91,T-Shirts,Mumbai,B2C,2024-10-01
+2025-05-27,Oversized T-shirt,3.0,4103.0,,0.0,567.89,T-Shirts,Hyd,B2C,2025-05-01
+2025-03-27,Sneakers,0.0,,1.11,0.0,1462.24,Shoes,Pune,nan,2025-03-01
+2024-11-16,Caps,6.0,,,0.0,1294.0,Accessories,Delhi,B2C,2024-11-01
+2024-11-13,Slim Fit Jeans,5.0,2951.4,,0.0,2811.87,Jeans,Delhi,nan,2024-11-01
+2025-04-24,Bomber Jacket,0.0,1433.92,0.11,0.0,315.07,Jackets,Hyderabad,B2C,2025-04-01
+2025-05-16,Bomber Jacket,1.0,3268.42,,0.0,259.67,Jackets,Delhi,B2C,2025-05-01
+2024-12-29,Casual Midi,0.0,2123.69,0.69,0.0,2894.66,Dresses,Bangalore,B2C,2024-12-01
+2025-02-08,Boyfriend Jeans,0.0,,0.83,0.0,-116.82,Jeans,Mumbai,B2B,2025-02-01
+2024-08-21,Maxi Dress,5.0,1887.84,,0.0,1275.03,Dresses,Ahmedabad,B2C,2024-08-01
+2025-06-10,Denim Jacket,0.0,,,0.0,2115.26,Jackets,bengaluru,B2B,2025-06-01
+2025-04-22,Caps,0.0,,,0.0,301.5,Accessories,Hyd,B2C,2025-04-01
+2025-01-06,Casual Midi,0.0,4305.02,,0.0,2296.37,Dresses,Ahmedabad,nan,2025-01-01
+2025-07-21,Boots,0.0,2490.16,,0.0,905.43,Shoes,Mumbai,nan,2025-07-01
+2025-01-23,Puffer Coat,6.0,,0.93,0.0,855.26,Jackets,Mumbai,B2B,2025-01-01
+2025-02-20,Slip-ons,0.0,,,0.0,-618.71,Shoes,Delhi,nan,2025-02-01
+2025-05-02,Maxi Dress,0.0,,,0.0,1896.92,Dresses,Mumbai,nan,2025-05-01
+2024-08-01,Sunglasses,1.0,1534.98,,0.0,2042.17,Accessories,bengaluru,B2B,2024-08-01
+2025-02-07,Maxi Dress,1.0,,,0.0,1003.57,Dresses,Pune,B2C,2025-02-01
+2025-06-03,Boyfriend Jeans,4.0,2308.12,,0.0,362.88,Jeans,bengaluru,B2C,2025-06-01
+2024-11-06,Wrap Dress,0.0,3799.39,0.76,0.0,-599.61,Dresses,Bangalore,nan,2024-11-01
+2025-04-29,Sunglasses,0.0,,0.39,0.0,-148.03,Accessories,Mumbai,B2B,2025-04-01
+2024-07-19,Boots,2.0,,0.99,0.0,1662.7,Shoes,Bangalore,nan,2024-07-01
+2025-01-26,Denim Jacket,0.0,,,0.0,-36.38,Jackets,Delhi,B2B,2025-01-01
+2025-07-13,Leather Jacket,0.0,,,0.0,1718.02,Jackets,Ahmedabad,B2B,2025-07-01
+2024-12-29,Oversized T-shirt,0.0,,,0.0,2724.05,T-Shirts,Delhi,B2B,2024-12-01
+2025-05-29,Casual Midi,0.0,,,0.0,1057.36,Dresses,bengaluru,nan,2025-05-01
+2023-07-28,Graphic Tee,1.0,1130.83,0.84,180.93,-804.96,T-Shirts,Hyderabad,nan,2023-07-01
+2024-08-17,Slip-ons,0.0,2964.88,1.28,0.0,591.28,Shoes,Mumbai,nan,2024-08-01
+2023-07-25,Graphic Tee,5.0,1965.04,,0.0,20.89,T-Shirts,Pune,nan,2023-07-01
+2024-07-06,Bomber Jacket,0.0,938.86,0.05,0.0,-824.79,Jackets,Hyderabad,B2C,2024-07-01
+2025-06-27,Oversized T-shirt,0.0,3887.15,,0.0,2088.25,T-Shirts,Ahmedabad,B2C,2025-06-01
+2024-02-24,Watches,0.0,4146.27,1.29,0.0,2397.93,Accessories,Hyd,B2B,2024-02-01
+2024-11-27,Crop Top,6.0,,,0.0,413.87,T-Shirts,Delhi,B2B,2024-11-01
+2024-08-22,Maxi Dress,0.0,4427.94,0.25,0.0,-476.77,Dresses,Mumbai,nan,2024-08-01
+2024-02-29,Sneakers,0.0,,,0.0,1019.58,Shoes,Delhi,B2B,2024-02-01
+2024-08-17,Casual Midi,0.0,,,0.0,602.58,Dresses,Pune,nan,2024-08-01
+2024-08-16,Loafers,0.0,895.34,,0.0,2150.1,Shoes,bengaluru,B2B,2024-08-01
+2024-09-11,Loafers,0.0,,0.43,0.0,708.3,Shoes,Ahmedabad,B2C,2024-09-01
+2025-01-29,Wrap Dress,3.0,3051.77,1.19,9046.361810999999,2470.55,Dresses,hyderbad,B2B,2025-01-01
+2025-05-15,Denim Jacket,0.0,,0.94,0.0,-663.74,Jackets,Ahmedabad,B2C,2025-05-01
+2024-08-08,Ripped Denim,0.0,,0.51,0.0,1851.02,Jeans,Hyd,nan,2024-08-01
+2025-04-15,Leather Jacket,4.0,,,0.0,1663.32,Jackets,Mumbai,B2B,2025-04-01
+2024-11-17,Bodycon,0.0,,,0.0,1657.14,Dresses,Pune,nan,2024-11-01
+2024-07-23,Watches,0.0,1462.1,0.3,0.0,59.79,Accessories,Ahmedabad,B2B,2024-07-01
+2025-03-31,Puffer Coat,0.0,,,0.0,-780.96,Jackets,Delhi,B2C,2025-03-01
+2025-03-10,Leather Jacket,0.0,,0.11,0.0,2041.06,Jackets,hyderbad,B2C,2025-03-01
+2025-06-08,Casual Midi,0.0,,0.06,0.0,406.45,Dresses,hyderbad,B2B,2025-06-01
+2025-07-04,Sunglasses,0.0,,,0.0,1910.76,Accessories,Delhi,B2C,2025-07-01
+2025-02-02,Crop Top,0.0,,0.12,0.0,1013.64,T-Shirts,Pune,B2C,2025-02-01
+2025-01-26,Sunglasses,0.0,694.71,,0.0,2991.27,Accessories,Ahmedabad,B2B,2025-01-01
+2025-05-16,Bodycon,0.0,1334.66,1.29,0.0,2897.72,Dresses,Bangalore,nan,2025-05-01
+2024-12-08,Graphic Tee,0.0,,,0.0,-56.68,T-Shirts,Delhi,B2C,2024-12-01
+2023-08-05,Belts,0.0,1307.27,1.27,0.0,1757.18,Accessories,hyderbad,nan,2023-08-01
+2024-12-11,Slim Fit Jeans,5.0,1505.0,,0.0,-29.76,Jeans,bengaluru,B2B,2024-12-01
+2024-04-26,Graphic Tee,0.0,1985.55,0.13,0.0,1754.79,T-Shirts,Ahmedabad,B2C,2024-04-01
+2023-09-15,Watches,3.0,2862.48,,0.0,2555.84,Accessories,Ahmedabad,B2B,2023-09-01
+2025-02-03,Crop Top,5.0,3870.85,,0.0,2313.58,T-Shirts,bengaluru,B2C,2025-02-01
+2025-05-08,Wrap Dress,1.0,2737.23,,0.0,2855.35,Dresses,Mumbai,B2B,2025-05-01
+2024-11-20,Watches,0.0,,,0.0,-564.27,Accessories,Mumbai,nan,2024-11-01
+2025-03-07,Ripped Denim,0.0,3647.61,,0.0,1789.65,Jeans,Mumbai,B2B,2025-03-01
+2025-04-10,Sunglasses,4.0,1442.86,0.85,865.72,1183.93,Accessories,hyderbad,B2B,2025-04-01
+2025-01-24,Bomber Jacket,0.0,,,0.0,-934.61,Jackets,Ahmedabad,B2B,2025-01-01
+2024-05-07,Sneakers,0.0,3521.17,0.79,0.0,612.84,Shoes,Ahmedabad,B2B,2024-05-01
+2024-02-20,Caps,4.0,1570.06,,0.0,1017.26,Accessories,Delhi,nan,2024-02-01
+2024-04-19,Leather Jacket,2.0,2496.81,,0.0,28.7,Jackets,hyderbad,nan,2024-04-01
+2025-04-23,Graphic Tee,4.0,4471.17,0.6,7153.87,1335.92,T-Shirts,Pune,B2C,2025-04-01
+2025-02-14,Bodycon,0.0,1892.54,0.09,0.0,-702.11,Dresses,Ahmedabad,B2C,2025-02-01
+2024-08-13,Boots,0.0,,,0.0,182.74,Shoes,Delhi,B2B,2024-08-01
+2024-10-23,Wrap Dress,0.0,,,0.0,-431.93,Dresses,bengaluru,B2C,2024-10-01
+2024-06-23,Bomber Jacket,0.0,,,0.0,-632.25,Jackets,Delhi,nan,2024-06-01
+2024-03-27,Slip-ons,5.0,2847.02,,0.0,-573.97,Shoes,Ahmedabad,nan,2024-03-01
+2024-08-20,Watches,0.0,,,0.0,1125.5,Accessories,Pune,B2C,2024-08-01
+2025-03-28,Loafers,0.0,,0.32,0.0,986.09,Shoes,Mumbai,nan,2025-03-01
+2025-06-28,Crop Top,0.0,,,0.0,1149.23,T-Shirts,Pune,B2B,2025-06-01
+2025-05-06,Maxi Dress,4.0,,,0.0,2247.49,Dresses,bengaluru,B2C,2025-05-01
+2024-09-12,Belts,0.0,444.11,,0.0,2762.27,Accessories,Ahmedabad,B2C,2024-09-01
+2024-10-10,Watches,1.0,772.97,0.9,77.3,843.81,Accessories,Pune,B2B,2024-10-01
+2025-06-28,Slip-ons,3.0,1772.6,,0.0,993.92,Shoes,Bangalore,B2B,2025-06-01
+2025-06-23,Denim Jacket,0.0,1622.79,,0.0,1020.63,Jackets,Delhi,B2C,2025-06-01
+2025-07-22,Slip-ons,6.0,,,0.0,-856.25,Shoes,Delhi,B2C,2025-07-01
+2025-01-12,Classic Tee,0.0,,,0.0,-571.28,T-Shirts,Delhi,B2B,2025-01-01
+2025-04-28,Classic Tee,3.0,,,0.0,111.88,T-Shirts,Ahmedabad,B2B,2025-04-01
+2024-06-15,Maxi Dress,0.0,3948.83,,0.0,1935.77,Dresses,Pune,nan,2024-06-01
+2024-08-17,Crop Top,0.0,2727.86,,0.0,849.07,T-Shirts,Ahmedabad,B2C,2024-08-01
+2023-08-22,Leather Jacket,2.0,2793.89,,0.0,-512.73,Jackets,Hyd,B2B,2023-08-01
+2025-03-25,Ripped Denim,0.0,,,0.0,2368.7,Jeans,Pune,B2B,2025-03-01
+2025-03-31,Straight Cut,0.0,,0.34,0.0,499.61,Jeans,Hyderabad,B2C,2025-03-01
+2024-12-17,Classic Tee,5.0,776.98,,0.0,2977.35,T-Shirts,Mumbai,B2C,2024-12-01
+2024-09-17,Oversized T-shirt,3.0,,,0.0,959.32,T-Shirts,Delhi,nan,2024-09-01
+2025-04-26,Belts,4.0,781.91,1.2,3090.10832,1002.98,Accessories,Pune,nan,2025-04-01
+2025-04-17,Maxi Dress,0.0,,0.08,0.0,1264.02,Dresses,Mumbai,nan,2025-04-01
+2025-07-13,Ripped Denim,0.0,1339.18,,0.0,554.93,Jeans,bengaluru,B2C,2025-07-01
+2025-07-15,Bodycon,0.0,,,0.0,406.55,Dresses,bengaluru,nan,2025-07-01
+2024-12-07,Puffer Coat,0.0,,,0.0,305.87,Jackets,hyderbad,nan,2024-12-01
+2025-05-22,Sunglasses,1.0,3114.13,,0.0,2743.54,Accessories,Pune,B2B,2025-05-01
+2025-02-22,Oversized T-shirt,0.0,2155.16,,0.0,425.89,T-Shirts,Ahmedabad,B2B,2025-02-01
+2024-08-17,Ripped Denim,6.0,2357.7,,0.0,1901.07,Jeans,Ahmedabad,nan,2024-08-01
+2025-07-10,Boyfriend Jeans,6.0,3661.49,0.11,19552.36,-527.32,Jeans,Pune,nan,2025-07-01
+2024-03-16,Sunglasses,0.0,,,0.0,944.36,Accessories,Delhi,B2B,2024-03-01
+2025-01-29,Maxi Dress,0.0,2117.07,0.13,0.0,2423.24,Dresses,Delhi,nan,2025-01-01
+2024-12-04,Slip-ons,2.0,,,0.0,1173.48,Shoes,Ahmedabad,nan,2024-12-01
+2024-01-06,Bodycon,0.0,581.49,,0.0,-714.88,Dresses,Ahmedabad,nan,2024-01-01
+2024-09-17,Denim Jacket,0.0,4141.23,,0.0,1455.81,Jackets,Mumbai,nan,2024-09-01
+2025-02-05,Wrap Dress,0.0,,,0.0,-616.36,Dresses,Delhi,nan,2025-02-01
+2025-05-30,Puffer Coat,0.0,3865.62,,0.0,-56.4,Jackets,bengaluru,nan,2025-05-01
+2024-01-13,Boyfriend Jeans,0.0,2999.49,,0.0,-988.45,Jeans,Ahmedabad,nan,2024-01-01
+2024-11-08,Caps,0.0,1429.24,,0.0,2081.78,Accessories,Delhi,nan,2024-11-01
+2024-08-04,Slip-ons,0.0,2533.37,,0.0,-490.96,Shoes,Bangalore,B2C,2024-08-01
+2025-04-30,Classic Tee,5.0,,,0.0,1844.54,T-Shirts,Hyd,B2B,2025-04-01
+2024-05-26,Casual Midi,0.0,,,0.0,2676.77,Dresses,Delhi,B2B,2024-05-01
+2023-10-10,Crop Top,0.0,436.31,,0.0,1632.83,T-Shirts,Pune,B2B,2023-10-01
+2024-09-17,Straight Cut,0.0,3369.03,,0.0,-144.96,Jeans,Hyderabad,nan,2024-09-01
+2024-12-28,Puffer Coat,6.0,,,0.0,2390.71,Jackets,Mumbai,nan,2024-12-01
+2025-01-10,Ripped Denim,5.0,804.78,,0.0,1109.21,Jeans,Ahmedabad,nan,2025-01-01
+2025-05-18,Watches,4.0,643.24,,0.0,1670.97,Accessories,Ahmedabad,B2C,2025-05-01
+2025-05-29,Puffer Coat,4.0,,0.34,0.0,-528.58,Jackets,hyderbad,B2C,2025-05-01
+2025-07-02,Leather Jacket,0.0,,0.99,0.0,693.96,Jackets,bengaluru,B2B,2025-07-01
+2024-11-03,Bodycon,0.0,3428.02,,0.0,-881.03,Dresses,Mumbai,B2B,2024-11-01
+2025-01-09,Loafers,4.0,,,0.0,-298.48,Shoes,Ahmedabad,nan,2025-01-01
+2025-01-13,Puffer Coat,0.0,3710.07,0.83,0.0,2682.86,Jackets,Mumbai,B2C,2025-01-01
+2024-12-05,Ripped Denim,0.0,2803.56,1.05,0.0,-624.79,Jeans,Delhi,nan,2024-12-01
+2025-03-10,Ripped Denim,0.0,2355.36,,0.0,2397.33,Jeans,Delhi,B2B,2025-03-01
+2024-12-16,Straight Cut,0.0,,0.2,0.0,1608.36,Jeans,Mumbai,B2C,2024-12-01
+2025-03-06,Slim Fit Jeans,0.0,2755.59,1.06,0.0,1058.83,Jeans,Ahmedabad,B2C,2025-03-01
+2024-05-01,Maxi Dress,0.0,2270.65,0.0,0.0,2324.34,Dresses,Ahmedabad,B2C,2024-05-01
+2024-10-05,Loafers,2.0,2390.43,0.35,3107.56,-634.86,Shoes,Delhi,nan,2024-10-01
+2024-03-14,Ripped Denim,5.0,,,0.0,2835.63,Jeans,Pune,B2C,2024-03-01
+2024-12-16,Bomber Jacket,0.0,,,0.0,1996.25,Jackets,Mumbai,B2B,2024-12-01
+2025-05-26,Ripped Denim,0.0,2315.78,,0.0,2501.64,Jeans,Ahmedabad,nan,2025-05-01
+2025-01-11,Sneakers,1.0,2787.46,0.92,223.0,2909.73,Shoes,Mumbai,B2B,2025-01-01
+2025-01-04,Puffer Coat,0.0,,,0.0,-850.76,Jackets,Bangalore,B2B,2025-01-01
+2023-11-26,Watches,0.0,494.81,,0.0,-35.32,Accessories,Hyd,nan,2023-11-01
+2024-07-29,Crop Top,0.0,3068.38,,0.0,2376.68,T-Shirts,bengaluru,nan,2024-07-01
+2024-11-16,Slip-ons,2.0,1369.81,0.67,904.07,1179.44,Shoes,Pune,B2B,2024-11-01
+2024-03-23,Denim Jacket,0.0,2204.39,,0.0,-546.19,Jackets,Pune,B2B,2024-03-01
+2023-12-07,Sneakers,0.0,,,0.0,1408.3,Shoes,Delhi,B2B,2023-12-01
+2025-02-01,Bodycon,0.0,,,0.0,2663.36,Dresses,Pune,B2B,2025-02-01
+2025-07-17,Puffer Coat,5.0,,,0.0,-168.76,Jackets,bengaluru,nan,2025-07-01
+2024-11-16,Slim Fit Jeans,0.0,2153.57,,0.0,1200.02,Jeans,Mumbai,B2C,2024-11-01
+2024-12-03,Sunglasses,0.0,4746.52,,0.0,1981.22,Accessories,Mumbai,B2B,2024-12-01
+2024-08-21,Bomber Jacket,0.0,,,0.0,-161.86,Jackets,Delhi,B2C,2024-08-01
+2024-08-18,Classic Tee,4.0,,,0.0,-120.11,T-Shirts,Mumbai,nan,2024-08-01
+2025-06-13,Bodycon,0.0,4375.7,0.91,0.0,250.46,Dresses,Bangalore,B2B,2025-06-01
+2023-10-08,Caps,1.0,1426.73,,0.0,2451.99,Accessories,Pune,B2C,2023-10-01
+2025-04-09,Bomber Jacket,0.0,2348.26,,0.0,358.59,Jackets,Bangalore,B2B,2025-04-01
+2024-09-20,Maxi Dress,0.0,,1.25,0.0,881.47,Dresses,bengaluru,B2B,2024-09-01
+2024-12-12,Boots,0.0,1668.18,0.63,0.0,-553.53,Shoes,Delhi,nan,2024-12-01
+2025-01-15,Casual Midi,0.0,,0.06,0.0,2806.51,Dresses,hyderbad,nan,2025-01-01
+2025-01-10,Belts,0.0,,0.8,0.0,2732.84,Accessories,hyderbad,nan,2025-01-01
+2025-03-25,Boots,0.0,,,0.0,-298.07,Shoes,Bangalore,B2B,2025-03-01
+2025-03-24,Crop Top,0.0,,,0.0,2646.08,T-Shirts,Ahmedabad,nan,2025-03-01
+2025-04-27,Boyfriend Jeans,0.0,1203.45,,0.0,1184.36,Jeans,Delhi,B2C,2025-04-01
+2023-10-14,Boots,0.0,,,0.0,937.22,Shoes,Pune,B2C,2023-10-01
+2024-07-26,Ripped Denim,0.0,1010.48,,0.0,2321.53,Jeans,Hyderabad,B2C,2024-07-01
+2025-03-05,Leather Jacket,4.0,,,0.0,1815.94,Jackets,Delhi,B2C,2025-03-01
+2025-04-30,Watches,0.0,,,0.0,1145.05,Accessories,Mumbai,nan,2025-04-01
+2025-03-10,Puffer Coat,4.0,,0.53,0.0,141.76,Jackets,Delhi,B2C,2025-03-01
+2023-10-04,Classic Tee,5.0,2567.59,,0.0,-702.7,T-Shirts,Delhi,B2C,2023-10-01
+2025-04-26,Slip-ons,0.0,,0.81,0.0,938.71,Shoes,Hyd,B2C,2025-04-01
+2024-08-16,Leather Jacket,0.0,1966.21,,0.0,2035.1,Jackets,bengaluru,nan,2024-08-01
+2024-11-27,Crop Top,0.0,1335.29,,0.0,1372.9,T-Shirts,Ahmedabad,B2C,2024-11-01
+2024-10-12,Denim Jacket,0.0,2910.84,,0.0,-304.63,Jackets,Ahmedabad,B2C,2024-10-01
+2024-11-09,Bomber Jacket,0.0,,,0.0,1452.85,Jackets,Mumbai,B2B,2024-11-01
+2024-09-24,Straight Cut,0.0,,,0.0,559.6,Jeans,Delhi,nan,2024-09-01
+2024-08-16,Straight Cut,0.0,3385.59,0.02,0.0,-927.71,Jeans,bengaluru,B2B,2024-08-01
+2024-10-17,Graphic Tee,0.0,3630.24,,0.0,-194.42,T-Shirts,Ahmedabad,nan,2024-10-01
+2025-03-31,Slip-ons,1.0,3989.68,,0.0,999.35,Shoes,Mumbai,B2C,2025-03-01
+2025-03-21,Oversized T-shirt,0.0,2674.79,0.8,0.0,537.3,T-Shirts,Ahmedabad,B2C,2025-03-01
+2025-05-19,Sneakers,0.0,,,0.0,644.42,Shoes,Mumbai,B2C,2025-05-01
+2025-03-19,Casual Midi,0.0,,,0.0,182.23,Dresses,Delhi,B2B,2025-03-01
+2025-05-09,Boots,0.0,1435.85,,0.0,317.58,Shoes,hyderbad,B2B,2025-05-01
+2024-09-16,Ripped Denim,5.0,,0.91,0.0,-730.39,Jeans,Mumbai,B2C,2024-09-01
+2025-01-23,Straight Cut,2.0,1797.91,,0.0,2132.08,Jeans,Ahmedabad,B2C,2025-01-01
+2023-08-15,Sneakers,0.0,4178.18,1.27,0.0,2952.52,Shoes,Mumbai,nan,2023-08-01
+2025-06-09,Loafers,0.0,3094.77,,0.0,2340.79,Shoes,Pune,B2B,2025-06-01
+2023-12-14,Casual Midi,4.0,4220.2,,0.0,2488.92,Dresses,Delhi,B2C,2023-12-01
+2025-04-03,Watches,4.0,,,0.0,1259.95,Accessories,Delhi,B2B,2025-04-01
+2025-06-04,Sneakers,0.0,,,0.0,83.33,Shoes,Ahmedabad,nan,2025-06-01
+2025-01-04,Slip-ons,5.0,2734.95,0.17,11350.04,-657.03,Shoes,Mumbai,B2C,2025-01-01
+2024-09-14,Leather Jacket,2.0,,,0.0,2393.48,Jackets,Bangalore,B2B,2024-09-01
+2024-11-29,Bomber Jacket,6.0,,,0.0,2374.9,Jackets,Bangalore,B2B,2024-11-01
+2024-12-11,Wrap Dress,1.0,1354.69,,0.0,-710.56,Dresses,Hyderabad,B2C,2024-12-01
+2025-06-24,Maxi Dress,0.0,,,0.0,2655.01,Dresses,Delhi,nan,2025-06-01
+2023-08-15,Sunglasses,0.0,4910.91,1.12,0.0,1419.21,Accessories,Hyderabad,B2B,2023-08-01
+2025-06-23,Sunglasses,6.0,3080.12,0.26,13675.73,-678.89,Accessories,Hyderabad,B2C,2025-06-01
+2025-04-22,Maxi Dress,0.0,2516.6,,0.0,2860.05,Dresses,Ahmedabad,B2C,2025-04-01
+2025-07-11,Boots,1.0,1120.52,,0.0,-523.32,Shoes,Hyd,B2B,2025-07-01
+2024-03-16,Oversized T-shirt,0.0,,,0.0,2548.6,T-Shirts,Hyd,nan,2024-03-01
+2024-08-27,Bodycon,0.0,,0.34,0.0,-838.24,Dresses,Hyderabad,B2C,2024-08-01
+2024-11-23,Bodycon,0.0,854.8,,0.0,400.41,Dresses,Delhi,B2C,2024-11-01
+2025-05-24,Crop Top,0.0,,0.74,0.0,647.81,T-Shirts,Bangalore,B2C,2025-05-01
+2025-05-09,Belts,0.0,2912.48,0.39,0.0,565.53,Accessories,Mumbai,B2C,2025-05-01
+2023-11-12,Watches,6.0,,0.6,0.0,1657.74,Accessories,Mumbai,B2C,2023-11-01
+2025-04-20,Boyfriend Jeans,0.0,,,0.0,238.33,Jeans,Mumbai,B2C,2025-04-01
+2024-10-04,Slip-ons,0.0,1469.13,0.11,0.0,665.1,Shoes,Ahmedabad,B2C,2024-10-01
+2024-06-14,Oversized T-shirt,1.0,4234.28,1.03,4190.666916,2931.9,T-Shirts,Mumbai,B2B,2024-06-01
+2025-02-28,Sunglasses,2.0,1234.27,,0.0,-911.71,Accessories,Pune,B2B,2025-02-01
+2024-05-31,Maxi Dress,3.0,4971.74,,0.0,1386.13,Dresses,Bangalore,nan,2024-05-01
+2024-07-28,Belts,0.0,,,0.0,-940.51,Accessories,Pune,B2B,2024-07-01
+2023-09-15,Wrap Dress,0.0,,0.7,0.0,2544.92,Dresses,Ahmedabad,B2B,2023-09-01
+2024-10-31,Ripped Denim,0.0,,,0.0,17.96,Jeans,Mumbai,B2B,2024-10-01
+2024-10-08,Classic Tee,6.0,,,0.0,-248.49,T-Shirts,Ahmedabad,B2B,2024-10-01
+2025-03-07,Sunglasses,3.0,1193.03,,0.0,-876.83,Accessories,Mumbai,B2B,2025-03-01
+2024-10-16,Oversized T-shirt,0.0,3725.58,,0.0,2544.55,T-Shirts,Pune,nan,2024-10-01
+2025-03-06,Boots,0.0,2077.82,,0.0,2769.01,Shoes,Pune,nan,2025-03-01
+2024-07-29,Casual Midi,4.0,2975.64,,0.0,-644.2,Dresses,Hyderabad,nan,2024-07-01
+2024-10-22,Oversized T-shirt,5.0,,,0.0,2549.09,T-Shirts,Pune,nan,2024-10-01
+2024-10-31,Sunglasses,0.0,702.86,,0.0,577.7,Accessories,Pune,B2C,2024-10-01
+2024-08-22,Crop Top,4.0,3590.4,,0.0,-86.57,T-Shirts,bengaluru,nan,2024-08-01
+2025-04-02,Wrap Dress,0.0,2975.33,,0.0,1035.45,Dresses,hyderbad,nan,2025-04-01
+2024-01-04,Slip-ons,0.0,,1.0,0.0,999.95,Shoes,Delhi,nan,2024-01-01
+2024-07-27,Graphic Tee,0.0,3266.05,,0.0,1188.89,T-Shirts,Mumbai,B2C,2024-07-01
+2025-03-10,Sunglasses,0.0,,,0.0,614.38,Accessories,Mumbai,B2B,2025-03-01
+2025-06-26,Slip-ons,0.0,,0.98,0.0,1522.69,Shoes,Mumbai,B2C,2025-06-01
+2024-10-08,Caps,4.0,,,0.0,2628.09,Accessories,bengaluru,B2C,2024-10-01
+2025-05-21,Sneakers,0.0,1151.07,,0.0,854.02,Shoes,bengaluru,B2B,2025-05-01
+2025-05-31,Classic Tee,0.0,1760.85,,0.0,-542.71,T-Shirts,Pune,nan,2025-05-01
+2025-07-12,Crop Top,0.0,2809.88,,0.0,1063.07,T-Shirts,Ahmedabad,B2B,2025-07-01
+2024-04-29,Leather Jacket,5.0,,1.15,0.0,-208.43,Jackets,Mumbai,nan,2024-04-01
+2025-04-03,Puffer Coat,6.0,4068.82,,0.0,719.55,Jackets,Ahmedabad,B2B,2025-04-01
+2024-09-19,Denim Jacket,0.0,,,0.0,212.87,Jackets,Hyderabad,nan,2024-09-01
+2024-07-28,Wrap Dress,0.0,2610.84,,0.0,-904.51,Dresses,Bangalore,B2C,2024-07-01
+2025-01-13,Sneakers,0.0,,,0.0,1353.01,Shoes,Mumbai,B2C,2025-01-01
+2023-09-23,Caps,0.0,1571.58,1.17,0.0,1195.34,Accessories,Hyd,B2B,2023-09-01
+2025-03-20,Caps,0.0,940.71,,0.0,1317.26,Accessories,Delhi,nan,2025-03-01
+2025-05-04,Casual Midi,0.0,1323.61,,0.0,-63.42,Dresses,Delhi,B2C,2025-05-01
+2025-03-23,Boots,0.0,4459.2,,0.0,1008.2,Shoes,Delhi,nan,2025-03-01
+2025-01-20,Classic Tee,0.0,3163.95,,0.0,1267.01,T-Shirts,Mumbai,nan,2025-01-01
+2024-10-07,Classic Tee,0.0,3809.95,1.29,0.0,1252.1,T-Shirts,Bangalore,B2B,2024-10-01
+2025-04-09,Classic Tee,3.0,,0.64,0.0,2870.13,T-Shirts,Mumbai,B2C,2025-04-01
+2025-02-20,Bomber Jacket,0.0,431.18,,0.0,-183.75,Jackets,Pune,nan,2025-02-01
+2024-10-16,Crop Top,0.0,1806.81,1.1,0.0,591.13,T-Shirts,Ahmedabad,nan,2024-10-01
+2025-01-26,Slip-ons,0.0,1528.94,0.67,0.0,2294.33,Shoes,Delhi,B2B,2025-01-01
+2024-06-22,Boyfriend Jeans,0.0,1020.85,,0.0,-881.4,Jeans,Ahmedabad,B2B,2024-06-01
+2024-11-21,Maxi Dress,0.0,2581.29,,0.0,2300.14,Dresses,Hyd,B2B,2024-11-01
+2025-04-07,Slip-ons,0.0,3643.63,0.19,0.0,375.4,Shoes,Mumbai,B2C,2025-04-01
+2024-04-22,Wrap Dress,4.0,4312.21,,0.0,552.97,Dresses,Delhi,B2C,2024-04-01
+2025-01-04,Wrap Dress,0.0,2686.05,,0.0,2643.46,Dresses,Hyd,B2C,2025-01-01
+2025-05-18,Straight Cut,0.0,2538.3,,0.0,-820.5,Jeans,Mumbai,B2B,2025-05-01
+2025-07-16,Boots,0.0,1934.02,,0.0,897.11,Shoes,Delhi,B2B,2025-07-01
+2025-03-03,Maxi Dress,0.0,,,0.0,1393.12,Dresses,Mumbai,nan,2025-03-01
+2025-02-22,Straight Cut,0.0,,,0.0,2100.4,Jeans,Ahmedabad,B2C,2025-02-01
+2024-09-15,Caps,2.0,,,0.0,87.1,Accessories,Ahmedabad,B2B,2024-09-01
+2024-09-18,Maxi Dress,0.0,4767.37,,0.0,2319.14,Dresses,Delhi,B2B,2024-09-01
+2025-04-20,Wrap Dress,3.0,3952.46,0.82,2134.33,836.99,Dresses,bengaluru,B2C,2025-04-01
+2024-11-16,Loafers,0.0,537.77,0.05,0.0,2205.16,Shoes,bengaluru,B2C,2024-11-01
+2024-05-07,Watches,0.0,3321.05,1.05,0.0,-196.89,Accessories,hyderbad,nan,2024-05-01
+2024-03-12,Boyfriend Jeans,2.0,1209.8,,0.0,959.68,Jeans,Bangalore,nan,2024-03-01
+2023-12-24,Graphic Tee,0.0,3881.17,,0.0,339.88,T-Shirts,Mumbai,B2B,2023-12-01
+2024-10-12,Slim Fit Jeans,0.0,,0.93,0.0,301.28,Jeans,Hyderabad,B2B,2024-10-01
+2024-10-02,Watches,0.0,,0.08,0.0,-237.66,Accessories,Bangalore,B2C,2024-10-01
+2025-06-02,Bomber Jacket,0.0,,0.36,0.0,1132.58,Jackets,Pune,B2C,2025-06-01
+2025-06-11,Slip-ons,1.0,,,0.0,1004.43,Shoes,Pune,nan,2025-06-01
+2025-03-13,Slim Fit Jeans,4.0,,,0.0,680.91,Jeans,Mumbai,B2B,2025-03-01
+2024-12-30,Sunglasses,2.0,,0.29,0.0,-986.66,Accessories,Bangalore,B2C,2024-12-01
+2023-08-20,Casual Midi,0.0,857.22,,0.0,-806.63,Dresses,Delhi,B2B,2023-08-01
+2025-06-24,Graphic Tee,0.0,,,0.0,1627.8,T-Shirts,Hyderabad,nan,2025-06-01
+2025-04-25,Classic Tee,0.0,,1.01,0.0,1626.26,T-Shirts,Pune,nan,2025-04-01
+2025-03-06,Belts,0.0,4142.54,,0.0,2453.99,Accessories,Ahmedabad,B2B,2025-03-01
+2024-12-06,Loafers,0.0,2191.65,,0.0,2424.24,Shoes,Mumbai,nan,2024-12-01
+2024-10-01,Leather Jacket,0.0,1762.28,,0.0,2590.56,Jackets,Delhi,B2B,2024-10-01
+2023-08-17,Wrap Dress,0.0,,,0.0,-780.6,Dresses,bengaluru,nan,2023-08-01
+2025-01-23,Wrap Dress,3.0,662.52,0.96,79.5,2079.07,Dresses,bengaluru,B2B,2025-01-01
+2025-01-04,Bomber Jacket,0.0,906.82,0.92,0.0,2348.39,Jackets,Ahmedabad,nan,2025-01-01
+2024-11-15,Oversized T-shirt,0.0,3981.39,,0.0,1764.19,T-Shirts,Pune,B2C,2024-11-01
+2024-11-28,Watches,0.0,,0.65,0.0,2062.97,Accessories,Mumbai,B2B,2024-11-01
+2023-09-13,Bodycon,0.0,,0.27,0.0,2299.86,Dresses,Ahmedabad,B2C,2023-09-01
+2024-11-16,Leather Jacket,0.0,2865.62,0.8,0.0,-660.8,Jackets,Ahmedabad,B2B,2024-11-01
+2024-09-30,Crop Top,0.0,,,0.0,-299.78,T-Shirts,Delhi,B2C,2024-09-01
+2024-08-08,Maxi Dress,0.0,927.64,,0.0,-742.69,Dresses,Pune,nan,2024-08-01
+2024-11-18,Leather Jacket,0.0,3131.57,,0.0,517.22,Jackets,Ahmedabad,B2C,2024-11-01
+2025-05-16,Belts,0.0,,,0.0,2141.81,Accessories,Pune,B2B,2025-05-01
+2025-02-03,Graphic Tee,0.0,,,0.0,-972.74,T-Shirts,Bangalore,B2C,2025-02-01
+2024-12-13,Casual Midi,0.0,,,0.0,-420.95,Dresses,Mumbai,B2B,2024-12-01
+2024-11-02,Boots,0.0,2119.66,,0.0,-203.89,Shoes,Pune,B2C,2024-11-01
+2025-04-07,Watches,0.0,4376.41,,0.0,1713.03,Accessories,Mumbai,B2C,2025-04-01
+2025-06-24,Watches,1.0,,0.71,0.0,54.58,Accessories,Ahmedabad,nan,2025-06-01
+2024-09-24,Maxi Dress,0.0,,,0.0,1205.38,Dresses,Mumbai,B2C,2024-09-01
+2025-01-21,Slip-ons,0.0,,,0.0,-609.52,Shoes,Pune,B2B,2025-01-01
+2024-10-22,Straight Cut,2.0,,,0.0,1870.24,Jeans,Ahmedabad,B2C,2024-10-01
+2025-07-22,Classic Tee,0.0,630.28,,0.0,2988.11,T-Shirts,Delhi,B2B,2025-07-01
+2024-12-23,Belts,0.0,810.62,,0.0,-69.8,Accessories,Bangalore,B2C,2024-12-01
+2023-09-02,Loafers,0.0,,,0.0,1022.04,Shoes,Hyd,B2C,2023-09-01
+2025-07-14,Puffer Coat,6.0,4954.67,,0.0,2176.54,Jackets,Hyd,nan,2025-07-01
+2025-01-15,Boots,3.0,,,0.0,-723.01,Shoes,Ahmedabad,B2B,2025-01-01
+2025-02-06,Loafers,6.0,,1.06,0.0,28.77,Shoes,Delhi,nan,2025-02-01
+2025-01-22,Graphic Tee,0.0,,,0.0,-24.93,T-Shirts,Mumbai,B2B,2025-01-01
+2025-06-23,Caps,2.0,,0.53,0.0,2192.44,Accessories,Hyd,B2B,2025-06-01
+2024-05-21,Boyfriend Jeans,0.0,1332.39,1.09,239.83,707.79,Jeans,Bangalore,nan,2024-05-01
+2025-07-08,Sneakers,0.0,1001.57,,0.0,2285.61,Shoes,Hyderabad,B2C,2025-07-01
+2025-03-17,Watches,0.0,2709.1,0.82,0.0,1386.25,Accessories,Delhi,nan,2025-03-01
+2025-06-19,Oversized T-shirt,0.0,3027.66,1.21,0.0,1971.23,T-Shirts,Ahmedabad,B2B,2025-06-01
+2025-06-12,Denim Jacket,0.0,968.53,0.3,0.0,-39.14,Jackets,Delhi,B2C,2025-06-01
+2024-12-07,Boyfriend Jeans,3.0,3887.5,,0.0,1787.25,Jeans,Delhi,nan,2024-12-01
+2025-01-02,Leather Jacket,0.0,2267.72,,0.0,-459.62,Jackets,Mumbai,B2C,2025-01-01
+2024-02-06,Belts,0.0,4218.96,0.01,0.0,1483.9,Accessories,Pune,B2B,2024-02-01
+2024-08-22,Leather Jacket,0.0,2712.09,,0.0,2585.79,Jackets,hyderbad,B2C,2024-08-01
+2025-07-17,Leather Jacket,0.0,3862.58,,0.0,794.8,Jackets,Ahmedabad,B2B,2025-07-01
+2024-05-01,Casual Midi,0.0,3655.37,,0.0,-844.23,Dresses,hyderbad,B2C,2024-05-01
+2024-11-02,Bodycon,0.0,,,0.0,24.78,Dresses,Ahmedabad,B2C,2024-11-01
+2025-01-01,Loafers,0.0,,0.64,0.0,968.3,Shoes,Pune,nan,2025-01-01
+2025-06-07,Crop Top,6.0,,,0.0,595.51,T-Shirts,Hyderabad,B2B,2025-06-01
+2024-01-23,Straight Cut,0.0,,0.92,0.0,2505.39,Jeans,Ahmedabad,B2C,2024-01-01
+2025-07-05,Maxi Dress,0.0,1611.02,,0.0,2610.41,Dresses,Pune,B2C,2025-07-01
+2023-12-10,Graphic Tee,0.0,,0.14,0.0,-512.13,T-Shirts,hyderbad,B2C,2023-12-01
+2025-02-17,Watches,0.0,2349.3,0.18,0.0,2503.67,Accessories,Delhi,nan,2025-02-01
+2025-02-15,Sunglasses,0.0,,,0.0,2347.05,Accessories,Pune,nan,2025-02-01
+2025-05-02,Bomber Jacket,0.0,4368.12,,0.0,2434.6,Jackets,Delhi,B2C,2025-05-01
+2024-05-04,Denim Jacket,2.0,,1.08,0.0,902.93,Jackets,Mumbai,B2B,2024-05-01
+2025-06-16,Boyfriend Jeans,0.0,2543.93,,0.0,2177.82,Jeans,Ahmedabad,B2C,2025-06-01
+2024-10-12,Casual Midi,0.0,4854.03,,0.0,864.66,Dresses,Ahmedabad,nan,2024-10-01
+2025-05-18,Denim Jacket,3.0,,0.05,0.0,-823.2,Jackets,Pune,nan,2025-05-01
+2024-12-13,Ripped Denim,0.0,1540.5,,0.0,1385.44,Jeans,Mumbai,B2B,2024-12-01
+2025-01-23,Ripped Denim,0.0,,,0.0,2077.49,Jeans,Hyderabad,B2B,2025-01-01
+2024-10-23,Graphic Tee,4.0,2403.95,,0.0,858.23,T-Shirts,Mumbai,B2C,2024-10-01
+2025-06-02,Belts,0.0,2170.71,0.58,0.0,1689.68,Accessories,bengaluru,nan,2025-06-01
+2024-09-25,Crop Top,0.0,1762.23,,0.0,-736.69,T-Shirts,bengaluru,B2C,2024-09-01
+2024-12-28,Straight Cut,0.0,3445.9,0.81,0.0,2374.18,Jeans,Mumbai,B2B,2024-12-01
+2024-11-25,Slip-ons,0.0,,,0.0,691.31,Shoes,Ahmedabad,B2B,2024-11-01
+2025-07-08,Wrap Dress,0.0,,,0.0,2766.36,Dresses,Pune,B2B,2025-07-01
+2024-07-22,Puffer Coat,1.0,,,0.0,623.39,Jackets,Mumbai,nan,2024-07-01
+2025-05-29,Wrap Dress,3.0,4524.64,1.09,13425.964272000001,1906.0,Dresses,Pune,B2C,2025-05-01
+2025-02-21,Loafers,0.0,,,0.0,1342.52,Shoes,Ahmedabad,B2C,2025-02-01
+2025-05-23,Casual Midi,0.0,,,0.0,2915.25,Dresses,Delhi,B2B,2025-05-01
+2025-07-16,Casual Midi,1.0,4604.85,0.14,3960.17,-627.17,Dresses,Hyderabad,nan,2025-07-01
+2023-11-18,Caps,0.0,,,0.0,-345.61,Accessories,Mumbai,B2C,2023-11-01
+2025-02-08,Straight Cut,0.0,,,0.0,-758.81,Jeans,Mumbai,nan,2025-02-01
+2025-05-23,Slip-ons,0.0,2420.16,,0.0,2707.96,Shoes,Delhi,B2C,2025-05-01
+2025-01-12,Casual Midi,1.0,2496.17,1.11,2468.462513,810.82,Dresses,Pune,B2C,2025-01-01
+2025-03-28,Classic Tee,0.0,4808.35,,0.0,-282.61,T-Shirts,Ahmedabad,nan,2025-03-01
+2024-12-01,Watches,0.0,3427.66,,0.0,1441.3,Accessories,Mumbai,B2C,2024-12-01
+2024-09-27,Oversized T-shirt,0.0,4205.29,,0.0,2223.03,T-Shirts,Hyd,nan,2024-09-01
+2024-11-17,Loafers,6.0,4450.17,,0.0,-96.55,Shoes,Ahmedabad,nan,2024-11-01
+2025-06-06,Caps,2.0,,,0.0,773.71,Accessories,Ahmedabad,B2C,2025-06-01
+2024-10-03,Maxi Dress,3.0,,0.62,0.0,-835.44,Dresses,bengaluru,B2C,2024-10-01
+2024-01-30,Slip-ons,0.0,,1.25,0.0,311.56,Shoes,Pune,nan,2024-01-01
+2025-04-22,Wrap Dress,0.0,2209.49,,0.0,1944.57,Dresses,Hyd,B2C,2025-04-01
+2025-07-11,Straight Cut,0.0,,,0.0,-306.57,Jeans,Hyd,B2C,2025-07-01
+2024-04-16,Maxi Dress,1.0,,,0.0,-132.08,Dresses,Mumbai,nan,2024-04-01
+2025-03-06,Casual Midi,0.0,1438.68,,0.0,2726.72,Dresses,Ahmedabad,B2C,2025-03-01
+2025-05-16,Sneakers,6.0,2755.37,,0.0,613.59,Shoes,Delhi,B2C,2025-05-01
+2025-02-12,Leather Jacket,0.0,,,0.0,716.99,Jackets,Bangalore,B2B,2025-02-01
+2025-05-05,Belts,0.0,4478.08,,0.0,2090.38,Accessories,Pune,nan,2025-05-01
+2025-03-24,Casual Midi,0.0,535.27,,0.0,1787.52,Dresses,Ahmedabad,B2B,2025-03-01
+2025-01-21,Bodycon,0.0,,,0.0,980.52,Dresses,Mumbai,B2C,2025-01-01
+2025-06-02,Boots,0.0,,,0.0,1444.24,Shoes,Bangalore,nan,2025-06-01
+2024-08-04,Sneakers,1.0,2854.4,,0.0,542.9,Shoes,Bangalore,B2C,2024-08-01
+2024-09-04,Crop Top,0.0,633.23,,0.0,232.2,T-Shirts,Mumbai,B2C,2024-09-01
+2024-09-09,Maxi Dress,0.0,2957.48,,0.0,2744.25,Dresses,hyderbad,B2B,2024-09-01
+2025-03-20,Graphic Tee,0.0,,0.5,0.0,399.62,T-Shirts,bengaluru,B2C,2025-03-01
+2024-09-04,Boots,6.0,4437.44,,0.0,493.76,Shoes,Pune,B2C,2024-09-01
+2024-11-22,Loafers,0.0,4300.05,,0.0,-589.26,Shoes,bengaluru,B2B,2024-11-01
+2025-06-26,Boots,0.0,,,0.0,742.42,Shoes,Hyd,nan,2025-06-01
+2025-05-06,Maxi Dress,1.0,2710.56,,0.0,2414.47,Dresses,Delhi,nan,2025-05-01
+2025-05-26,Leather Jacket,4.0,2540.1,0.69,3149.72,733.06,Jackets,Mumbai,B2C,2025-05-01
+2024-10-06,Ripped Denim,6.0,3064.21,,0.0,1569.81,Jeans,Delhi,B2C,2024-10-01
+2024-10-07,Wrap Dress,0.0,4456.65,,0.0,9.1,Dresses,Delhi,B2C,2024-10-01
+2024-07-24,Sunglasses,0.0,3899.04,,0.0,2522.67,Accessories,Ahmedabad,nan,2024-07-01
+2023-10-17,Leather Jacket,3.0,,,0.0,2089.34,Jackets,bengaluru,B2C,2023-10-01
+2024-11-01,Boyfriend Jeans,3.0,,,0.0,2814.36,Jeans,Mumbai,nan,2024-11-01
+2024-10-07,Belts,6.0,3294.21,0.89,2174.18,1874.46,Accessories,Pune,B2C,2024-10-01
+2025-07-22,Crop Top,0.0,,1.15,0.0,-230.98,T-Shirts,Ahmedabad,nan,2025-07-01
+2023-12-16,Puffer Coat,0.0,491.36,0.42,0.0,1231.37,Jackets,Delhi,nan,2023-12-01
+2025-04-15,Denim Jacket,6.0,,0.94,0.0,2079.01,Jackets,bengaluru,nan,2025-04-01
+2024-04-09,Loafers,0.0,2287.67,0.56,0.0,-827.66,Shoes,Hyd,B2B,2024-04-01
+2025-04-23,Denim Jacket,1.0,,,0.0,-810.33,Jackets,Pune,B2C,2025-04-01
+2024-08-23,Casual Midi,4.0,1405.39,,0.0,712.37,Dresses,Bangalore,B2C,2024-08-01
+2025-03-10,Bodycon,0.0,3974.58,,0.0,-0.12,Dresses,Hyderabad,nan,2025-03-01
+2024-07-27,Loafers,0.0,3241.57,,0.0,2518.36,Shoes,Ahmedabad,B2C,2024-07-01
+2023-08-09,Maxi Dress,0.0,,0.16,0.0,1019.45,Dresses,Delhi,nan,2023-08-01
+2024-10-04,Sneakers,0.0,3189.35,,0.0,-683.11,Shoes,Bangalore,nan,2024-10-01
+2025-07-02,Graphic Tee,6.0,,0.29,0.0,-958.22,T-Shirts,Pune,B2C,2025-07-01
+2025-01-09,Bodycon,0.0,,0.29,0.0,2879.59,Dresses,Delhi,nan,2025-01-01
+2025-06-04,Graphic Tee,0.0,,,0.0,-778.84,T-Shirts,Ahmedabad,nan,2025-06-01
+2025-04-23,Graphic Tee,0.0,,1.27,0.0,2892.16,T-Shirts,Mumbai,B2C,2025-04-01
+2024-11-30,Maxi Dress,0.0,3335.27,1.13,0.0,1415.8,Dresses,Mumbai,nan,2024-11-01
+2025-06-03,Caps,0.0,,0.3,0.0,2013.34,Accessories,Pune,B2C,2025-06-01
+2023-11-30,Boots,0.0,,1.15,0.0,2166.71,Shoes,Ahmedabad,B2C,2023-11-01
+2023-12-23,Boots,0.0,,,0.0,1998.57,Shoes,Pune,nan,2023-12-01
+2024-12-06,Maxi Dress,0.0,3978.48,,0.0,929.92,Dresses,Delhi,nan,2024-12-01
+2025-05-03,Straight Cut,0.0,4426.82,,0.0,2095.45,Jeans,Hyderabad,B2C,2025-05-01
+2024-07-30,Leather Jacket,0.0,3062.79,,0.0,1135.53,Jackets,hyderbad,nan,2024-07-01
+2024-08-17,Straight Cut,0.0,2688.08,,0.0,1913.21,Jeans,Pune,B2B,2024-08-01
+2025-03-08,Casual Midi,2.0,2440.38,,0.0,-899.53,Dresses,bengaluru,B2B,2025-03-01
+2024-12-16,Watches,0.0,,,0.0,949.17,Accessories,Pune,B2B,2024-12-01
+2025-02-22,Casual Midi,1.0,,,0.0,261.63,Dresses,Pune,B2B,2025-02-01
+2024-04-28,Ripped Denim,4.0,1529.48,,0.0,1325.56,Jeans,Mumbai,B2C,2024-04-01
+2025-06-06,Boots,0.0,1005.41,,0.0,566.18,Shoes,Delhi,B2C,2025-06-01
+2025-04-13,Crop Top,0.0,,,0.0,1145.48,T-Shirts,Hyderabad,B2C,2025-04-01
+2024-08-01,Straight Cut,0.0,,1.27,0.0,1960.76,Jeans,Hyderabad,B2C,2024-08-01
+2025-03-26,Sneakers,0.0,,,0.0,1864.22,Shoes,Pune,B2B,2025-03-01
+2025-02-06,Straight Cut,0.0,,,0.0,2903.66,Jeans,Pune,nan,2025-02-01
+2025-03-20,Sneakers,0.0,1718.14,,0.0,1309.05,Shoes,Ahmedabad,B2B,2025-03-01
+2025-02-26,Slip-ons,0.0,,0.76,0.0,-357.33,Shoes,Pune,B2C,2025-02-01
+2025-05-05,Straight Cut,0.0,1580.59,0.08,0.0,1786.82,Jeans,Delhi,B2B,2025-05-01
+2025-05-29,Leather Jacket,0.0,4066.97,0.59,0.0,977.09,Jackets,Mumbai,nan,2025-05-01
+2024-01-22,Casual Midi,0.0,,,0.0,761.35,Dresses,Ahmedabad,B2C,2024-01-01
+2024-10-21,Caps,1.0,3508.21,0.62,1333.12,-309.15,Accessories,Bangalore,B2B,2024-10-01
+2024-10-22,Leather Jacket,4.0,,,0.0,1339.62,Jackets,Ahmedabad,B2C,2024-10-01
+2025-02-16,Boyfriend Jeans,0.0,1295.44,,0.0,1552.41,Jeans,Ahmedabad,B2C,2025-02-01
+2025-02-11,Wrap Dress,5.0,1378.76,0.19,5583.98,2284.97,Dresses,Mumbai,B2B,2025-02-01
+2024-10-30,Ripped Denim,1.0,1289.24,,0.0,555.48,Jeans,Mumbai,B2B,2024-10-01
+2024-11-13,Classic Tee,0.0,,0.59,0.0,259.57,T-Shirts,Ahmedabad,B2C,2024-11-01
+2024-01-31,Oversized T-shirt,0.0,1042.41,,0.0,2778.49,T-Shirts,Ahmedabad,B2C,2024-01-01
+2025-05-18,Slim Fit Jeans,0.0,,,0.0,2829.76,Jeans,Ahmedabad,nan,2025-05-01
+2025-06-25,Slim Fit Jeans,0.0,,1.09,0.0,1854.64,Jeans,hyderbad,nan,2025-06-01
+2024-12-19,Slim Fit Jeans,1.0,1095.03,,0.0,1317.75,Jeans,Ahmedabad,B2C,2024-12-01
+2024-11-16,Boyfriend Jeans,0.0,4922.99,,0.0,-712.37,Jeans,Bangalore,B2B,2024-11-01
+2025-03-07,Casual Midi,0.0,1207.99,,0.0,2195.11,Dresses,bengaluru,B2C,2025-03-01
+2024-10-09,Boots,0.0,,,0.0,371.77,Shoes,Pune,nan,2024-10-01
+2024-08-01,Puffer Coat,0.0,,0.34,0.0,-496.94,Jackets,Delhi,B2B,2024-08-01
+2023-09-23,Slip-ons,0.0,3148.46,,0.0,-165.49,Shoes,bengaluru,B2B,2023-09-01
+2024-08-29,Boots,0.0,,,0.0,-397.76,Shoes,hyderbad,nan,2024-08-01
+2025-02-11,Boots,0.0,,,0.0,2233.28,Shoes,Hyderabad,B2B,2025-02-01
+2025-04-16,Caps,0.0,3412.15,0.01,0.0,1862.5,Accessories,Hyd,B2B,2025-04-01
+2024-12-23,Ripped Denim,5.0,509.54,,0.0,2233.39,Jeans,Delhi,B2C,2024-12-01
+2025-07-04,Watches,5.0,,,0.0,829.94,Accessories,Pune,B2C,2025-07-01
+2024-11-26,Crop Top,0.0,899.41,,0.0,477.1,T-Shirts,Delhi,nan,2024-11-01
+2025-01-07,Casual Midi,0.0,2550.98,,0.0,2161.78,Dresses,Delhi,B2B,2025-01-01
+2025-06-09,Caps,0.0,857.68,,0.0,1462.91,Accessories,Mumbai,B2B,2025-06-01
+2025-04-10,Bodycon,3.0,,0.49,0.0,1765.39,Dresses,Hyd,nan,2025-04-01
+2024-06-29,Sneakers,6.0,429.37,,0.0,-21.4,Shoes,Mumbai,B2B,2024-06-01
+2024-12-22,Sneakers,3.0,500.41,,0.0,1732.45,Shoes,Mumbai,nan,2024-12-01
+2024-08-28,Belts,0.0,2971.36,0.49,0.0,153.4,Accessories,Ahmedabad,nan,2024-08-01
+2024-01-29,Crop Top,0.0,935.57,,0.0,-111.36,T-Shirts,Ahmedabad,B2B,2024-01-01
+2024-01-15,Maxi Dress,0.0,,,0.0,2031.95,Dresses,Mumbai,nan,2024-01-01
+2025-06-06,Loafers,3.0,4467.25,,0.0,2388.55,Shoes,hyderbad,nan,2025-06-01
+2025-05-05,Wrap Dress,0.0,,,0.0,-452.24,Dresses,Delhi,B2B,2025-05-01
+2024-09-28,Loafers,0.0,4867.51,1.09,0.0,1184.65,Shoes,Mumbai,B2B,2024-09-01
+2023-11-19,Bomber Jacket,0.0,,,0.0,1900.77,Jackets,Pune,B2C,2023-11-01
+2024-10-09,Classic Tee,4.0,4458.48,,0.0,631.0,T-Shirts,Bangalore,B2B,2024-10-01
+2024-02-21,Denim Jacket,6.0,2188.74,,0.0,-885.72,Jackets,bengaluru,B2C,2024-02-01
+2025-03-30,Puffer Coat,0.0,3820.42,1.03,0.0,-105.92,Jackets,Mumbai,B2B,2025-03-01
+2024-11-24,Sneakers,0.0,,,0.0,103.57,Shoes,Delhi,nan,2024-11-01
+2025-05-09,Bomber Jacket,0.0,3440.31,,0.0,921.38,Jackets,Bangalore,B2B,2025-05-01
+2025-05-25,Boots,0.0,,,0.0,990.71,Shoes,hyderbad,nan,2025-05-01
+2025-07-16,Denim Jacket,3.0,1625.58,0.1,4389.07,2368.55,Jackets,Pune,nan,2025-07-01
+2025-03-29,Wrap Dress,0.0,,0.06,0.0,-914.91,Dresses,Delhi,nan,2025-03-01
+2025-04-26,Caps,0.0,3246.04,,0.0,-611.03,Accessories,Hyd,nan,2025-04-01
+2025-02-26,Crop Top,0.0,,,0.0,-722.21,T-Shirts,Hyderabad,B2B,2025-02-01
+2024-03-22,Slip-ons,5.0,,,0.0,2235.23,Shoes,Bangalore,B2B,2024-03-01
+2025-01-03,Slim Fit Jeans,0.0,3605.36,1.01,0.0,-311.29,Jeans,Ahmedabad,B2B,2025-01-01
+2025-03-20,Sunglasses,3.0,4550.95,,0.0,-951.64,Accessories,Ahmedabad,nan,2025-03-01
+2024-11-19,Bomber Jacket,5.0,753.85,,0.0,251.29,Jackets,Delhi,B2C,2024-11-01
+2025-07-01,Puffer Coat,0.0,3384.51,,0.0,2776.41,Jackets,bengaluru,B2B,2025-07-01
+2025-05-20,Watches,0.0,,,0.0,1866.74,Accessories,Hyderabad,B2C,2025-05-01
+2024-11-23,Slim Fit Jeans,0.0,,1.02,0.0,1965.45,Jeans,Hyd,B2C,2024-11-01
+2025-02-16,Bomber Jacket,0.0,1823.51,,0.0,378.92,Jackets,Hyd,nan,2025-02-01
+2025-06-22,Straight Cut,0.0,2942.95,,0.0,-519.87,Jeans,bengaluru,B2B,2025-06-01
+2024-08-04,Slim Fit Jeans,0.0,3643.5,,0.0,1452.6,Jeans,Delhi,B2B,2024-08-01
+2025-06-23,Bodycon,0.0,4756.67,0.75,0.0,-442.75,Dresses,Pune,B2C,2025-06-01
+2025-01-09,Belts,2.0,2159.68,,0.0,1873.8,Accessories,Pune,nan,2025-01-01
+2025-01-29,Oversized T-shirt,0.0,,,0.0,2312.72,T-Shirts,Hyd,B2B,2025-01-01
+2024-12-31,Caps,4.0,,,0.0,-673.77,Accessories,Delhi,B2C,2024-12-01
+2025-05-24,Slim Fit Jeans,0.0,,,0.0,2990.98,Jeans,Ahmedabad,B2B,2025-05-01
+2025-03-28,Wrap Dress,0.0,1430.06,0.98,0.0,-530.32,Dresses,Pune,nan,2025-03-01
+2025-01-13,Caps,3.0,,,0.0,2913.29,Accessories,Pune,nan,2025-01-01
+2025-05-14,Straight Cut,0.0,,,0.0,458.44,Jeans,Delhi,B2C,2025-05-01
+2023-10-19,Straight Cut,0.0,,,0.0,1676.75,Jeans,Delhi,nan,2023-10-01
+2024-10-15,Loafers,0.0,4140.86,,0.0,162.16,Shoes,Delhi,B2B,2024-10-01
+2024-10-16,Caps,0.0,3127.73,0.06,0.0,-793.02,Accessories,Ahmedabad,nan,2024-10-01
+2024-03-13,Bodycon,0.0,,1.27,0.0,1219.82,Dresses,Pune,B2B,2024-03-01
+2024-08-02,Bomber Jacket,0.0,4268.68,0.67,0.0,1818.31,Jackets,Delhi,nan,2024-08-01
+2024-09-17,Slip-ons,2.0,1832.16,,0.0,2843.62,Shoes,Mumbai,B2C,2024-09-01
+2025-01-27,Bomber Jacket,0.0,3714.46,,0.0,2452.72,Jackets,Ahmedabad,B2C,2025-01-01
+2024-08-12,Caps,4.0,4411.39,,0.0,-501.29,Accessories,Hyderabad,nan,2024-08-01
+2024-09-01,Oversized T-shirt,0.0,,0.22,0.0,756.56,T-Shirts,bengaluru,nan,2024-09-01
+2023-11-26,Sneakers,0.0,,,0.0,2661.66,Shoes,Ahmedabad,B2B,2023-11-01
+2023-12-19,Loafers,5.0,2476.15,,0.0,387.88,Shoes,Pune,B2C,2023-12-01
+2024-10-26,Wrap Dress,0.0,2632.44,,0.0,2036.93,Dresses,Pune,nan,2024-10-01
+2025-07-06,Bomber Jacket,0.0,,,0.0,261.68,Jackets,Delhi,B2B,2025-07-01
+2024-11-15,Classic Tee,5.0,1510.89,,0.0,2959.19,T-Shirts,bengaluru,B2B,2024-11-01
+2025-01-17,Loafers,0.0,,,0.0,1885.43,Shoes,Delhi,B2B,2025-01-01
+2024-09-26,Loafers,0.0,4193.1,,0.0,436.03,Shoes,Hyd,B2C,2024-09-01
+2024-07-24,Leather Jacket,0.0,714.5,0.72,0.0,-29.59,Jackets,Delhi,B2B,2024-07-01
+2024-08-27,Crop Top,0.0,2489.18,,0.0,-22.68,T-Shirts,Ahmedabad,B2C,2024-08-01
+2024-08-04,Leather Jacket,0.0,,,0.0,1953.07,Jackets,hyderbad,B2B,2024-08-01
+2023-07-29,Belts,0.0,,,0.0,2711.18,Accessories,Mumbai,B2C,2023-07-01
+2024-03-14,Graphic Tee,5.0,,,0.0,1037.5,T-Shirts,Hyderabad,B2B,2024-03-01
+2024-09-27,Caps,0.0,,0.24,0.0,-789.39,Accessories,Delhi,B2C,2024-09-01
+2024-09-04,Classic Tee,0.0,3846.31,0.51,0.0,381.13,T-Shirts,Pune,nan,2024-09-01
+2025-01-31,Boyfriend Jeans,0.0,,,0.0,-937.17,Jeans,Pune,B2C,2025-01-01
+2024-09-27,Graphic Tee,1.0,4981.86,,0.0,1410.16,T-Shirts,Pune,nan,2024-09-01
+2025-01-01,Caps,0.0,2282.02,,0.0,555.12,Accessories,Mumbai,B2C,2025-01-01
+2024-11-10,Ripped Denim,6.0,,1.27,0.0,2936.21,Jeans,Bangalore,B2C,2024-11-01
+2024-11-11,Maxi Dress,6.0,1773.3,,0.0,2073.35,Dresses,hyderbad,nan,2024-11-01
+2025-07-06,Denim Jacket,3.0,,,0.0,-244.83,Jackets,Delhi,B2C,2025-07-01
+2025-05-05,Caps,2.0,3333.87,,0.0,1673.63,Accessories,Ahmedabad,nan,2025-05-01
+2024-08-31,Boots,0.0,,,0.0,1177.96,Shoes,Ahmedabad,B2B,2024-08-01
+2024-05-29,Slim Fit Jeans,0.0,,0.72,0.0,382.31,Jeans,hyderbad,B2B,2024-05-01
+2025-02-18,Caps,0.0,889.88,,0.0,1607.65,Accessories,Ahmedabad,B2B,2025-02-01
+2024-09-15,Leather Jacket,6.0,,1.25,0.0,179.36,Jackets,Delhi,B2C,2024-09-01
+2024-11-10,Oversized T-shirt,0.0,,0.64,0.0,163.69,T-Shirts,Delhi,B2B,2024-11-01
+2023-09-25,Watches,0.0,3157.28,0.07,0.0,971.15,Accessories,Hyd,nan,2023-09-01
+2025-01-28,Puffer Coat,1.0,4225.58,,0.0,-793.29,Jackets,Hyd,B2B,2025-01-01
+2025-06-25,Belts,2.0,2123.22,,0.0,2645.36,Accessories,Mumbai,nan,2025-06-01
+2025-03-07,Sunglasses,0.0,405.52,,0.0,2036.57,Accessories,Delhi,nan,2025-03-01
+2025-04-04,Boots,0.0,,0.32,0.0,2742.15,Shoes,hyderbad,nan,2025-04-01
+2025-01-27,Straight Cut,0.0,493.99,,0.0,-365.9,Jeans,Hyderabad,B2B,2025-01-01
+2025-06-15,Loafers,0.0,,,0.0,485.02,Shoes,Mumbai,B2C,2025-06-01
+2025-04-13,Oversized T-shirt,0.0,,,0.0,1149.65,T-Shirts,Mumbai,nan,2025-04-01
+2025-04-29,Bomber Jacket,0.0,4132.13,,0.0,828.43,Jackets,Mumbai,nan,2025-04-01
+2024-08-31,Puffer Coat,3.0,,0.74,0.0,321.21,Jackets,Pune,B2B,2024-08-01
+2024-08-12,Sneakers,6.0,408.21,1.16,2420.848584,611.86,Shoes,Delhi,nan,2024-08-01
+2024-11-09,Loafers,0.0,,,0.0,-930.79,Shoes,Bangalore,B2B,2024-11-01
+2024-09-22,Bodycon,0.0,1904.58,,0.0,2090.91,Dresses,Mumbai,B2B,2024-09-01
+2025-02-08,Slip-ons,0.0,,1.11,0.0,81.23,Shoes,Pune,B2B,2025-02-01
+2024-10-08,Sneakers,0.0,,0.14,0.0,1556.81,Shoes,Bangalore,nan,2024-10-01
+2025-04-27,Bomber Jacket,0.0,,,0.0,142.82,Jackets,Mumbai,nan,2025-04-01
+2024-09-08,Caps,4.0,4439.39,,0.0,2062.85,Accessories,Ahmedabad,B2C,2024-09-01
+2025-05-13,Wrap Dress,0.0,,0.96,0.0,-369.21,Dresses,Pune,B2B,2025-05-01
+2024-11-26,Graphic Tee,0.0,,,0.0,516.5,T-Shirts,Pune,B2C,2024-11-01
+2025-01-05,Boyfriend Jeans,1.0,2103.54,,0.0,2871.06,Jeans,Hyd,B2C,2025-01-01
+2024-08-03,Leather Jacket,0.0,,,0.0,2082.36,Jackets,Ahmedabad,nan,2024-08-01
+2025-02-18,Leather Jacket,0.0,,,0.0,-395.34,Jackets,Mumbai,nan,2025-02-01
+2024-02-13,Bomber Jacket,0.0,718.84,0.53,0.0,528.71,Jackets,Ahmedabad,B2B,2024-02-01
+2025-07-04,Boots,0.0,,,0.0,-194.49,Shoes,Pune,nan,2025-07-01
+2024-11-28,Oversized T-shirt,5.0,688.38,,0.0,-25.21,T-Shirts,bengaluru,nan,2024-11-01
+2024-08-13,Sneakers,0.0,,0.68,0.0,2466.01,Shoes,Bangalore,B2C,2024-08-01
+2025-07-07,Bomber Jacket,0.0,,,0.0,549.15,Jackets,Bangalore,B2C,2025-07-01
+2025-05-05,Loafers,3.0,,1.16,0.0,1753.67,Shoes,hyderbad,B2B,2025-05-01
+2023-09-28,Slim Fit Jeans,0.0,1106.09,,0.0,1838.39,Jeans,Delhi,B2C,2023-09-01
+2025-05-23,Puffer Coat,0.0,,,0.0,2882.47,Jackets,Delhi,nan,2025-05-01
+2025-01-13,Watches,1.0,3607.5,,0.0,-341.21,Accessories,Ahmedabad,B2B,2025-01-01
+2023-09-07,Puffer Coat,4.0,2043.67,,0.0,-24.72,Jackets,Pune,B2C,2023-09-01
+2025-01-20,Casual Midi,0.0,4638.76,,0.0,379.89,Dresses,Hyderabad,nan,2025-01-01
+2024-07-30,Watches,5.0,,0.92,0.0,765.43,Accessories,Delhi,B2B,2024-07-01
+2025-07-17,Loafers,0.0,,1.0,0.0,653.4,Shoes,Mumbai,B2B,2025-07-01
+2024-07-26,Sunglasses,0.0,1259.22,,0.0,120.44,Accessories,Bangalore,nan,2024-07-01
+2025-01-01,Sneakers,0.0,1258.77,0.71,0.0,549.6,Shoes,Hyderabad,B2B,2025-01-01
+2024-12-23,Leather Jacket,0.0,,,0.0,1734.31,Jackets,Hyd,B2B,2024-12-01
+2025-06-13,Graphic Tee,0.0,,,0.0,339.83,T-Shirts,Ahmedabad,B2C,2025-06-01
+2025-03-23,Oversized T-shirt,0.0,4245.43,,0.0,-556.03,T-Shirts,Bangalore,B2B,2025-03-01
+2024-09-03,Puffer Coat,5.0,,,0.0,1995.3,Jackets,Pune,nan,2024-09-01
+2025-03-14,Bomber Jacket,0.0,2822.43,1.0,0.0,2522.48,Jackets,bengaluru,B2C,2025-03-01
+2024-10-15,Boyfriend Jeans,0.0,,0.53,0.0,958.94,Jeans,bengaluru,nan,2024-10-01
+2024-12-05,Maxi Dress,0.0,3625.99,0.93,0.0,1552.29,Dresses,Delhi,B2C,2024-12-01
+2025-05-17,Straight Cut,4.0,,0.1,0.0,-862.68,Jeans,hyderbad,B2B,2025-05-01
+2025-06-17,Ripped Denim,1.0,1927.87,,0.0,-876.36,Jeans,Delhi,B2B,2025-06-01
+2024-12-15,Boots,2.0,,0.2,0.0,409.12,Shoes,Pune,nan,2024-12-01
+2025-03-28,Boots,6.0,773.28,,0.0,608.25,Shoes,Pune,nan,2025-03-01
+2024-09-14,Maxi Dress,0.0,3873.82,0.99,0.0,2122.44,Dresses,Delhi,nan,2024-09-01
+2024-05-06,Straight Cut,1.0,2581.19,1.04,2554.345624,2944.11,Jeans,Hyd,B2B,2024-05-01
+2024-09-03,Wrap Dress,0.0,,,0.0,140.18,Dresses,Mumbai,B2C,2024-09-01
+2023-09-02,Wrap Dress,4.0,2847.02,0.57,4896.87,1592.04,Dresses,Pune,nan,2023-09-01
+2024-09-30,Caps,0.0,2840.78,,0.0,-836.39,Accessories,Pune,nan,2024-09-01
+2024-09-05,Oversized T-shirt,0.0,3539.22,,0.0,1991.27,T-Shirts,Bangalore,nan,2024-09-01
+2025-04-29,Puffer Coat,0.0,3046.11,,0.0,-190.66,Jackets,bengaluru,nan,2025-04-01
+2025-06-08,Sneakers,0.0,,0.02,0.0,-634.46,Shoes,Delhi,nan,2025-06-01
+2024-12-27,Oversized T-shirt,0.0,,,0.0,-701.08,T-Shirts,Ahmedabad,nan,2024-12-01
+2024-12-12,Graphic Tee,2.0,816.33,,0.0,868.11,T-Shirts,Mumbai,B2C,2024-12-01
+2025-01-09,Maxi Dress,0.0,3960.8,0.03,0.0,1266.88,Dresses,Mumbai,nan,2025-01-01
+2025-01-14,Classic Tee,4.0,687.34,1.21,2716.092744,-234.42,T-Shirts,Delhi,B2B,2025-01-01
+2024-09-08,Belts,0.0,,,0.0,782.05,Accessories,Delhi,B2C,2024-09-01
+2024-03-08,Sneakers,0.0,3449.08,1.09,0.0,181.11,Shoes,Bangalore,B2C,2024-03-01
+2025-06-05,Slim Fit Jeans,0.0,799.82,,0.0,1358.09,Jeans,Hyderabad,B2C,2025-06-01
+2024-10-09,Ripped Denim,3.0,,,0.0,404.87,Jeans,Delhi,B2B,2024-10-01
+2025-03-06,Bomber Jacket,3.0,,0.42,0.0,379.4,Jackets,Bangalore,nan,2025-03-01
+2023-10-22,Classic Tee,4.0,3501.9,,0.0,1747.96,T-Shirts,hyderbad,nan,2023-10-01
+2024-09-13,Sunglasses,0.0,3205.96,,0.0,1764.26,Accessories,Mumbai,B2B,2024-09-01
+2025-05-05,Bodycon,0.0,2109.08,,0.0,1633.57,Dresses,Delhi,B2B,2025-05-01
+2024-08-09,Classic Tee,1.0,3574.54,,0.0,-305.77,T-Shirts,Mumbai,B2C,2024-08-01
+2024-12-08,Slip-ons,0.0,4896.32,1.26,0.0,2391.23,Shoes,Delhi,B2B,2024-12-01
+2025-01-17,Wrap Dress,6.0,2319.23,,0.0,-854.91,Dresses,Ahmedabad,B2C,2025-01-01
+2025-04-30,Leather Jacket,0.0,1463.64,,0.0,1667.2,Jackets,hyderbad,B2C,2025-04-01
+2024-12-18,Casual Midi,0.0,3617.02,,0.0,2692.48,Dresses,Hyd,B2C,2024-12-01
+2023-09-24,Maxi Dress,0.0,3347.39,,0.0,441.13,Dresses,Mumbai,B2B,2023-09-01
+2024-09-16,Sneakers,0.0,2433.47,,0.0,796.37,Shoes,hyderbad,nan,2024-09-01
+2024-01-22,Slim Fit Jeans,0.0,3633.07,0.22,0.0,826.86,Jeans,Pune,B2B,2024-01-01
+2025-05-03,Sunglasses,0.0,4626.44,1.1,462.64,1942.23,Accessories,Ahmedabad,B2B,2025-05-01
+2024-12-05,Bomber Jacket,0.0,756.73,,0.0,1504.13,Jackets,Delhi,nan,2024-12-01
+2025-05-12,Sunglasses,0.0,,0.41,0.0,891.43,Accessories,Hyderabad,B2C,2025-05-01
+2023-12-30,Leather Jacket,0.0,,,0.0,-479.17,Jackets,Mumbai,B2C,2023-12-01
+2024-08-04,Crop Top,1.0,4482.08,,0.0,464.92,T-Shirts,Bangalore,nan,2024-08-01
+2024-12-17,Graphic Tee,4.0,,0.35,0.0,2962.69,T-Shirts,Delhi,nan,2024-12-01
+2025-01-17,Sneakers,6.0,2355.28,,0.0,330.11,Shoes,Ahmedabad,nan,2025-01-01
+2025-02-06,Leather Jacket,0.0,1263.84,,0.0,2520.08,Jackets,hyderbad,B2B,2025-02-01
+2025-04-16,Denim Jacket,0.0,,0.78,0.0,1668.49,Jackets,hyderbad,B2B,2025-04-01
+2025-07-05,Wrap Dress,0.0,3061.98,,0.0,2553.09,Dresses,Ahmedabad,nan,2025-07-01
+2025-02-10,Oversized T-shirt,0.0,,,0.0,-305.72,T-Shirts,Pune,B2B,2025-02-01
+2024-01-12,Leather Jacket,0.0,,,0.0,-215.0,Jackets,Ahmedabad,nan,2024-01-01
+2025-07-13,Straight Cut,0.0,,0.56,0.0,515.36,Jeans,Mumbai,B2C,2025-07-01
+2024-11-01,Straight Cut,1.0,609.06,0.17,505.52,110.23,Jeans,Ahmedabad,B2C,2024-11-01
+2024-04-01,Loafers,0.0,,,0.0,2076.53,Shoes,hyderbad,B2C,2024-04-01
+2024-11-15,Bomber Jacket,0.0,3895.43,,0.0,1316.66,Jackets,Bangalore,nan,2024-11-01
+2024-09-16,Oversized T-shirt,0.0,4154.55,0.95,0.0,-247.99,T-Shirts,Pune,B2B,2024-09-01
+2024-04-10,Boyfriend Jeans,0.0,,,0.0,1946.1,Jeans,Delhi,B2C,2024-04-01
+2024-11-28,Casual Midi,0.0,,,0.0,1123.27,Dresses,Hyd,B2C,2024-11-01
+2025-01-15,Slim Fit Jeans,0.0,789.21,,0.0,1565.56,Jeans,Ahmedabad,B2C,2025-01-01
+2024-12-24,Sunglasses,0.0,,1.07,0.0,-927.74,Accessories,Hyd,nan,2024-12-01
+2025-02-07,Slip-ons,0.0,3256.31,,0.0,2266.79,Shoes,Delhi,nan,2025-02-01
+2024-09-07,Slip-ons,0.0,,0.54,0.0,1613.88,Shoes,Delhi,B2B,2024-09-01
+2024-11-28,Denim Jacket,0.0,4784.03,,0.0,176.96,Jackets,Hyderabad,B2C,2024-11-01
+2024-08-31,Maxi Dress,0.0,2469.67,1.07,0.0,802.05,Dresses,Mumbai,B2B,2024-08-01
+2025-05-30,Slim Fit Jeans,0.0,2538.57,,0.0,342.21,Jeans,Hyd,B2C,2025-05-01
+2024-09-24,Sneakers,0.0,,0.23,0.0,2293.29,Shoes,Hyd,nan,2024-09-01
+2024-09-20,Boots,5.0,4832.16,,0.0,1707.66,Shoes,Pune,B2B,2024-09-01
+2024-08-04,Ripped Denim,1.0,,0.28,0.0,2556.02,Jeans,Bangalore,B2B,2024-08-01
+2025-03-13,Watches,0.0,,,0.0,48.87,Accessories,Ahmedabad,nan,2025-03-01
+2025-05-29,Boots,0.0,2171.22,,0.0,2595.22,Shoes,bengaluru,B2B,2025-05-01
+2025-01-10,Casual Midi,1.0,1636.26,0.94,98.18,615.81,Dresses,Hyd,nan,2025-01-01
+2024-05-30,Straight Cut,0.0,806.81,0.11,0.0,634.66,Jeans,Pune,nan,2024-05-01
+2024-10-28,Puffer Coat,0.0,2289.93,1.2,0.0,183.34,Jackets,bengaluru,B2B,2024-10-01
+2024-06-21,Puffer Coat,0.0,3352.88,,0.0,2684.88,Jackets,Mumbai,B2B,2024-06-01
+2023-12-23,Oversized T-shirt,5.0,1606.99,,0.0,1743.11,T-Shirts,Ahmedabad,B2C,2023-12-01
+2025-01-08,Wrap Dress,0.0,,1.05,0.0,2391.7,Dresses,Pune,B2B,2025-01-01
+2024-04-20,Watches,0.0,2672.64,,0.0,1142.44,Accessories,bengaluru,B2B,2024-04-01
+2024-03-01,Graphic Tee,0.0,2438.16,,0.0,161.35,T-Shirts,Pune,B2B,2024-03-01
+2024-12-22,Sneakers,0.0,4530.28,0.67,0.0,2891.77,Shoes,Ahmedabad,B2B,2024-12-01
+2023-12-07,Classic Tee,0.0,,,0.0,1644.18,T-Shirts,Mumbai,B2B,2023-12-01
+2025-05-18,Graphic Tee,5.0,,0.24,0.0,2858.08,T-Shirts,Pune,B2B,2025-05-01
+2025-03-30,Maxi Dress,0.0,,,0.0,-151.75,Dresses,Mumbai,nan,2025-03-01
+2024-09-06,Boots,0.0,,0.95,0.0,-850.68,Shoes,Ahmedabad,nan,2024-09-01
+2024-08-22,Loafers,0.0,3415.9,,0.0,25.83,Shoes,Mumbai,B2C,2024-08-01
+2023-12-23,Loafers,4.0,,1.14,0.0,2237.85,Shoes,Delhi,B2B,2023-12-01
+2024-09-02,Oversized T-shirt,0.0,2705.13,,0.0,1133.53,T-Shirts,Delhi,nan,2024-09-01
+2023-08-10,Bodycon,0.0,,,0.0,1224.35,Dresses,Pune,nan,2023-08-01
+2024-12-06,Caps,0.0,,0.99,0.0,559.1,Accessories,Ahmedabad,nan,2024-12-01
+2023-10-11,Maxi Dress,0.0,,,0.0,1271.12,Dresses,Mumbai,B2B,2023-10-01
+2025-05-16,Crop Top,0.0,4932.25,,0.0,742.42,T-Shirts,bengaluru,nan,2025-05-01
+2024-11-08,Wrap Dress,0.0,,,0.0,87.54,Dresses,Mumbai,nan,2024-11-01
+2024-01-11,Straight Cut,0.0,,,0.0,2466.43,Jeans,Delhi,B2B,2024-01-01
+2025-03-05,Bodycon,0.0,,,0.0,1765.52,Dresses,Hyderabad,nan,2025-03-01
+2025-04-30,Loafers,0.0,856.83,,0.0,1369.89,Shoes,Ahmedabad,B2C,2025-04-01
+2025-01-20,Watches,2.0,1753.02,0.23,2699.65,-766.47,Accessories,Pune,nan,2025-01-01
+2023-10-22,Caps,0.0,,0.87,0.0,300.47,Accessories,Pune,B2B,2023-10-01
+2025-02-03,Boots,2.0,,,0.0,461.83,Shoes,Pune,B2C,2025-02-01
+2023-08-13,Wrap Dress,3.0,1006.98,,0.0,1576.71,Dresses,Mumbai,B2B,2023-08-01
+2024-12-17,Leather Jacket,6.0,2012.14,,0.0,3.53,Jackets,Delhi,B2B,2024-12-01
+2023-12-29,Leather Jacket,6.0,4720.23,0.69,8779.63,2243.09,Jackets,Ahmedabad,B2B,2023-12-01
+2025-06-16,Bodycon,6.0,,,0.0,-151.61,Dresses,Delhi,B2B,2025-06-01
+2025-07-08,Bomber Jacket,0.0,1043.58,,0.0,1206.72,Jackets,hyderbad,B2B,2025-07-01
+2024-08-13,Bomber Jacket,0.0,,0.53,0.0,2911.37,Jackets,bengaluru,B2B,2024-08-01
+2024-02-03,Slim Fit Jeans,0.0,,,0.0,2044.35,Jeans,Mumbai,nan,2024-02-01
+2025-04-14,Sunglasses,0.0,,0.98,0.0,1141.67,Accessories,Ahmedabad,B2B,2025-04-01
+2025-01-04,Boyfriend Jeans,6.0,,,0.0,2299.84,Jeans,Delhi,nan,2025-01-01
+2024-07-24,Belts,5.0,,,0.0,-102.81,Accessories,Hyderabad,B2B,2024-07-01
+2025-01-14,Straight Cut,0.0,4899.84,,0.0,1775.2,Jeans,Ahmedabad,B2C,2025-01-01
+2024-07-31,Sunglasses,3.0,3838.55,0.91,1036.41,2380.44,Accessories,Pune,B2C,2024-07-01
+2025-02-12,Slip-ons,0.0,,,0.0,2003.15,Shoes,bengaluru,B2C,2025-02-01
+2024-08-25,Oversized T-shirt,0.0,,0.03,0.0,-327.41,T-Shirts,Pune,B2B,2024-08-01
+2025-02-04,Slip-ons,6.0,,0.31,0.0,250.85,Shoes,hyderbad,B2B,2025-02-01
+2025-04-10,Sneakers,0.0,,,0.0,1096.61,Shoes,Ahmedabad,nan,2025-04-01
+2025-07-18,Classic Tee,0.0,1059.09,1.24,0.0,-521.41,T-Shirts,Delhi,B2C,2025-07-01
+2025-04-18,Casual Midi,0.0,,,0.0,1249.59,Dresses,Ahmedabad,B2B,2025-04-01
+2025-07-03,Crop Top,0.0,2718.51,,0.0,903.59,T-Shirts,Pune,B2C,2025-07-01
+2024-11-06,Sunglasses,0.0,2212.25,0.35,0.0,2992.12,Accessories,Mumbai,B2C,2024-11-01
+2024-03-31,Boots,2.0,,,0.0,-338.97,Shoes,hyderbad,B2C,2024-03-01
+2025-06-19,Denim Jacket,3.0,,,0.0,122.0,Jackets,Pune,B2C,2025-06-01
+2023-12-22,Classic Tee,1.0,,0.64,0.0,-3.95,T-Shirts,Ahmedabad,B2C,2023-12-01
+2025-04-02,Graphic Tee,0.0,,,0.0,-760.17,T-Shirts,Pune,nan,2025-04-01
+2024-09-26,Graphic Tee,0.0,,,0.0,775.45,T-Shirts,Pune,B2C,2024-09-01
+2024-06-14,Maxi Dress,0.0,,,0.0,2344.12,Dresses,Ahmedabad,nan,2024-06-01
+2024-09-07,Classic Tee,0.0,1261.59,,0.0,534.09,T-Shirts,Mumbai,B2B,2024-09-01
+2024-07-31,Loafers,1.0,,0.83,0.0,2164.08,Shoes,Mumbai,B2C,2024-07-01
+2025-04-29,Slip-ons,5.0,1727.66,1.24,8531.185080000001,-546.06,Shoes,Pune,B2B,2025-04-01
+2025-03-25,Wrap Dress,0.0,,0.51,0.0,-333.97,Dresses,hyderbad,B2C,2025-03-01
+2024-09-29,Watches,0.0,2514.7,,0.0,2652.58,Accessories,Hyd,nan,2024-09-01
+2023-10-24,Denim Jacket,0.0,4770.92,,0.0,433.04,Jackets,Pune,B2B,2023-10-01
+2024-07-10,Boots,0.0,794.81,1.12,0.0,-391.38,Shoes,bengaluru,B2B,2024-07-01
+2025-07-01,Sneakers,0.0,1804.59,,0.0,-208.79,Shoes,Ahmedabad,B2B,2025-07-01
+2024-08-17,Sneakers,0.0,,,0.0,510.99,Shoes,Mumbai,B2C,2024-08-01
+2024-11-13,Caps,4.0,4777.51,,0.0,-204.04,Accessories,Hyderabad,nan,2024-11-01
+2023-12-17,Ripped Denim,0.0,2862.03,,0.0,115.86,Jeans,Mumbai,nan,2023-12-01
+2024-04-29,Crop Top,1.0,,0.5,0.0,-182.86,T-Shirts,Bangalore,nan,2024-04-01
+2025-04-15,Bodycon,0.0,,,0.0,-364.29,Dresses,Mumbai,nan,2025-04-01
+2025-05-20,Puffer Coat,0.0,2579.8,1.26,0.0,-804.09,Jackets,Ahmedabad,B2B,2025-05-01
+2025-05-19,Wrap Dress,0.0,3300.82,,0.0,394.83,Dresses,Ahmedabad,B2B,2025-05-01
+2025-05-25,Straight Cut,6.0,,,0.0,1068.66,Jeans,Delhi,B2C,2025-05-01
+2025-01-12,Watches,0.0,2085.92,,0.0,1301.37,Accessories,bengaluru,B2C,2025-01-01
+2024-09-02,Graphic Tee,0.0,,,0.0,606.51,T-Shirts,Hyderabad,nan,2024-09-01
+2025-05-07,Belts,0.0,,,0.0,2193.86,Accessories,hyderbad,B2C,2025-05-01
+2024-08-02,Bomber Jacket,1.0,,,0.0,7.12,Jackets,Mumbai,B2C,2024-08-01
+2025-07-08,Casual Midi,0.0,4870.82,,0.0,2833.18,Dresses,Delhi,B2B,2025-07-01
+2024-10-30,Classic Tee,6.0,,,0.0,2379.5,T-Shirts,Pune,nan,2024-10-01
+2024-09-07,Puffer Coat,5.0,,,0.0,2763.02,Jackets,Mumbai,B2B,2024-09-01
+2024-12-30,Belts,4.0,4882.69,,0.0,2658.6,Accessories,Mumbai,B2B,2024-12-01
+2025-02-08,Bomber Jacket,0.0,,0.3,0.0,-473.04,Jackets,Hyderabad,nan,2025-02-01
+2024-09-12,Bodycon,0.0,2565.55,,0.0,62.05,Dresses,Bangalore,nan,2024-09-01
+2024-01-30,Bodycon,0.0,,,0.0,-25.26,Dresses,Pune,B2B,2024-01-01
+2024-12-15,Leather Jacket,0.0,,,0.0,-973.58,Jackets,bengaluru,B2B,2024-12-01
+2025-02-19,Sneakers,0.0,1559.67,,0.0,2605.55,Shoes,Pune,B2C,2025-02-01
+2023-07-27,Slip-ons,4.0,,,0.0,-144.72,Shoes,Ahmedabad,B2C,2023-07-01
+2025-01-03,Boyfriend Jeans,2.0,,,0.0,2786.83,Jeans,Pune,B2C,2025-01-01
+2025-04-05,Slim Fit Jeans,3.0,909.31,,0.0,1389.16,Jeans,Pune,nan,2025-04-01
+2025-03-25,Casual Midi,0.0,1602.49,,0.0,-886.11,Dresses,bengaluru,B2B,2025-03-01
+2025-03-13,Wrap Dress,0.0,3476.53,,0.0,-522.33,Dresses,Pune,nan,2025-03-01
+2025-02-21,Classic Tee,0.0,,,0.0,253.64,T-Shirts,Pune,nan,2025-02-01
+2025-03-10,Slim Fit Jeans,0.0,716.3,,0.0,-400.16,Jeans,Delhi,B2C,2025-03-01
+2023-08-23,Sunglasses,2.0,,,0.0,1804.04,Accessories,Ahmedabad,nan,2023-08-01
+2024-11-29,Crop Top,0.0,1935.05,,0.0,1483.93,T-Shirts,Bangalore,nan,2024-11-01
+2024-02-28,Classic Tee,0.0,,,0.0,2203.97,T-Shirts,Delhi,nan,2024-02-01
+2025-07-16,Puffer Coat,0.0,1635.12,,0.0,-526.88,Jackets,Mumbai,B2B,2025-07-01
+2024-09-27,Boyfriend Jeans,0.0,,,0.0,2523.72,Jeans,Mumbai,B2B,2024-09-01
+2024-10-11,Sunglasses,0.0,541.71,,0.0,1872.65,Accessories,Bangalore,B2B,2024-10-01
+2025-06-19,Slim Fit Jeans,0.0,,,0.0,-253.78,Jeans,Delhi,nan,2025-06-01
+2025-05-14,Watches,0.0,1927.98,,0.0,-251.21,Accessories,Pune,nan,2025-05-01
+2024-12-29,Wrap Dress,0.0,,0.55,0.0,733.8,Dresses,Mumbai,B2B,2024-12-01
+2023-12-08,Boots,4.0,4316.85,,0.0,2259.3,Shoes,Ahmedabad,nan,2023-12-01
+2024-09-28,Bomber Jacket,1.0,,0.53,0.0,2013.85,Jackets,Mumbai,B2C,2024-09-01
+2025-07-15,Belts,0.0,,,0.0,1045.71,Accessories,Bangalore,B2C,2025-07-01
+2025-05-14,Bomber Jacket,0.0,4146.91,1.03,124.41,930.16,Jackets,Delhi,B2B,2025-05-01
+2024-07-24,Slim Fit Jeans,0.0,869.82,,0.0,737.77,Jeans,Bangalore,B2C,2024-07-01
+2024-11-12,Slim Fit Jeans,0.0,668.51,1.02,0.0,2100.4,Jeans,bengaluru,B2C,2024-11-01
+2025-05-19,Graphic Tee,1.0,1369.29,,0.0,325.08,T-Shirts,Mumbai,B2C,2025-05-01
+2025-01-13,Watches,4.0,3977.88,,0.0,2431.13,Accessories,Ahmedabad,B2C,2025-01-01
+2025-04-14,Leather Jacket,0.0,1360.22,,0.0,276.9,Jackets,Mumbai,nan,2025-04-01
+2024-12-16,Leather Jacket,0.0,,0.98,0.0,1778.54,Jackets,Bangalore,nan,2024-12-01
+2024-08-14,Boyfriend Jeans,0.0,4351.11,,0.0,-190.68,Jeans,Pune,B2C,2024-08-01
+2025-03-18,Straight Cut,1.0,,,0.0,-0.15,Jeans,Bangalore,nan,2025-03-01
+2023-09-30,Watches,0.0,,0.32,0.0,1174.64,Accessories,Delhi,B2B,2023-09-01
+2024-10-01,Classic Tee,6.0,,,0.0,813.53,T-Shirts,Pune,B2C,2024-10-01
+2025-05-17,Caps,3.0,4923.95,,0.0,794.65,Accessories,Pune,B2B,2025-05-01
+2024-08-05,Boots,0.0,,0.9,0.0,-300.9,Shoes,Ahmedabad,nan,2024-08-01
+2024-10-21,Slip-ons,0.0,,,0.0,-833.77,Shoes,Delhi,B2B,2024-10-01
+2025-04-05,Maxi Dress,0.0,3586.76,,0.0,594.95,Dresses,Pune,B2C,2025-04-01
+2025-01-13,Wrap Dress,0.0,1278.85,,0.0,1989.71,Dresses,Hyd,B2B,2025-01-01
+2024-10-28,Watches,3.0,,,0.0,2347.07,Accessories,Ahmedabad,B2B,2024-10-01
+2025-06-26,Wrap Dress,0.0,,,0.0,2047.44,Dresses,Pune,nan,2025-06-01
+2024-08-26,Straight Cut,0.0,,,0.0,621.85,Jeans,Pune,B2C,2024-08-01
+2025-06-14,Oversized T-shirt,0.0,,0.69,0.0,465.45,T-Shirts,Pune,B2C,2025-06-01
+2025-02-02,Graphic Tee,0.0,,,0.0,2102.88,T-Shirts,Ahmedabad,B2B,2025-02-01
+2025-04-13,Classic Tee,0.0,1439.18,0.49,0.0,2007.56,T-Shirts,Pune,B2C,2025-04-01
+2024-11-24,Loafers,0.0,3956.83,,0.0,1061.44,Shoes,Hyd,B2B,2024-11-01
+2024-02-20,Ripped Denim,0.0,,,0.0,-865.59,Jeans,Hyderabad,B2B,2024-02-01
+2024-07-31,Sneakers,5.0,,0.46,0.0,1182.12,Shoes,Ahmedabad,B2B,2024-07-01
+2024-11-21,Leather Jacket,0.0,891.42,,0.0,664.02,Jackets,Mumbai,B2C,2024-11-01
+2024-12-12,Sneakers,0.0,,0.42,0.0,1373.67,Shoes,Pune,B2B,2024-12-01
+2025-01-14,Wrap Dress,0.0,578.58,1.09,0.0,414.18,Dresses,Ahmedabad,nan,2025-01-01
+2025-04-27,Crop Top,0.0,,0.4,0.0,2573.85,T-Shirts,Pune,nan,2025-04-01
+2025-01-03,Bomber Jacket,0.0,,,0.0,2921.6,Jackets,Pune,B2C,2025-01-01
+2024-09-26,Denim Jacket,0.0,,0.03,0.0,688.48,Jackets,Delhi,nan,2024-09-01
+2025-03-26,Sunglasses,0.0,3267.28,,0.0,81.99,Accessories,Bangalore,B2B,2025-03-01
+2024-11-09,Boyfriend Jeans,3.0,2675.27,0.41,4735.23,1960.51,Jeans,Delhi,B2B,2024-11-01
+2024-11-08,Classic Tee,3.0,,,0.0,-166.3,T-Shirts,Pune,nan,2024-11-01
+2025-03-19,Belts,0.0,4836.47,,0.0,-608.3,Accessories,Ahmedabad,B2C,2025-03-01
+2025-01-28,Bodycon,0.0,,,0.0,2860.66,Dresses,Bangalore,B2C,2025-01-01
+2025-05-19,Belts,0.0,1257.81,,0.0,2957.6,Accessories,Ahmedabad,B2C,2025-05-01
+2025-03-15,Wrap Dress,0.0,,,0.0,386.97,Dresses,Pune,B2C,2025-03-01
+2025-03-19,Classic Tee,0.0,,,0.0,683.04,T-Shirts,Pune,nan,2025-03-01
+2024-09-04,Boyfriend Jeans,0.0,3410.38,,0.0,1733.81,Jeans,hyderbad,nan,2024-09-01
+2023-08-13,Crop Top,5.0,4418.75,,0.0,693.65,T-Shirts,bengaluru,nan,2023-08-01
+2025-03-16,Sunglasses,6.0,4784.0,,0.0,2969.42,Accessories,Mumbai,B2B,2025-03-01
+2024-10-04,Boyfriend Jeans,0.0,,,0.0,2658.95,Jeans,Bangalore,nan,2024-10-01
+2024-08-12,Slim Fit Jeans,0.0,3064.28,1.04,0.0,2540.53,Jeans,Hyderabad,B2B,2024-08-01
+2024-12-31,Bodycon,0.0,4426.15,,0.0,1639.67,Dresses,Delhi,B2B,2024-12-01
+2025-03-11,Graphic Tee,0.0,,,0.0,-662.74,T-Shirts,Pune,B2B,2025-03-01
+2024-09-30,Belts,0.0,,0.41,0.0,-756.66,Accessories,Ahmedabad,nan,2024-09-01
+2024-12-02,Denim Jacket,0.0,3817.72,0.34,0.0,-69.09,Jackets,Ahmedabad,B2B,2024-12-01
+2025-04-23,Casual Midi,0.0,,0.36,0.0,495.32,Dresses,Mumbai,B2C,2025-04-01
+2025-04-13,Wrap Dress,0.0,739.57,,0.0,1148.87,Dresses,Mumbai,B2C,2025-04-01
+2024-01-03,Caps,1.0,2454.71,0.1,2209.24,2850.37,Accessories,Mumbai,B2B,2024-01-01
+2024-12-18,Wrap Dress,0.0,,1.28,0.0,412.63,Dresses,Ahmedabad,B2C,2024-12-01
+2025-03-09,Classic Tee,0.0,3864.37,,0.0,957.65,T-Shirts,bengaluru,nan,2025-03-01
+2024-09-07,Bomber Jacket,0.0,,,0.0,-724.81,Jackets,Ahmedabad,B2C,2024-09-01
+2024-11-22,Boots,0.0,,1.08,0.0,1113.29,Shoes,Delhi,B2C,2024-11-01
+2024-09-03,Slim Fit Jeans,0.0,3996.87,,0.0,496.23,Jeans,Mumbai,nan,2024-09-01
+2025-06-17,Loafers,0.0,2963.02,,0.0,180.31,Shoes,bengaluru,B2B,2025-06-01
+2025-06-12,Crop Top,0.0,3588.42,0.04,0.0,1952.28,T-Shirts,Delhi,nan,2025-06-01
+2024-07-22,Casual Midi,0.0,,,0.0,2091.3,Dresses,Ahmedabad,B2B,2024-07-01
+2024-10-07,Boots,0.0,,0.56,0.0,-402.75,Shoes,Mumbai,nan,2024-10-01
+2024-11-01,Leather Jacket,0.0,3522.98,,0.0,2242.67,Jackets,Delhi,B2C,2024-11-01
+2025-07-01,Maxi Dress,5.0,,0.98,0.0,-618.56,Dresses,Hyderabad,B2B,2025-07-01
+2024-06-05,Bodycon,4.0,4609.95,,0.0,-154.75,Dresses,bengaluru,B2B,2024-06-01
+2025-03-27,Slim Fit Jeans,0.0,4443.01,,0.0,-919.16,Jeans,Bangalore,B2B,2025-03-01
+2024-10-24,Boots,0.0,561.24,,0.0,2551.12,Shoes,Hyderabad,nan,2024-10-01
+2025-03-23,Bomber Jacket,0.0,2297.54,,0.0,490.32,Jackets,hyderbad,B2B,2025-03-01
+2025-01-08,Ripped Denim,0.0,4154.05,,0.0,265.0,Jeans,Mumbai,B2B,2025-01-01
+2024-09-25,Sunglasses,0.0,1812.58,,0.0,445.27,Accessories,Delhi,B2B,2024-09-01
+2024-05-19,Straight Cut,0.0,2549.59,,0.0,2612.63,Jeans,Delhi,nan,2024-05-01
+2025-04-04,Denim Jacket,0.0,,,0.0,-693.63,Jackets,Delhi,B2B,2025-04-01
+2024-09-25,Slip-ons,0.0,2525.04,0.3,0.0,1003.34,Shoes,Hyd,nan,2024-09-01
+2024-08-12,Boots,0.0,3424.29,1.08,0.0,2560.32,Shoes,Pune,B2B,2024-08-01
+2024-08-31,Leather Jacket,2.0,,,0.0,2638.28,Jackets,Ahmedabad,B2C,2024-08-01
+2024-09-24,Slim Fit Jeans,0.0,2687.96,,0.0,2288.0,Jeans,Delhi,B2B,2024-09-01
+2024-09-08,Casual Midi,0.0,1525.28,,0.0,-560.49,Dresses,Hyderabad,B2C,2024-09-01
+2025-07-22,Graphic Tee,0.0,1212.44,0.89,0.0,175.39,T-Shirts,Mumbai,B2C,2025-07-01
+2024-10-19,Slim Fit Jeans,0.0,1831.4,,0.0,719.33,Jeans,hyderbad,nan,2024-10-01
+2025-04-30,Straight Cut,5.0,,,0.0,-625.92,Jeans,Mumbai,B2B,2025-04-01
+2025-02-07,Boyfriend Jeans,0.0,3270.29,,0.0,-539.25,Jeans,Pune,B2C,2025-02-01
+2024-06-08,Sunglasses,0.0,,0.78,0.0,1686.29,Accessories,bengaluru,B2B,2024-06-01
+2025-07-01,Maxi Dress,4.0,,0.06,0.0,-936.94,Dresses,Delhi,nan,2025-07-01
+2024-05-13,Slip-ons,6.0,1459.76,1.18,8655.208992,2541.0,Shoes,Bangalore,B2B,2024-05-01
+2024-07-27,Leather Jacket,5.0,2535.29,,0.0,-456.39,Jackets,Bangalore,nan,2024-07-01
+2025-03-14,Ripped Denim,0.0,,,0.0,883.66,Jeans,Bangalore,nan,2025-03-01
+2024-11-15,Sunglasses,4.0,1392.21,,0.0,758.3,Accessories,bengaluru,B2B,2024-11-01
+2024-10-15,Ripped Denim,2.0,839.34,,0.0,367.87,Jeans,Pune,B2C,2024-10-01
+2025-04-04,Wrap Dress,0.0,,,0.0,2126.04,Dresses,Mumbai,B2C,2025-04-01
+2024-10-28,Straight Cut,0.0,,,0.0,148.2,Jeans,Bangalore,nan,2024-10-01
+2025-03-24,Loafers,5.0,1354.14,,0.0,2535.62,Shoes,Ahmedabad,B2B,2025-03-01
+2024-09-26,Boyfriend Jeans,0.0,3754.23,0.87,0.0,-153.77,Jeans,Mumbai,nan,2024-09-01
+2024-11-13,Puffer Coat,2.0,,,0.0,1291.9,Jackets,Delhi,B2B,2024-11-01
+2024-08-02,Straight Cut,6.0,3824.82,0.82,4130.81,688.53,Jeans,bengaluru,B2C,2024-08-01
+2025-01-06,Bomber Jacket,0.0,,,0.0,2309.55,Jackets,hyderbad,B2C,2025-01-01
+2025-06-15,Belts,0.0,,,0.0,970.22,Accessories,Mumbai,B2C,2025-06-01
+2024-09-03,Boyfriend Jeans,0.0,,,0.0,1850.77,Jeans,Hyd,B2C,2024-09-01
+2025-02-13,Caps,3.0,583.53,,0.0,2334.42,Accessories,Mumbai,nan,2025-02-01
+2025-07-12,Graphic Tee,0.0,2320.76,,0.0,2529.16,T-Shirts,Ahmedabad,B2C,2025-07-01
+2025-02-13,Ripped Denim,2.0,,0.4,0.0,896.38,Jeans,Pune,B2B,2025-02-01
+2025-04-29,Classic Tee,2.0,2666.48,,0.0,-17.89,T-Shirts,Pune,B2B,2025-04-01
+2025-03-31,Graphic Tee,0.0,3229.15,1.03,0.0,175.26,T-Shirts,Ahmedabad,B2B,2025-03-01
+2023-08-10,Casual Midi,0.0,,,0.0,2007.16,Dresses,Ahmedabad,nan,2023-08-01
+2023-07-23,Loafers,5.0,,,0.0,1874.28,Shoes,Hyd,nan,2023-07-01
+2024-05-01,Wrap Dress,1.0,2357.36,,0.0,468.3,Dresses,Pune,nan,2024-05-01
+2024-08-15,Belts,0.0,,,0.0,-502.19,Accessories,Ahmedabad,nan,2024-08-01
+2024-09-07,Loafers,0.0,,,0.0,1825.47,Shoes,Bangalore,B2B,2024-09-01
+2024-09-17,Wrap Dress,0.0,,,0.0,2760.7,Dresses,Hyd,B2C,2024-09-01
+2025-06-16,Denim Jacket,1.0,1194.44,,0.0,1048.51,Jackets,Delhi,B2B,2025-06-01
+2025-05-18,Wrap Dress,6.0,,0.54,0.0,-274.57,Dresses,Delhi,B2B,2025-05-01
+2025-01-26,Sunglasses,2.0,3086.59,,0.0,-745.27,Accessories,Delhi,B2C,2025-01-01
+2025-04-28,Sneakers,2.0,1817.71,,0.0,391.06,Shoes,Mumbai,B2C,2025-04-01
+2024-09-28,Boyfriend Jeans,5.0,3153.37,,0.0,-594.19,Jeans,bengaluru,nan,2024-09-01
+2024-11-03,Crop Top,5.0,1202.73,,0.0,658.6,T-Shirts,Hyd,B2C,2024-11-01
+2025-02-27,Straight Cut,0.0,1478.93,,0.0,25.28,Jeans,hyderbad,B2C,2025-02-01
+2024-09-04,Bodycon,0.0,,0.25,0.0,-116.3,Dresses,Ahmedabad,nan,2024-09-01
+2025-05-01,Graphic Tee,0.0,,,0.0,-782.3,T-Shirts,hyderbad,B2B,2025-05-01
+2023-07-29,Straight Cut,0.0,,0.51,0.0,-61.23,Jeans,Pune,B2C,2023-07-01
+2025-03-11,Crop Top,0.0,2928.84,,0.0,-477.2,T-Shirts,Delhi,B2B,2025-03-01
+2024-08-02,Boots,0.0,,,0.0,-97.77,Shoes,Pune,nan,2024-08-01
+2023-12-21,Belts,0.0,,1.03,0.0,2321.6,Accessories,Delhi,nan,2023-12-01
+2024-12-19,Belts,0.0,3022.15,,0.0,-528.82,Accessories,Delhi,nan,2024-12-01
+2025-04-14,Watches,0.0,2092.33,,0.0,-586.88,Accessories,Ahmedabad,nan,2025-04-01
+2024-07-27,Slim Fit Jeans,2.0,535.62,,0.0,-637.47,Jeans,bengaluru,B2C,2024-07-01
+2024-12-22,Belts,1.0,,1.3,0.0,489.94,Accessories,Hyderabad,nan,2024-12-01
+2025-06-18,Sneakers,6.0,,,0.0,-821.17,Shoes,hyderbad,nan,2025-06-01
+2024-01-20,Sunglasses,0.0,,0.17,0.0,-674.63,Accessories,Hyd,B2C,2024-01-01
+2024-11-17,Slim Fit Jeans,0.0,977.64,,0.0,2702.46,Jeans,bengaluru,nan,2024-11-01
+2024-11-15,Wrap Dress,4.0,3263.06,0.16,10963.88,2428.73,Dresses,Mumbai,nan,2024-11-01
+2025-07-21,Wrap Dress,0.0,,,0.0,-674.94,Dresses,Mumbai,B2B,2025-07-01
+2024-11-01,Sneakers,0.0,,0.78,0.0,642.22,Shoes,Delhi,nan,2024-11-01
+2024-12-11,Classic Tee,0.0,4733.41,1.13,0.0,2459.5,T-Shirts,Bangalore,B2C,2024-12-01
+2025-02-21,Wrap Dress,0.0,2642.73,0.09,0.0,996.68,Dresses,Ahmedabad,nan,2025-02-01
+2024-10-06,Sneakers,0.0,,,0.0,700.64,Shoes,Hyd,B2B,2024-10-01
+2025-04-13,Straight Cut,0.0,2891.0,,0.0,1279.32,Jeans,Delhi,B2C,2025-04-01
+2024-12-30,Wrap Dress,5.0,,,0.0,-811.78,Dresses,Ahmedabad,nan,2024-12-01
+2025-06-23,Loafers,0.0,4487.5,,0.0,2518.53,Shoes,Pune,B2B,2025-06-01
+2024-11-29,Sunglasses,0.0,,,0.0,-889.53,Accessories,Mumbai,nan,2024-11-01
+2025-01-23,Sneakers,0.0,,,0.0,2143.94,Shoes,bengaluru,nan,2025-01-01
+2025-02-09,Slip-ons,0.0,,,0.0,1992.92,Shoes,Hyderabad,B2C,2025-02-01
+2024-07-24,Puffer Coat,0.0,2144.36,,0.0,1435.03,Jackets,Pune,B2C,2024-07-01
+2025-03-07,Boyfriend Jeans,0.0,4638.02,,0.0,745.3,Jeans,Pune,nan,2025-03-01
+2025-03-06,Casual Midi,1.0,1313.35,0.2,1050.68,-384.05,Dresses,Hyderabad,B2C,2025-03-01
+2024-10-27,Boots,1.0,,,0.0,-130.97,Shoes,Mumbai,nan,2024-10-01
+2023-11-23,Wrap Dress,0.0,,1.2,0.0,2187.48,Dresses,Mumbai,B2B,2023-11-01
+2025-02-11,Boots,2.0,,0.97,0.0,1577.91,Shoes,Mumbai,B2C,2025-02-01
+2025-02-07,Slim Fit Jeans,5.0,2494.15,,0.0,-901.7,Jeans,Delhi,B2B,2025-02-01
+2024-12-26,Belts,2.0,,0.27,0.0,1158.28,Accessories,Bangalore,nan,2024-12-01
+2024-11-19,Boots,0.0,470.68,0.06,0.0,2812.7,Shoes,Ahmedabad,B2B,2024-11-01
+2024-08-14,Maxi Dress,0.0,,,0.0,1632.71,Dresses,Hyderabad,B2B,2024-08-01
+2025-06-16,Wrap Dress,6.0,,1.28,0.0,-646.89,Dresses,Ahmedabad,B2B,2025-06-01
+2024-12-21,Puffer Coat,0.0,2710.15,,0.0,2.22,Jackets,Delhi,B2C,2024-12-01
+2025-03-08,Belts,0.0,,0.68,0.0,301.72,Accessories,Ahmedabad,B2C,2025-03-01
+2024-04-11,Classic Tee,0.0,,,0.0,-645.12,T-Shirts,Pune,B2C,2024-04-01
+2025-03-04,Loafers,0.0,4113.98,,0.0,477.7,Shoes,Mumbai,B2C,2025-03-01
+2025-03-03,Classic Tee,2.0,,0.04,0.0,796.33,T-Shirts,Pune,B2C,2025-03-01
+2024-10-31,Belts,0.0,,0.87,0.0,-617.13,Accessories,Delhi,B2C,2024-10-01
+2025-04-03,Slim Fit Jeans,0.0,570.21,,0.0,380.3,Jeans,Delhi,B2B,2025-04-01
+2025-02-09,Boots,0.0,,0.96,0.0,-937.17,Shoes,Hyd,B2C,2025-02-01
+2024-12-09,Crop Top,0.0,1650.01,,0.0,2561.34,T-Shirts,Hyderabad,B2B,2024-12-01
+2025-04-24,Casual Midi,0.0,,,0.0,-346.59,Dresses,hyderbad,B2B,2025-04-01
+2025-05-10,Puffer Coat,0.0,,,0.0,768.33,Jackets,Mumbai,B2B,2025-05-01
+2025-06-18,Leather Jacket,0.0,4858.47,0.68,0.0,1115.89,Jackets,bengaluru,B2B,2025-06-01
+2024-11-15,Oversized T-shirt,1.0,,,0.0,1214.15,T-Shirts,Pune,B2C,2024-11-01
+2025-02-11,Bodycon,6.0,1507.6,,0.0,2280.06,Dresses,Delhi,B2C,2025-02-01
+2024-12-15,Belts,0.0,,,0.0,1576.16,Accessories,hyderbad,B2C,2024-12-01
+2025-05-21,Watches,6.0,1765.76,0.36,6780.52,2947.0,Accessories,Ahmedabad,B2B,2025-05-01
+2025-02-12,Caps,0.0,3835.25,,0.0,2378.4,Accessories,Ahmedabad,B2B,2025-02-01
+2025-01-06,Classic Tee,0.0,1572.95,,0.0,2532.02,T-Shirts,Hyderabad,B2B,2025-01-01
+2025-07-17,Bodycon,3.0,,0.52,0.0,771.47,Dresses,Hyd,B2C,2025-07-01
+2023-11-23,Oversized T-shirt,0.0,2497.52,,0.0,-523.43,T-Shirts,Ahmedabad,nan,2023-11-01
+2024-08-02,Loafers,4.0,2062.9,,0.0,2471.06,Shoes,Mumbai,B2C,2024-08-01
+2025-01-15,Straight Cut,0.0,,1.15,0.0,774.28,Jeans,Hyd,nan,2025-01-01
+2024-01-29,Boots,0.0,4084.97,0.83,0.0,2395.43,Shoes,Mumbai,B2B,2024-01-01
+2024-09-21,Slim Fit Jeans,0.0,3205.73,,0.0,1600.5,Jeans,Mumbai,nan,2024-09-01
+2024-10-17,Bodycon,0.0,2053.65,,0.0,-86.89,Dresses,Hyd,nan,2024-10-01
+2024-01-26,Straight Cut,0.0,4747.16,0.9,0.0,2189.05,Jeans,Bangalore,B2B,2024-01-01
+2025-02-23,Caps,0.0,,,0.0,-568.91,Accessories,Mumbai,B2C,2025-02-01
+2025-02-06,Sneakers,0.0,2617.66,0.55,0.0,1406.13,Shoes,Mumbai,nan,2025-02-01
+2025-03-08,Wrap Dress,2.0,3750.45,1.04,7422.89064,1108.38,Dresses,Ahmedabad,nan,2025-03-01
+2024-10-29,Puffer Coat,0.0,3453.58,,0.0,2018.4,Jackets,Mumbai,B2B,2024-10-01
+2024-09-22,Casual Midi,0.0,,,0.0,-41.81,Dresses,Hyd,nan,2024-09-01
+2024-11-05,Denim Jacket,0.0,1171.57,,0.0,2541.21,Jackets,Pune,nan,2024-11-01
+2024-08-24,Oversized T-shirt,0.0,,,0.0,900.65,T-Shirts,Delhi,B2B,2024-08-01
+2024-10-16,Straight Cut,0.0,,,0.0,605.98,Jeans,Delhi,B2B,2024-10-01
+2025-04-04,Crop Top,3.0,1759.66,,0.0,1133.07,T-Shirts,Mumbai,nan,2025-04-01
+2024-05-08,Bomber Jacket,0.0,,,0.0,2378.14,Jackets,Hyderabad,B2C,2024-05-01
+2025-03-10,Loafers,0.0,3922.01,,0.0,2186.58,Shoes,bengaluru,B2B,2025-03-01
+2025-05-21,Sunglasses,0.0,2880.85,,0.0,2519.23,Accessories,Delhi,B2C,2025-05-01
+2025-03-14,Slim Fit Jeans,0.0,,,0.0,25.22,Jeans,Bangalore,B2C,2025-03-01
+2024-09-30,Puffer Coat,0.0,,0.68,0.0,671.7,Jackets,Hyd,B2C,2024-09-01
+2025-05-03,Belts,0.0,4016.78,1.03,0.0,729.73,Accessories,Delhi,B2B,2025-05-01
+2025-02-01,Graphic Tee,0.0,,0.66,0.0,-572.35,T-Shirts,bengaluru,nan,2025-02-01
+2025-07-02,Graphic Tee,2.0,,,0.0,1056.99,T-Shirts,Delhi,B2B,2025-07-01
+2024-11-05,Ripped Denim,0.0,3211.0,0.56,0.0,-659.55,Jeans,Delhi,B2C,2024-11-01
+2024-12-16,Belts,5.0,,,0.0,426.15,Accessories,hyderbad,B2C,2024-12-01
+2024-12-15,Boots,0.0,,,0.0,1237.13,Shoes,Ahmedabad,B2C,2024-12-01
+2024-11-27,Slim Fit Jeans,0.0,4744.86,,0.0,2963.16,Jeans,Hyderabad,nan,2024-11-01
+2025-02-04,Bomber Jacket,3.0,,,0.0,-571.78,Jackets,Mumbai,B2B,2025-02-01
+2024-08-08,Belts,3.0,1695.61,,0.0,297.83,Accessories,Delhi,B2C,2024-08-01
+2023-08-28,Oversized T-shirt,0.0,,,0.0,2001.88,T-Shirts,Delhi,B2C,2023-08-01
+2023-12-24,Belts,2.0,,,0.0,2275.07,Accessories,bengaluru,B2C,2023-12-01
+2024-08-08,Straight Cut,0.0,3345.45,,0.0,2896.95,Jeans,hyderbad,B2C,2024-08-01
+2024-10-30,Watches,0.0,,,0.0,1256.47,Accessories,Mumbai,B2B,2024-10-01
+2025-03-16,Slim Fit Jeans,0.0,2267.3,0.91,0.0,1673.55,Jeans,Bangalore,B2C,2025-03-01
+2024-12-20,Watches,0.0,4101.89,,0.0,1196.03,Accessories,Delhi,B2C,2024-12-01
+2024-07-28,Leather Jacket,0.0,,,0.0,-970.17,Jackets,Hyderabad,B2C,2024-07-01
+2025-02-14,Classic Tee,0.0,1787.52,,0.0,2626.27,T-Shirts,Hyd,B2B,2025-02-01
+2025-05-07,Bodycon,0.0,3997.83,,0.0,1399.12,Dresses,Delhi,B2B,2025-05-01
+2024-08-14,Puffer Coat,0.0,,0.85,0.0,-298.81,Jackets,Delhi,B2C,2024-08-01
+2025-03-19,Slip-ons,0.0,,,0.0,2991.73,Shoes,hyderbad,B2B,2025-03-01
+2023-12-04,Caps,0.0,1137.77,,0.0,-471.37,Accessories,Delhi,B2C,2023-12-01
+2025-06-03,Oversized T-shirt,0.0,431.31,1.25,0.0,2866.66,T-Shirts,Mumbai,B2C,2025-06-01
+2023-08-13,Casual Midi,0.0,3180.69,,0.0,2237.56,Dresses,Hyderabad,B2B,2023-08-01
+2025-02-11,Puffer Coat,0.0,1136.41,,0.0,2504.79,Jackets,Ahmedabad,B2B,2025-02-01
+2025-05-17,Wrap Dress,0.0,,,0.0,2001.07,Dresses,Mumbai,nan,2025-05-01
+2024-10-28,Ripped Denim,0.0,3177.78,,0.0,407.14,Jeans,Ahmedabad,B2C,2024-10-01
+2024-04-21,Belts,0.0,1290.42,,0.0,-196.63,Accessories,Ahmedabad,B2B,2024-04-01
+2024-08-01,Wrap Dress,5.0,1722.34,1.04,8522.13832,2459.28,Dresses,Delhi,B2B,2024-08-01
+2025-06-13,Casual Midi,1.0,,,0.0,2024.8,Dresses,Mumbai,B2C,2025-06-01
+2024-12-06,Sneakers,4.0,,,0.0,2126.75,Shoes,Mumbai,nan,2024-12-01
+2025-07-01,Bomber Jacket,0.0,,1.05,0.0,2241.83,Jackets,Ahmedabad,nan,2025-07-01
+2025-05-08,Crop Top,0.0,4949.17,,0.0,1267.49,T-Shirts,Bangalore,B2B,2025-05-01
+2025-01-22,Watches,0.0,,0.71,0.0,1011.23,Accessories,Mumbai,nan,2025-01-01
+2024-12-20,Crop Top,0.0,1873.39,0.74,0.0,1596.53,T-Shirts,Hyderabad,B2B,2024-12-01
+2025-01-09,Classic Tee,0.0,4312.55,,0.0,496.16,T-Shirts,Hyderabad,nan,2025-01-01
+2025-04-13,Graphic Tee,0.0,4971.93,0.51,0.0,1941.61,T-Shirts,Hyderabad,nan,2025-04-01
+2025-03-20,Crop Top,0.0,873.64,0.17,0.0,1107.85,T-Shirts,Pune,nan,2025-03-01
+2024-10-10,Oversized T-shirt,0.0,,,0.0,2711.03,T-Shirts,bengaluru,nan,2024-10-01
+2024-10-26,Puffer Coat,0.0,,,0.0,-524.33,Jackets,bengaluru,nan,2024-10-01
+2024-08-21,Leather Jacket,0.0,,,0.0,1136.04,Jackets,Delhi,B2B,2024-08-01
+2023-10-30,Sneakers,0.0,4617.85,1.02,0.0,1778.15,Shoes,Delhi,B2C,2023-10-01
+2025-01-07,Boots,6.0,,,0.0,1650.33,Shoes,Ahmedabad,B2C,2025-01-01
+2025-04-06,Sunglasses,1.0,478.6,1.18,472.95252,1139.84,Accessories,bengaluru,B2B,2025-04-01
+2024-02-05,Caps,2.0,,,0.0,-906.63,Accessories,Mumbai,B2B,2024-02-01
+2024-09-03,Crop Top,0.0,,,0.0,1933.72,T-Shirts,Pune,nan,2024-09-01
+2025-04-19,Casual Midi,4.0,,0.92,0.0,-528.22,Dresses,Ahmedabad,B2C,2025-04-01
+2024-08-15,Boots,0.0,2839.98,,0.0,-48.25,Shoes,Mumbai,B2B,2024-08-01
+2025-04-30,Crop Top,0.0,,,0.0,2067.89,T-Shirts,bengaluru,B2B,2025-04-01
+2025-05-20,Maxi Dress,5.0,,,0.0,664.73,Dresses,Pune,nan,2025-05-01
+2025-07-08,Crop Top,0.0,1573.64,,0.0,792.35,T-Shirts,Delhi,nan,2025-07-01
+2024-09-18,Oversized T-shirt,0.0,2316.64,0.7,0.0,-657.76,T-Shirts,Ahmedabad,B2B,2024-09-01
+2024-08-28,Crop Top,4.0,,,0.0,2563.31,T-Shirts,Mumbai,B2C,2024-08-01
+2024-09-07,Slim Fit Jeans,0.0,692.46,1.2,0.0,-901.21,Jeans,Bangalore,nan,2024-09-01
+2025-02-04,Slim Fit Jeans,0.0,3344.74,1.1,668.95,2728.08,Jeans,Ahmedabad,B2B,2025-02-01
+2025-02-04,Belts,0.0,3153.72,,0.0,2686.96,Accessories,hyderbad,B2B,2025-02-01
+2024-09-02,Wrap Dress,0.0,3033.2,,0.0,490.69,Dresses,Pune,B2B,2024-09-01
+2024-11-17,Watches,0.0,1091.76,0.54,0.0,2584.69,Accessories,Hyderabad,nan,2024-11-01
+2025-02-26,Puffer Coat,0.0,,,0.0,250.05,Jackets,Bangalore,nan,2025-02-01
+2024-12-20,Boots,2.0,1551.41,0.54,1427.3,763.37,Shoes,Delhi,B2C,2024-12-01
+2025-04-25,Wrap Dress,0.0,4382.86,,0.0,1172.7,Dresses,Pune,nan,2025-04-01
+2025-07-01,Watches,1.0,,,0.0,2699.57,Accessories,Pune,nan,2025-07-01
+2025-06-13,Boots,2.0,2312.09,,0.0,508.96,Shoes,Bangalore,nan,2025-06-01
+2024-09-03,Boots,0.0,3111.65,,0.0,2868.09,Shoes,Hyderabad,B2B,2024-09-01
+2024-12-21,Watches,0.0,4426.87,,0.0,2480.95,Accessories,Pune,B2B,2024-12-01
+2024-08-29,Leather Jacket,0.0,,,0.0,2379.74,Jackets,Ahmedabad,B2B,2024-08-01
+2025-07-18,Belts,1.0,,,0.0,478.53,Accessories,Mumbai,B2B,2025-07-01
+2024-11-11,Maxi Dress,0.0,,,0.0,-861.84,Dresses,Ahmedabad,B2B,2024-11-01
+2024-11-18,Graphic Tee,5.0,,,0.0,654.74,T-Shirts,Bangalore,B2C,2024-11-01
+2024-12-11,Casual Midi,0.0,4274.01,0.28,0.0,2263.57,Dresses,Ahmedabad,B2B,2024-12-01
+2025-06-24,Sunglasses,6.0,,,0.0,-521.15,Accessories,Delhi,nan,2025-06-01
+2025-07-09,Wrap Dress,0.0,,,0.0,-815.76,Dresses,Mumbai,nan,2025-07-01
+2025-02-21,Boyfriend Jeans,0.0,4103.32,,0.0,-828.25,Jeans,Delhi,nan,2025-02-01
+2024-08-28,Loafers,0.0,3026.75,,0.0,-565.92,Shoes,Delhi,B2B,2024-08-01
+2024-09-13,Loafers,4.0,3256.86,0.77,2996.31,-109.08,Shoes,bengaluru,B2B,2024-09-01
+2024-08-23,Caps,0.0,,,0.0,-546.69,Accessories,Hyderabad,nan,2024-08-01
+2025-03-24,Wrap Dress,0.0,1237.15,,0.0,1357.42,Dresses,Bangalore,B2B,2025-03-01
+2024-09-28,Denim Jacket,4.0,,0.29,0.0,-706.51,Jackets,Bangalore,B2B,2024-09-01
+2024-11-15,Puffer Coat,0.0,948.06,0.6,0.0,69.35,Jackets,Pune,B2B,2024-11-01
+2024-12-11,Slim Fit Jeans,0.0,722.74,,0.0,1610.64,Jeans,Pune,B2C,2024-12-01
+2025-06-10,Sunglasses,0.0,824.59,0.13,0.0,-276.22,Accessories,Hyd,nan,2025-06-01
+2025-03-01,Bomber Jacket,0.0,1049.27,,0.0,-648.45,Jackets,Hyderabad,B2C,2025-03-01
+2025-03-06,Bomber Jacket,5.0,,,0.0,1980.42,Jackets,Hyderabad,B2C,2025-03-01
+2023-08-17,Crop Top,0.0,,0.87,0.0,-399.81,T-Shirts,Pune,B2B,2023-08-01
+2024-10-03,Casual Midi,5.0,4264.79,,0.0,2388.91,Dresses,Ahmedabad,B2C,2024-10-01
+2024-11-13,Graphic Tee,4.0,,,0.0,2624.13,T-Shirts,Mumbai,B2B,2024-11-01
+2025-01-06,Boots,0.0,491.77,0.9,0.0,2069.05,Shoes,Pune,B2B,2025-01-01
+2025-06-03,Casual Midi,0.0,3216.9,,0.0,192.22,Dresses,hyderbad,nan,2025-06-01
+2025-05-24,Straight Cut,0.0,3201.09,,0.0,2989.88,Jeans,Pune,B2C,2025-05-01
+2023-12-18,Belts,0.0,4938.03,,0.0,878.99,Accessories,Delhi,B2B,2023-12-01
+2024-10-05,Denim Jacket,1.0,974.54,0.44,545.74,2655.22,Jackets,Hyd,B2B,2024-10-01
+2024-01-22,Graphic Tee,0.0,3622.93,,0.0,813.36,T-Shirts,Delhi,B2C,2024-01-01
+2024-11-17,Puffer Coat,0.0,,,0.0,-122.35,Jackets,bengaluru,nan,2024-11-01
+2025-07-04,Caps,0.0,855.81,0.31,0.0,1801.0,Accessories,Delhi,B2C,2025-07-01
+2024-05-18,Denim Jacket,0.0,,,0.0,2279.18,Jackets,Mumbai,B2C,2024-05-01
+2024-10-29,Bodycon,1.0,4887.36,,0.0,-243.32,Dresses,Hyderabad,B2B,2024-10-01
+2025-04-27,Casual Midi,0.0,2664.43,,0.0,1324.18,Dresses,Hyderabad,nan,2025-04-01
+2025-07-15,Casual Midi,0.0,,,0.0,2987.89,Dresses,Bangalore,nan,2025-07-01
+2024-03-27,Casual Midi,6.0,,0.5,0.0,605.46,Dresses,Ahmedabad,B2C,2024-03-01
+2024-09-10,Graphic Tee,0.0,850.69,0.41,0.0,2291.93,T-Shirts,bengaluru,nan,2024-09-01
+2025-06-28,Slim Fit Jeans,0.0,,0.19,0.0,-858.13,Jeans,Mumbai,B2B,2025-06-01
+2024-09-28,Graphic Tee,0.0,2116.65,0.21,0.0,385.42,T-Shirts,Mumbai,nan,2024-09-01
+2024-07-28,Oversized T-shirt,1.0,3154.48,,0.0,-243.92,T-Shirts,Ahmedabad,B2C,2024-07-01
+2024-01-19,Caps,6.0,1768.88,,0.0,-750.14,Accessories,Pune,B2B,2024-01-01
+2024-07-27,Boots,0.0,,,0.0,-274.09,Shoes,Pune,nan,2024-07-01
+2025-03-12,Graphic Tee,0.0,,,0.0,1668.66,T-Shirts,Delhi,B2B,2025-03-01
+2025-05-17,Ripped Denim,6.0,4976.81,,0.0,845.06,Jeans,Ahmedabad,B2C,2025-05-01
+2024-05-10,Belts,0.0,,,0.0,1399.1,Accessories,Mumbai,B2C,2024-05-01
+2024-12-29,Sunglasses,0.0,,,0.0,344.06,Accessories,bengaluru,nan,2024-12-01
+2025-06-08,Ripped Denim,0.0,,,0.0,-13.76,Jeans,Ahmedabad,B2C,2025-06-01
+2025-04-02,Bomber Jacket,3.0,,0.09,0.0,-750.61,Jackets,Bangalore,B2C,2025-04-01
+2025-01-17,Bodycon,0.0,,,0.0,1384.25,Dresses,Pune,B2B,2025-01-01
+2024-09-23,Ripped Denim,0.0,,,0.0,1078.74,Jeans,Mumbai,B2B,2024-09-01
+2025-06-06,Ripped Denim,0.0,1845.75,,0.0,268.45,Jeans,bengaluru,B2B,2025-06-01
+2024-03-29,Puffer Coat,0.0,,,0.0,796.19,Jackets,Hyderabad,B2C,2024-03-01
+2025-06-08,Classic Tee,0.0,3618.17,,0.0,726.81,T-Shirts,Ahmedabad,B2B,2025-06-01
+2024-11-28,Sneakers,3.0,4433.35,,0.0,329.75,Shoes,Pune,nan,2024-11-01
+2025-02-17,Puffer Coat,4.0,4345.79,1.14,17184.991976,2747.47,Jackets,Pune,nan,2025-02-01
+2024-03-27,Straight Cut,3.0,2937.09,,0.0,2471.63,Jeans,Pune,B2C,2024-03-01
+2025-02-09,Slim Fit Jeans,0.0,,,0.0,2693.49,Jeans,Ahmedabad,B2C,2025-02-01
+2024-10-23,Puffer Coat,1.0,2057.88,,0.0,932.33,Jackets,Ahmedabad,B2C,2024-10-01
+2024-08-15,Boots,5.0,1981.32,,0.0,1113.19,Shoes,Bangalore,nan,2024-08-01
+2024-05-29,Loafers,0.0,,,0.0,1727.03,Shoes,Ahmedabad,nan,2024-05-01
+2024-06-01,Watches,0.0,,,0.0,2332.84,Accessories,bengaluru,nan,2024-06-01
+2023-07-28,Slip-ons,3.0,,1.0,0.0,386.15,Shoes,Pune,nan,2023-07-01
+2024-11-05,Ripped Denim,2.0,,,0.0,-726.08,Jeans,Ahmedabad,nan,2024-11-01
+2024-01-30,Maxi Dress,6.0,3998.97,,0.0,716.49,Dresses,Mumbai,B2C,2024-01-01
+2024-12-18,Boots,0.0,1299.74,0.09,0.0,1607.44,Shoes,Bangalore,B2C,2024-12-01
+2025-01-30,Denim Jacket,0.0,,,0.0,173.16,Jackets,Delhi,nan,2025-01-01
+2024-06-22,Boyfriend Jeans,3.0,,,0.0,1236.54,Jeans,Ahmedabad,B2C,2024-06-01
+2025-07-10,Sneakers,0.0,3611.35,,0.0,-200.64,Shoes,Ahmedabad,nan,2025-07-01
+2024-01-11,Denim Jacket,0.0,958.16,,0.0,2567.7,Jackets,Delhi,B2C,2024-01-01
+2024-08-14,Wrap Dress,0.0,4897.24,,0.0,2989.6,Dresses,Pune,B2B,2024-08-01
+2024-09-05,Caps,5.0,,1.12,0.0,2348.85,Accessories,hyderbad,B2C,2024-09-01
+2024-04-14,Slim Fit Jeans,0.0,,,0.0,-756.14,Jeans,Mumbai,B2C,2024-04-01
+2024-08-18,Caps,0.0,,,0.0,2779.48,Accessories,Mumbai,B2B,2024-08-01
+2024-09-11,Sneakers,0.0,3494.89,,0.0,1036.32,Shoes,Hyd,B2C,2024-09-01
+2025-02-10,Loafers,0.0,2520.44,0.15,0.0,2408.28,Shoes,bengaluru,B2C,2025-02-01
+2024-07-28,Sunglasses,0.0,781.13,,0.0,2822.85,Accessories,Mumbai,B2C,2024-07-01
+2024-12-20,Sneakers,0.0,,,0.0,1723.22,Shoes,hyderbad,nan,2024-12-01
+2024-12-08,Bodycon,0.0,,0.54,0.0,550.46,Dresses,Delhi,B2C,2024-12-01
+2024-09-19,Watches,4.0,4280.7,,0.0,68.36,Accessories,Pune,B2B,2024-09-01
+2023-12-19,Boots,0.0,3221.55,,0.0,1996.4,Shoes,Ahmedabad,B2B,2023-12-01
+2025-01-19,Ripped Denim,0.0,,,0.0,1580.66,Jeans,Mumbai,B2B,2025-01-01
+2025-02-09,Crop Top,0.0,1624.28,1.29,0.0,1863.17,T-Shirts,Bangalore,B2B,2025-02-01
+2024-08-26,Puffer Coat,0.0,4606.85,0.28,0.0,188.97,Jackets,Ahmedabad,B2C,2024-08-01
+2024-10-27,Bomber Jacket,6.0,1213.25,1.11,7198.69755,-82.79,Jackets,Ahmedabad,B2C,2024-10-01
+2025-04-27,Ripped Denim,0.0,,,0.0,1084.99,Jeans,Mumbai,B2C,2025-04-01
+2024-10-31,Sneakers,0.0,,0.07,0.0,1989.05,Shoes,Pune,nan,2024-10-01
+2023-07-29,Wrap Dress,0.0,1039.75,,0.0,902.04,Dresses,Pune,B2C,2023-07-01
+2024-08-16,Crop Top,0.0,,0.16,0.0,946.6,T-Shirts,Pune,B2B,2024-08-01
+2024-03-24,Boots,5.0,,,0.0,908.45,Shoes,bengaluru,B2C,2024-03-01
+2025-07-17,Belts,0.0,,,0.0,2141.34,Accessories,Pune,nan,2025-07-01
+2025-02-15,Bodycon,0.0,,,0.0,-545.96,Dresses,Pune,B2B,2025-02-01
+2024-03-05,Graphic Tee,0.0,,,0.0,1477.87,T-Shirts,Mumbai,B2C,2024-03-01
+2025-04-22,Slim Fit Jeans,6.0,878.95,0.01,5220.96,2099.52,Jeans,Mumbai,nan,2025-04-01
+2023-08-08,Wrap Dress,0.0,,,0.0,2715.65,Dresses,bengaluru,B2C,2023-08-01
+2024-08-01,Belts,0.0,,,0.0,2498.22,Accessories,Mumbai,B2C,2024-08-01
+2024-02-23,Loafers,0.0,,,0.0,2837.72,Shoes,Pune,B2B,2024-02-01
+2024-11-30,Puffer Coat,0.0,,0.3,0.0,1045.42,Jackets,Bangalore,nan,2024-11-01
+2024-07-18,Crop Top,0.0,2654.66,,0.0,2008.66,T-Shirts,Bangalore,B2B,2024-07-01
+2024-11-27,Ripped Denim,0.0,2068.3,,0.0,-896.79,Jeans,Hyd,nan,2024-11-01
+2025-05-27,Loafers,0.0,3466.1,,0.0,1011.48,Shoes,bengaluru,nan,2025-05-01
+2024-12-28,Leather Jacket,0.0,3253.51,0.55,0.0,713.71,Jackets,Pune,B2C,2024-12-01
+2024-09-27,Puffer Coat,3.0,,,0.0,1866.05,Jackets,Ahmedabad,nan,2024-09-01
+2024-09-25,Classic Tee,0.0,,0.87,0.0,744.17,T-Shirts,Delhi,nan,2024-09-01
+2025-05-18,Straight Cut,1.0,4585.71,,0.0,1277.56,Jeans,Ahmedabad,B2B,2025-05-01
+2024-10-10,Casual Midi,0.0,,,0.0,940.05,Dresses,bengaluru,B2B,2024-10-01
+2024-10-18,Crop Top,0.0,3186.11,0.74,0.0,2939.87,T-Shirts,Ahmedabad,B2C,2024-10-01
+2024-03-16,Loafers,0.0,,0.16,0.0,2996.49,Shoes,Mumbai,B2B,2024-03-01
+2025-02-26,Watches,0.0,,0.47,0.0,2205.34,Accessories,Ahmedabad,B2B,2025-02-01
+2023-12-22,Sneakers,0.0,,,0.0,1403.98,Shoes,Hyderabad,B2B,2023-12-01
+2024-12-05,Casual Midi,0.0,,,0.0,2182.49,Dresses,Delhi,B2B,2024-12-01
+2025-01-15,Maxi Dress,0.0,,,0.0,2977.81,Dresses,Delhi,B2C,2025-01-01
+2025-03-11,Bomber Jacket,5.0,4429.95,0.35,14397.34,-746.94,Jackets,Hyderabad,nan,2025-03-01
+2025-06-07,Bomber Jacket,0.0,,1.02,0.0,2285.19,Jackets,Pune,B2C,2025-06-01
+2024-12-04,Watches,6.0,3904.86,,0.0,1504.25,Accessories,Mumbai,B2C,2024-12-01
+2025-07-22,Crop Top,2.0,,,0.0,298.94,T-Shirts,Mumbai,B2B,2025-07-01
+2025-03-18,Graphic Tee,0.0,,,0.0,-271.48,T-Shirts,Hyd,B2B,2025-03-01
+2025-03-06,Loafers,0.0,,,0.0,682.17,Shoes,Ahmedabad,B2B,2025-03-01
+2025-04-19,Boots,0.0,,,0.0,2448.22,Shoes,Mumbai,B2B,2025-04-01
+2025-01-10,Watches,0.0,940.64,0.67,0.0,1552.9,Accessories,Mumbai,B2C,2025-01-01
+2025-05-12,Denim Jacket,0.0,,,0.0,-602.39,Jackets,Pune,B2C,2025-05-01
+2025-01-21,Sneakers,6.0,3121.49,,0.0,1156.27,Shoes,Bangalore,B2B,2025-01-01
+2025-06-23,Wrap Dress,0.0,944.36,0.07,0.0,1133.74,Dresses,hyderbad,nan,2025-06-01
+2025-06-27,Leather Jacket,0.0,1882.93,,0.0,520.85,Jackets,Bangalore,B2B,2025-06-01
+2024-10-22,Maxi Dress,1.0,3965.8,0.48,2062.22,1222.85,Dresses,bengaluru,B2B,2024-10-01
+2024-02-25,Sunglasses,0.0,,,0.0,454.74,Accessories,Pune,B2C,2024-02-01
+2024-03-29,Crop Top,0.0,2998.25,1.19,0.0,-781.65,T-Shirts,Ahmedabad,nan,2024-03-01
+2025-01-05,Watches,0.0,2672.26,0.29,0.0,722.57,Accessories,Ahmedabad,B2C,2025-01-01
+2024-08-27,Boots,3.0,4236.45,,0.0,-849.83,Shoes,Mumbai,B2C,2024-08-01
+2024-08-30,Casual Midi,0.0,4409.22,,0.0,2886.62,Dresses,Delhi,B2C,2024-08-01
+2024-08-16,Watches,6.0,,,0.0,-733.06,Accessories,Ahmedabad,B2C,2024-08-01
+2025-01-07,Oversized T-shirt,6.0,,,0.0,-659.65,T-Shirts,Pune,B2C,2025-01-01
+2024-09-21,Belts,0.0,3767.69,0.46,0.0,746.84,Accessories,Bangalore,B2C,2024-09-01
+2024-09-18,Watches,0.0,4643.96,0.82,0.0,2569.86,Accessories,bengaluru,B2C,2024-09-01
+2023-10-12,Wrap Dress,0.0,,,0.0,601.65,Dresses,Hyd,nan,2023-10-01
+2024-04-05,Bomber Jacket,0.0,,0.23,0.0,1469.72,Jackets,bengaluru,nan,2024-04-01
+2024-08-24,Ripped Denim,2.0,4405.96,0.28,6344.58,503.27,Jeans,Bangalore,B2B,2024-08-01
+2025-03-19,Sunglasses,2.0,,,0.0,1560.64,Accessories,Delhi,B2C,2025-03-01
+2025-02-21,Graphic Tee,0.0,4347.43,,0.0,1440.27,T-Shirts,Delhi,nan,2025-02-01
+2025-07-14,Denim Jacket,0.0,,,0.0,2616.28,Jackets,Hyderabad,nan,2025-07-01
+2025-02-25,Leather Jacket,0.0,,0.21,0.0,1684.69,Jackets,Bangalore,B2C,2025-02-01
+2025-06-20,Puffer Coat,0.0,,,0.0,1001.31,Jackets,Pune,B2B,2025-06-01
+2024-11-29,Belts,3.0,,0.27,0.0,1907.94,Accessories,Delhi,B2C,2024-11-01
+2024-03-27,Oversized T-shirt,0.0,,0.5,0.0,-774.38,T-Shirts,hyderbad,B2B,2024-03-01
+2025-04-15,Graphic Tee,4.0,,0.98,0.0,1009.78,T-Shirts,Pune,nan,2025-04-01
+2024-09-15,Oversized T-shirt,4.0,1316.9,0.11,4688.16,2743.65,T-Shirts,Delhi,B2C,2024-09-01
+2024-08-03,Belts,1.0,2124.13,0.85,318.62,1126.81,Accessories,Hyd,nan,2024-08-01
+2025-06-01,Leather Jacket,0.0,4090.34,0.99,0.0,1676.64,Jackets,Mumbai,B2B,2025-06-01
+2024-08-10,Graphic Tee,5.0,2590.44,,0.0,-613.96,T-Shirts,Hyderabad,nan,2024-08-01
+2025-05-27,Straight Cut,3.0,,,0.0,2938.26,Jeans,Delhi,B2B,2025-05-01
+2024-11-26,Slip-ons,0.0,,,0.0,295.89,Shoes,Hyderabad,nan,2024-11-01
+2024-03-27,Watches,0.0,4452.04,,0.0,2932.37,Accessories,bengaluru,B2C,2024-03-01
+2024-11-27,Boyfriend Jeans,0.0,,,0.0,1362.42,Jeans,Mumbai,B2C,2024-11-01
+2025-03-29,Sunglasses,0.0,3896.07,,0.0,409.14,Accessories,Pune,B2C,2025-03-01
+2024-01-13,Denim Jacket,0.0,,,0.0,1711.84,Jackets,Ahmedabad,B2C,2024-01-01
+2023-10-02,Casual Midi,0.0,3944.46,,0.0,1392.37,Dresses,Ahmedabad,B2C,2023-10-01
+2023-08-25,Wrap Dress,0.0,,,0.0,463.6,Dresses,Pune,B2C,2023-08-01
+2024-04-06,Maxi Dress,0.0,3108.69,,0.0,2986.53,Dresses,Delhi,nan,2024-04-01
+2024-09-02,Classic Tee,2.0,4878.81,,0.0,327.38,T-Shirts,bengaluru,nan,2024-09-01
+2024-10-01,Bodycon,5.0,,1.03,0.0,2022.75,Dresses,bengaluru,nan,2024-10-01
+2025-05-31,Slim Fit Jeans,0.0,,,0.0,1628.03,Jeans,Mumbai,B2C,2025-05-01
+2024-11-02,Leather Jacket,0.0,2140.22,,0.0,-415.92,Jackets,Ahmedabad,B2B,2024-11-01
+2025-03-29,Watches,0.0,2912.6,,0.0,1847.45,Accessories,Delhi,nan,2025-03-01
+2023-12-24,Loafers,0.0,,,0.0,1419.51,Shoes,Ahmedabad,nan,2023-12-01
+2024-10-14,Slip-ons,0.0,,,0.0,-251.71,Shoes,Pune,nan,2024-10-01
+2023-11-24,Bomber Jacket,5.0,1804.56,,0.0,2534.37,Jackets,hyderbad,nan,2023-11-01
+2024-09-09,Oversized T-shirt,0.0,4480.24,,0.0,397.15,T-Shirts,Delhi,B2C,2024-09-01
+2025-06-25,Maxi Dress,6.0,,0.61,0.0,686.84,Dresses,Bangalore,nan,2025-06-01
+2024-08-22,Boots,0.0,3047.68,,0.0,827.95,Shoes,Bangalore,B2C,2024-08-01
+2025-03-17,Boyfriend Jeans,1.0,4390.32,,0.0,2785.75,Jeans,Bangalore,nan,2025-03-01
+2024-05-28,Puffer Coat,0.0,,,0.0,1954.02,Jackets,Delhi,B2C,2024-05-01
+2025-06-18,Loafers,6.0,2217.95,,0.0,146.52,Shoes,hyderbad,nan,2025-06-01
+2025-03-10,Denim Jacket,0.0,1364.73,0.71,0.0,-909.85,Jackets,Mumbai,nan,2025-03-01
+2023-08-12,Leather Jacket,0.0,,,0.0,617.99,Jackets,Mumbai,B2C,2023-08-01
+2025-06-14,Boyfriend Jeans,0.0,,,0.0,-933.34,Jeans,Hyd,B2B,2025-06-01
+2024-10-19,Bomber Jacket,5.0,4289.91,1.23,21185.720535,533.83,Jackets,Pune,nan,2024-10-01
+2025-06-18,Denim Jacket,2.0,,,0.0,1872.26,Jackets,Ahmedabad,nan,2025-06-01
+2024-03-09,Maxi Dress,1.0,2847.86,0.7,854.36,2190.67,Dresses,Delhi,B2C,2024-03-01
+2025-07-18,Wrap Dress,0.0,,0.06,0.0,1067.66,Dresses,Pune,B2C,2025-07-01
+2024-03-16,Watches,0.0,,,0.0,-735.83,Accessories,Delhi,B2C,2024-03-01
+2024-08-28,Sneakers,6.0,3924.28,0.15,20013.83,-831.93,Shoes,Bangalore,nan,2024-08-01
+2025-02-25,Graphic Tee,0.0,3677.95,0.42,0.0,958.93,T-Shirts,Mumbai,B2C,2025-02-01
+2025-06-03,Puffer Coat,0.0,,,0.0,1933.51,Jackets,Ahmedabad,B2B,2025-06-01
+2025-01-22,Wrap Dress,0.0,,,0.0,461.25,Dresses,bengaluru,nan,2025-01-01
+2024-12-25,Sneakers,2.0,1266.23,0.81,481.17,416.5,Shoes,Ahmedabad,B2B,2024-12-01
+2024-12-30,Denim Jacket,0.0,3873.27,,0.0,212.7,Jackets,Mumbai,nan,2024-12-01
+2024-10-27,Leather Jacket,0.0,,0.98,0.0,1023.68,Jackets,Hyderabad,B2B,2024-10-01
+2025-07-02,Bomber Jacket,0.0,1866.28,,0.0,1605.37,Jackets,Pune,nan,2025-07-01
+2024-02-15,Slip-ons,0.0,,,0.0,14.57,Shoes,Mumbai,B2C,2024-02-01
+2024-11-24,Boyfriend Jeans,0.0,,0.57,0.0,211.03,Jeans,Pune,B2C,2024-11-01
+2023-10-08,Belts,0.0,2559.35,,0.0,1386.39,Accessories,Ahmedabad,nan,2023-10-01
+2025-04-17,Leather Jacket,0.0,,0.74,0.0,2840.37,Jackets,Mumbai,nan,2025-04-01
+2024-07-26,Slip-ons,1.0,966.41,,0.0,924.69,Shoes,bengaluru,B2C,2024-07-01
+2023-10-14,Maxi Dress,0.0,4909.58,,0.0,-500.19,Dresses,Pune,nan,2023-10-01
+2024-11-22,Wrap Dress,0.0,,,0.0,1541.97,Dresses,Delhi,B2C,2024-11-01
+2025-02-11,Slim Fit Jeans,5.0,,,0.0,2229.54,Jeans,Hyd,B2B,2025-02-01
+2025-05-25,Belts,2.0,,,0.0,1445.86,Accessories,hyderbad,nan,2025-05-01
+2025-07-08,Leather Jacket,0.0,,,0.0,-552.43,Jackets,Ahmedabad,nan,2025-07-01
+2025-04-24,Loafers,0.0,2414.93,,0.0,2493.6,Shoes,Bangalore,nan,2025-04-01
+2025-04-01,Leather Jacket,5.0,636.53,,0.0,-513.44,Jackets,Mumbai,B2B,2025-04-01
+2024-07-20,Watches,0.0,4206.91,,0.0,818.99,Accessories,bengaluru,B2C,2024-07-01
+2025-01-21,Boyfriend Jeans,0.0,,,0.0,245.55,Jeans,bengaluru,B2B,2025-01-01
+2024-02-25,Denim Jacket,0.0,,,0.0,1069.18,Jackets,bengaluru,B2B,2024-02-01
+2024-12-04,Straight Cut,5.0,,,0.0,-276.12,Jeans,Delhi,nan,2024-12-01
+2023-08-19,Slim Fit Jeans,0.0,2291.31,,0.0,-169.68,Jeans,hyderbad,B2B,2023-08-01
+2024-12-16,Slip-ons,0.0,3507.48,,0.0,2821.27,Shoes,Mumbai,nan,2024-12-01
+2025-01-15,Denim Jacket,0.0,442.08,,0.0,944.55,Jackets,Hyd,nan,2025-01-01
+2023-12-09,Ripped Denim,0.0,,,0.0,1936.25,Jeans,Delhi,B2B,2023-12-01
+2025-06-08,Wrap Dress,0.0,1064.37,,0.0,-671.09,Dresses,Delhi,nan,2025-06-01
+2024-06-02,Caps,0.0,,,0.0,-861.83,Accessories,Pune,B2C,2024-06-01
+2024-10-14,Bodycon,2.0,4166.34,,0.0,317.31,Dresses,Hyderabad,B2B,2024-10-01
+2024-09-28,Slip-ons,0.0,,0.1,0.0,2205.09,Shoes,Ahmedabad,nan,2024-09-01
+2025-04-08,Boots,1.0,,,0.0,1711.89,Shoes,Hyd,nan,2025-04-01
+2023-07-26,Boyfriend Jeans,0.0,,0.64,0.0,1101.95,Jeans,Ahmedabad,B2B,2023-07-01
+2024-11-04,Wrap Dress,1.0,2282.76,0.58,958.76,1133.68,Dresses,bengaluru,nan,2024-11-01
+2024-09-29,Bodycon,0.0,2394.84,,0.0,1007.9,Dresses,Ahmedabad,B2B,2024-09-01
+2025-06-03,Classic Tee,1.0,,1.18,0.0,21.39,T-Shirts,Mumbai,B2C,2025-06-01
+2025-07-10,Ripped Denim,0.0,,,0.0,-48.14,Jeans,bengaluru,nan,2025-07-01
+2025-06-20,Casual Midi,0.0,2842.91,,0.0,-835.65,Dresses,Mumbai,B2C,2025-06-01
+2024-09-17,Puffer Coat,0.0,,0.38,0.0,1036.57,Jackets,hyderbad,B2B,2024-09-01
+2024-11-01,Slip-ons,0.0,,,0.0,-23.94,Shoes,Pune,B2B,2024-11-01
+2024-12-12,Leather Jacket,2.0,3760.09,,0.0,-871.94,Jackets,hyderbad,nan,2024-12-01
+2024-07-11,Ripped Denim,5.0,3111.73,,0.0,800.89,Jeans,bengaluru,B2C,2024-07-01
+2025-06-22,Puffer Coat,0.0,1249.64,,0.0,-646.04,Jackets,Pune,B2C,2025-06-01
+2024-10-05,Puffer Coat,0.0,1960.15,,0.0,1816.17,Jackets,Hyderabad,B2B,2024-10-01
+2024-12-31,Maxi Dress,0.0,,0.02,0.0,619.2,Dresses,Mumbai,B2C,2024-12-01
+2025-04-28,Graphic Tee,0.0,2609.06,0.65,0.0,2036.75,T-Shirts,hyderbad,B2C,2025-04-01
+2025-05-05,Caps,5.0,,0.81,0.0,1283.58,Accessories,Pune,B2B,2025-05-01
+2024-04-02,Maxi Dress,0.0,,,0.0,-513.37,Dresses,Mumbai,nan,2024-04-01
+2023-08-28,Ripped Denim,1.0,,0.67,0.0,-540.69,Jeans,Ahmedabad,B2C,2023-08-01
+2024-10-05,Watches,0.0,4003.66,,0.0,1340.94,Accessories,Hyd,B2B,2024-10-01
+2024-12-25,Boots,0.0,,0.58,0.0,1693.4,Shoes,Hyd,B2B,2024-12-01
+2024-10-27,Ripped Denim,0.0,,,0.0,2625.33,Jeans,Ahmedabad,nan,2024-10-01
+2024-12-26,Boots,1.0,,,0.0,2783.42,Shoes,Ahmedabad,B2B,2024-12-01
+2024-06-10,Oversized T-shirt,4.0,3185.58,1.15,12595.78332,-767.38,T-Shirts,Delhi,nan,2024-06-01
+2025-01-29,Straight Cut,0.0,,,0.0,-938.64,Jeans,Delhi,B2C,2025-01-01
+2025-07-15,Leather Jacket,3.0,,,0.0,2315.23,Jackets,Mumbai,B2C,2025-07-01
+2025-05-08,Loafers,0.0,2933.45,,0.0,2339.14,Shoes,Bangalore,B2C,2025-05-01
+2024-08-12,Caps,6.0,,,0.0,20.64,Accessories,Pune,nan,2024-08-01
+2025-05-17,Watches,5.0,4754.22,0.82,4278.8,2415.19,Accessories,hyderbad,B2B,2025-05-01
+2024-02-19,Denim Jacket,0.0,2942.33,0.16,0.0,977.57,Jackets,Pune,nan,2024-02-01
+2024-11-07,Denim Jacket,0.0,3441.89,,0.0,-872.49,Jackets,Ahmedabad,nan,2024-11-01
+2024-08-08,Belts,0.0,,0.51,0.0,-63.0,Accessories,Delhi,B2B,2024-08-01
+2025-03-13,Puffer Coat,3.0,,,0.0,670.29,Jackets,Mumbai,nan,2025-03-01
+2025-02-15,Wrap Dress,0.0,,,0.0,859.23,Dresses,Delhi,nan,2025-02-01
+2024-11-17,Maxi Dress,0.0,,0.25,0.0,669.94,Dresses,Delhi,B2C,2024-11-01
+2025-01-22,Crop Top,0.0,4971.56,0.87,0.0,1202.34,T-Shirts,Bangalore,nan,2025-01-01
+2025-03-08,Loafers,0.0,636.92,0.51,0.0,2399.61,Shoes,Pune,B2B,2025-03-01
+2023-08-07,Leather Jacket,0.0,,,0.0,-453.03,Jackets,Delhi,nan,2023-08-01
+2024-08-28,Maxi Dress,0.0,,0.91,0.0,791.96,Dresses,Bangalore,B2B,2024-08-01
+2025-06-24,Crop Top,0.0,987.68,1.25,0.0,2597.2,T-Shirts,Bangalore,B2C,2025-06-01
+2025-07-18,Belts,3.0,3891.07,0.2,9338.57,-861.28,Accessories,Ahmedabad,B2C,2025-07-01
+2025-06-23,Slip-ons,0.0,400.21,,0.0,914.27,Shoes,Bangalore,B2C,2025-06-01
+2025-03-13,Oversized T-shirt,0.0,1536.14,0.87,0.0,-382.45,T-Shirts,Ahmedabad,B2C,2025-03-01
+2025-05-06,Maxi Dress,5.0,,1.21,0.0,2953.52,Dresses,Delhi,B2B,2025-05-01
+2024-08-02,Oversized T-shirt,0.0,,1.11,0.0,1331.63,T-Shirts,Ahmedabad,nan,2024-08-01
+2025-06-05,Oversized T-shirt,0.0,,0.37,0.0,2632.33,T-Shirts,Delhi,nan,2025-06-01
+2024-12-26,Casual Midi,0.0,2924.37,,0.0,461.83,Dresses,Pune,nan,2024-12-01
+2024-08-10,Caps,4.0,973.52,,0.0,2406.66,Accessories,hyderbad,nan,2024-08-01
+2025-03-17,Crop Top,3.0,4758.24,0.49,7280.11,2863.66,T-Shirts,Mumbai,nan,2025-03-01
+2025-07-02,Puffer Coat,4.0,4762.62,,0.0,1483.83,Jackets,Hyderabad,B2B,2025-07-01
+2024-12-23,Slim Fit Jeans,3.0,,,0.0,734.88,Jeans,Ahmedabad,B2C,2024-12-01
+2025-07-16,Casual Midi,4.0,803.79,,0.0,2948.6,Dresses,Pune,B2C,2025-07-01
+2023-07-26,Classic Tee,0.0,,0.89,0.0,1339.05,T-Shirts,Mumbai,nan,2023-07-01
+2025-06-19,Graphic Tee,0.0,2339.36,0.35,0.0,-5.05,T-Shirts,Bangalore,B2B,2025-06-01
+2024-10-20,Boots,0.0,2562.47,,0.0,-883.82,Shoes,hyderbad,B2B,2024-10-01
+2025-05-18,Watches,0.0,4213.85,,0.0,-209.3,Accessories,Delhi,nan,2025-05-01
+2024-08-31,Watches,6.0,1987.62,,0.0,1184.77,Accessories,hyderbad,B2B,2024-08-01
+2024-10-24,Slip-ons,6.0,,0.56,0.0,-270.22,Shoes,hyderbad,nan,2024-10-01
+2025-04-11,Maxi Dress,0.0,,,0.0,2059.24,Dresses,Ahmedabad,B2B,2025-04-01
+2023-08-12,Sunglasses,0.0,3607.23,,0.0,2531.75,Accessories,hyderbad,B2C,2023-08-01
+2024-09-07,Boyfriend Jeans,0.0,,0.7,0.0,-288.96,Jeans,Hyd,B2B,2024-09-01
+2025-04-06,Graphic Tee,0.0,,,0.0,1246.62,T-Shirts,bengaluru,B2B,2025-04-01
+2025-07-19,Belts,0.0,,,0.0,1387.75,Accessories,Delhi,B2C,2025-07-01
+2025-02-26,Denim Jacket,6.0,,,0.0,-673.81,Jackets,Mumbai,B2B,2025-02-01
+2024-09-24,Belts,1.0,,0.15,0.0,287.25,Accessories,Mumbai,B2B,2024-09-01
+2024-08-15,Maxi Dress,0.0,4804.91,,0.0,407.85,Dresses,Delhi,B2C,2024-08-01
+2023-12-31,Denim Jacket,0.0,,,0.0,2602.44,Jackets,Pune,B2B,2023-12-01
+2024-09-19,Leather Jacket,0.0,2858.94,1.19,0.0,-262.73,Jackets,Mumbai,nan,2024-09-01
+2025-07-09,Boyfriend Jeans,0.0,,,0.0,-38.12,Jeans,bengaluru,B2C,2025-07-01
+2024-09-12,Watches,0.0,2951.53,,0.0,-492.53,Accessories,Pune,B2C,2024-09-01
+2025-01-13,Crop Top,5.0,1683.74,0.58,3535.85,419.44,T-Shirts,Bangalore,B2C,2025-01-01
+2024-12-15,Watches,0.0,3029.54,,0.0,2537.46,Accessories,Mumbai,nan,2024-12-01
+2023-11-16,Bodycon,0.0,2784.76,0.86,0.0,1373.37,Dresses,Hyd,nan,2023-11-01
+2024-11-25,Boyfriend Jeans,0.0,4126.39,,0.0,638.9,Jeans,Mumbai,B2B,2024-11-01
+2025-01-21,Casual Midi,5.0,2935.56,,0.0,-410.86,Dresses,Delhi,nan,2025-01-01
+2024-03-10,Loafers,4.0,,,0.0,2232.98,Shoes,Hyderabad,B2B,2024-03-01
+2024-07-24,Straight Cut,5.0,3844.19,,0.0,2967.0,Jeans,Hyd,nan,2024-07-01
